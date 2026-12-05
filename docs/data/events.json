@@ -1,0 +1,119 @@
+{
+ "upcoming": [
+  {
+   "type": "지표",
+   "date": "2026-12-08",
+   "title": "경상수지",
+   "note": "08:00 발표 예정",
+   "impact": "mid",
+   "dday": 3
+  },
+  {
+   "type": "FOMC",
+   "date": "2026-12-09",
+   "title": "FOMC 금리 결정 + 점도표(SEP)",
+   "note": "결과 발표는 한국시간 다음날 새벽 4시경",
+   "kstHour": 4,
+   "impact": "high",
+   "dday": 4
+  },
+  {
+   "type": "지표",
+   "date": "2026-12-09",
+   "title": "국내총생산(GDP) 전분기 대비",
+   "note": "08:00 발표 예정",
+   "impact": "mid",
+   "dday": 4
+  },
+  {
+   "type": "CPI",
+   "date": "2026-12-10",
+   "title": "미국 CPI 발표",
+   "impact": "high",
+   "dday": 5
+  },
+  {
+   "type": "만기",
+   "date": "2026-12-10",
+   "title": "선물·옵션 동시만기",
+   "note": "코스피200 선물·옵션 최종거래일 · 장 막판에 프로그램 매매가 몰리기 쉬운 날",
+   "impact": "mid",
+   "dday": 5
+  },
+  {
+   "type": "지표",
+   "date": "2026-12-15",
+   "title": "수출가격지수 전년대비 · 수입물가지수 전년대비 · 수출 전년대비(확정치) 외",
+   "note": "06:00 발표 예정",
+   "impact": "mid",
+   "dday": 10
+  },
+  {
+   "type": "지표",
+   "date": "2026-12-16",
+   "title": "실업률(계절조정계열)",
+   "note": "08:00 발표 예정",
+   "impact": "mid",
+   "dday": 11
+  },
+  {
+   "type": "지표",
+   "date": "2026-12-22",
+   "title": "생산자물가지수 전월대비",
+   "note": "06:00 발표 예정",
+   "impact": "mid",
+   "dday": 17
+  },
+  {
+   "type": "GDP",
+   "date": "2026-12-23",
+   "title": "미국 GDP",
+   "impact": "mid",
+   "dday": 18
+  },
+  {
+   "type": "PCE",
+   "date": "2026-12-23",
+   "title": "미국 PCE 물가",
+   "impact": "high",
+   "dday": 18
+  }
+ ],
+ "recent": [
+  {
+   "type": "FOMC",
+   "date": "2026-09-16",
+   "title": "FOMC 금리 결정 + 점도표(SEP)",
+   "note": "결과 발표는 한국시간 다음날 새벽 3시경",
+   "kstHour": 3,
+   "impact": "high",
+   "dday": -80
+  },
+  {
+   "type": "FOMC",
+   "date": "2026-10-28",
+   "title": "FOMC 금리 결정",
+   "note": "결과 발표는 한국시간 다음날 새벽 3시경",
+   "kstHour": 3,
+   "impact": "high",
+   "dday": -38
+  },
+  {
+   "type": "만기",
+   "date": "2026-11-12",
+   "title": "옵션 만기",
+   "note": "코스피200 옵션 최종거래일",
+   "impact": "low",
+   "dday": -23
+  },
+  {
+   "type": "금통위",
+   "date": "2026-11-26",
+   "title": "한국은행 기준금리 결정",
+   "note": "통화정책방향 결정회의 · 결과 발표 오전 10시경",
+   "impact": "high",
+   "dday": -9
+  }
+ ],
+ "today": "2026-12-05"
+}

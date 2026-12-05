@@ -1,0 +1,77 @@
+{
+ "market": "KOSPI",
+ "basis": "intensity",
+ "today": {
+  "date": "2026-12-04",
+  "close": 5241.55,
+  "individual": -4142.0,
+  "foreign": -10079.0,
+  "institution": 4706.0,
+  "ret1": -5.01,
+  "ret5": 6.63
+ },
+ "matches": [
+  {
+   "date": "2026-10-30",
+   "distance": 2.002,
+   "close": 5730.74,
+   "ret1": -3.48,
+   "individual": 6028.0,
+   "foreign": -16149.0,
+   "ret20": -14.22
+  },
+  {
+   "date": "2026-04-13",
+   "distance": 2.282,
+   "close": 5808.62,
+   "ret1": -0.86,
+   "individual": 7173.0,
+   "foreign": -4579.0,
+   "ret20": 35.04
+  },
+  {
+   "date": "2026-08-18",
+   "distance": 2.365,
+   "close": 6869.83,
+   "ret1": -1.55,
+   "individual": 7420.0,
+   "foreign": 914.0,
+   "ret20": -3.53
+  },
+  {
+   "date": "2026-02-13",
+   "distance": 2.557,
+   "close": 5507.01,
+   "ret1": -0.28,
+   "individual": 7141.0,
+   "foreign": -9220.0,
+   "ret20": 4.65
+  },
+  {
+   "date": "2024-08-19",
+   "distance": 2.858,
+   "close": 2674.36,
+   "ret1": -0.85,
+   "individual": 1387.0,
+   "foreign": -1176.0,
+   "ret20": -3.5
+  }
+ ],
+ "avgRet20": 3.69,
+ "minRet20": -14.22,
+ "maxRet20": 35.04,
+ "above": 2,
+ "verdict": "mixed",
+ "similarity": {
+  "nearest": 2.002,
+  "typical": 0.729,
+  "p90": 1.715,
+  "rare": true
+ },
+ "baseline20": 2.48,
+ "sample": {
+  "days": 750,
+  "from": "2023-11-07",
+  "to": "2026-12-04"
+ }
+}
