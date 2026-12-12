@@ -1,0 +1,5855 @@
+{
+ "unit": "억원",
+ "chartDays": 120,
+ "markets": {
+  "KOSPI": {
+   "daily": [
+    {
+     "date": "2026-06-19",
+     "individual": 16478.0,
+     "foreign": -3555.0,
+     "institution": -12244.0,
+     "inst_fin_inv": -1994.0,
+     "inst_insurance": -2537.0,
+     "inst_trust": -2489.0,
+     "inst_bank": 42.0,
+     "inst_other_fin": 1.0,
+     "inst_pension": -5267.0,
+     "other_corp": -679.0,
+     "tradingValue": 672552.0,
+     "cum": {
+      "individual": 16478.0,
+      "foreign": -3555.0,
+      "institution": -12244.0
+     }
+    },
+    {
+     "date": "2026-06-22",
+     "individual": 21506.0,
+     "foreign": -25466.0,
+     "institution": 3034.0,
+     "inst_fin_inv": 4859.0,
+     "inst_insurance": -860.0,
+     "inst_trust": 1038.0,
+     "inst_bank": -19.0,
+     "inst_other_fin": -150.0,
+     "inst_pension": -1834.0,
+     "other_corp": 926.0,
+     "tradingValue": 419095.0,
+     "cum": {
+      "individual": 37984.0,
+      "foreign": -29021.0,
+      "institution": -9210.0
+     }
+    },
+    {
+     "date": "2026-06-23",
+     "individual": 85910.0,
+     "foreign": -42047.0,
+     "institution": -44760.0,
+     "inst_fin_inv": -20908.0,
+     "inst_insurance": -1018.0,
+     "inst_trust": -19662.0,
+     "inst_bank": -165.0,
+     "inst_other_fin": -69.0,
+     "inst_pension": -2937.0,
+     "other_corp": 898.0,
+     "tradingValue": 614286.0,
+     "cum": {
+      "individual": 123894.0,
+      "foreign": -71068.0,
+      "institution": -53970.0
+     }
+    },
+    {
+     "date": "2026-06-24",
+     "individual": 26312.0,
+     "foreign": -46546.0,
+     "institution": 19095.0,
+     "inst_fin_inv": 17479.0,
+     "inst_insurance": -103.0,
+     "inst_trust": 1524.0,
+     "inst_bank": 27.0,
+     "inst_other_fin": 37.0,
+     "inst_pension": 131.0,
+     "other_corp": 1138.0,
+     "tradingValue": 554991.0,
+     "cum": {
+      "individual": 150206.0,
+      "foreign": -117614.0,
+      "institution": -34875.0
+     }
+    },
+    {
+     "date": "2026-06-25",
+     "individual": -24136.0,
+     "foreign": -8754.0,
+     "institution": 33244.0,
+     "inst_fin_inv": 24024.0,
+     "inst_insurance": -1082.0,
+     "inst_trust": 10293.0,
+     "inst_bank": 62.0,
+     "inst_other_fin": -29.0,
+     "inst_pension": -25.0,
+     "other_corp": -354.0,
+     "tradingValue": 519737.0,
+     "cum": {
+      "individual": 126070.0,
+      "foreign": -126368.0,
+      "institution": -1631.0
+     }
+    },
+    {
+     "date": "2026-06-26",
+     "individual": 81919.0,
+     "foreign": -42906.0,
+     "institution": -41224.0,
+     "inst_fin_inv": -19935.0,
+     "inst_insurance": -302.0,
+     "inst_trust": -20491.0,
+     "inst_bank": -11.0,
+     "inst_other_fin": -3.0,
+     "inst_pension": -482.0,
+     "other_corp": 2211.0,
+     "tradingValue": 539975.0,
+     "cum": {
+      "individual": 207989.0,
+      "foreign": -169274.0,
+      "institution": -42855.0
+     }
+    },
+    {
+     "date": "2026-06-29",
+     "individual": 45975.0,
+     "foreign": -77332.0,
+     "institution": 29327.0,
+     "inst_fin_inv": 30270.0,
+     "inst_insurance": 40.0,
+     "inst_trust": -1419.0,
+     "inst_bank": -112.0,
+     "inst_other_fin": -33.0,
+     "inst_pension": 581.0,
+     "other_corp": 2030.0,
+     "tradingValue": 426845.0,
+     "cum": {
+      "individual": 253964.0,
+      "foreign": -246606.0,
+      "institution": -13528.0
+     }
+    },
+    {
+     "date": "2026-06-30",
+     "individual": 8401.0,
+     "foreign": -37992.0,
+     "institution": 29332.0,
+     "inst_fin_inv": 16121.0,
+     "inst_insurance": 925.0,
+     "inst_trust": 12623.0,
+     "inst_bank": 14.0,
+     "inst_other_fin": 43.0,
+     "inst_pension": -394.0,
+     "other_corp": 259.0,
+     "tradingValue": 420994.0,
+     "cum": {
+      "individual": 262365.0,
+      "foreign": -284598.0,
+      "institution": 15804.0
+     }
+    },
+    {
+     "date": "2026-07-01",
+     "individual": 17370.0,
+     "foreign": -17028.0,
+     "institution": -700.0,
+     "inst_fin_inv": -983.0,
+     "inst_insurance": 482.0,
+     "inst_trust": 1457.0,
+     "inst_bank": 49.0,
+     "inst_other_fin": 472.0,
+     "inst_pension": -2177.0,
+     "other_corp": 359.0,
+     "tradingValue": 399987.0,
+     "cum": {
+      "individual": 279735.0,
+      "foreign": -301626.0,
+      "institution": 15104.0
+     }
+    },
+    {
+     "date": "2026-07-02",
+     "individual": 62413.0,
+     "foreign": -43706.0,
+     "institution": -20825.0,
+     "inst_fin_inv": -3928.0,
+     "inst_insurance": 556.0,
+     "inst_trust": -17424.0,
+     "inst_bank": 9.0,
+     "inst_other_fin": 457.0,
+     "inst_pension": -495.0,
+     "other_corp": 2118.0,
+     "tradingValue": 499009.0,
+     "cum": {
+      "individual": 342148.0,
+      "foreign": -345332.0,
+      "institution": -5721.0
+     }
+    },
+    {
+     "date": "2026-07-03",
+     "individual": -22942.0,
+     "foreign": -21750.0,
+     "institution": 44079.0,
+     "inst_fin_inv": 30153.0,
+     "inst_insurance": 1040.0,
+     "inst_trust": 11761.0,
+     "inst_bank": 149.0,
+     "inst_other_fin": 413.0,
+     "inst_pension": 563.0,
+     "other_corp": 614.0,
+     "tradingValue": 454921.0,
+     "cum": {
+      "individual": 319206.0,
+      "foreign": -367082.0,
+      "institution": 38358.0
+     }
+    },
+    {
+     "date": "2026-07-06",
+     "individual": 26829.0,
+     "foreign": -13144.0,
+     "institution": -14618.0,
+     "inst_fin_inv": -14299.0,
+     "inst_insurance": -129.0,
+     "inst_trust": -516.0,
+     "inst_bank": 126.0,
+     "inst_other_fin": 538.0,
+     "inst_pension": -338.0,
+     "other_corp": 933.0,
+     "tradingValue": 320028.0,
+     "cum": {
+      "individual": 346035.0,
+      "foreign": -380226.0,
+      "institution": 23740.0
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "individual": 31359.0,
+     "foreign": -29172.0,
+     "institution": -3108.0,
+     "inst_fin_inv": 4356.0,
+     "inst_insurance": 437.0,
+     "inst_trust": -8590.0,
+     "inst_bank": -57.0,
+     "inst_other_fin": 462.0,
+     "inst_pension": 285.0,
+     "other_corp": 921.0,
+     "tradingValue": 407174.0,
+     "cum": {
+      "individual": 377394.0,
+      "foreign": -409398.0,
+      "institution": 20632.0
+     }
+    },
+    {
+     "date": "2026-07-08",
+     "individual": -358.0,
+     "foreign": 3437.0,
+     "institution": -3552.0,
+     "inst_fin_inv": 1605.0,
+     "inst_insurance": 477.0,
+     "inst_trust": -5050.0,
+     "inst_bank": -56.0,
+     "inst_other_fin": 423.0,
+     "inst_pension": -950.0,
+     "other_corp": 473.0,
+     "tradingValue": 424654.0,
+     "cum": {
+      "individual": 377036.0,
+      "foreign": -405961.0,
+      "institution": 17080.0
+     }
+    },
+    {
+     "date": "2026-07-09",
+     "individual": -13278.0,
+     "foreign": 1343.0,
+     "institution": 12884.0,
+     "inst_fin_inv": 2822.0,
+     "inst_insurance": 950.0,
+     "inst_trust": 7921.0,
+     "inst_bank": 1.0,
+     "inst_other_fin": 454.0,
+     "inst_pension": 736.0,
+     "other_corp": -950.0,
+     "tradingValue": 395567.0,
+     "cum": {
+      "individual": 363758.0,
+      "foreign": -404618.0,
+      "institution": 29964.0
+     }
+    },
+    {
+     "date": "2026-07-10",
+     "individual": -7805.0,
+     "foreign": -3228.0,
+     "institution": 11314.0,
+     "inst_fin_inv": 11349.0,
+     "inst_insurance": 579.0,
+     "inst_trust": -1498.0,
+     "inst_bank": 69.0,
+     "inst_other_fin": 460.0,
+     "inst_pension": 355.0,
+     "other_corp": -282.0,
+     "tradingValue": 315770.0,
+     "cum": {
+      "individual": 355953.0,
+      "foreign": -407846.0,
+      "institution": 41278.0
+     }
+    },
+    {
+     "date": "2026-07-13",
+     "individual": 38869.0,
+     "foreign": -16705.0,
+     "institution": -22338.0,
+     "inst_fin_inv": -328.0,
+     "inst_insurance": 67.0,
+     "inst_trust": -21361.0,
+     "inst_bank": -562.0,
+     "inst_other_fin": 508.0,
+     "inst_pension": -662.0,
+     "other_corp": 175.0,
+     "tradingValue": 401438.0,
+     "cum": {
+      "individual": 394822.0,
+      "foreign": -424551.0,
+      "institution": 18940.0
+     }
+    },
+    {
+     "date": "2026-07-14",
+     "individual": -41411.0,
+     "foreign": 9565.0,
+     "institution": 32117.0,
+     "inst_fin_inv": 18926.0,
+     "inst_insurance": 1508.0,
+     "inst_trust": 11264.0,
+     "inst_bank": -344.0,
+     "inst_other_fin": -106.0,
+     "inst_pension": 868.0,
+     "other_corp": -271.0,
+     "tradingValue": 466980.0,
+     "cum": {
+      "individual": 353411.0,
+      "foreign": -414986.0,
+      "institution": 51057.0
+     }
+    },
+    {
+     "date": "2026-07-15",
+     "individual": -24666.0,
+     "foreign": 23031.0,
+     "institution": 1992.0,
+     "inst_fin_inv": -8431.0,
+     "inst_insurance": -421.0,
+     "inst_trust": 10538.0,
+     "inst_bank": 39.0,
+     "inst_other_fin": 62.0,
+     "inst_pension": 205.0,
+     "other_corp": -357.0,
+     "tradingValue": 344883.0,
+     "cum": {
+      "individual": 328745.0,
+      "foreign": -391955.0,
+      "institution": 53049.0
+     }
+    },
+    {
+     "date": "2026-07-16",
+     "individual": 36647.0,
+     "foreign": -13665.0,
+     "institution": -23831.0,
+     "inst_fin_inv": -15258.0,
+     "inst_insurance": -545.0,
+     "inst_trust": -8648.0,
+     "inst_bank": 6.0,
+     "inst_other_fin": 24.0,
+     "inst_pension": 592.0,
+     "other_corp": 849.0,
+     "tradingValue": 298207.0,
+     "cum": {
+      "individual": 365392.0,
+      "foreign": -405620.0,
+      "institution": 29218.0
+     }
+    },
+    {
+     "date": "2026-07-20",
+     "individual": 3490.0,
+     "foreign": 5198.0,
+     "institution": -9235.0,
+     "inst_fin_inv": -4931.0,
+     "inst_insurance": 584.0,
+     "inst_trust": -5576.0,
+     "inst_bank": -7.0,
+     "inst_other_fin": -48.0,
+     "inst_pension": 743.0,
+     "other_corp": 547.0,
+     "tradingValue": 296906.0,
+     "cum": {
+      "individual": 368882.0,
+      "foreign": -400422.0,
+      "institution": 19983.0
+     }
+    },
+    {
+     "date": "2026-07-21",
+     "individual": -16421.0,
+     "foreign": 2952.0,
+     "institution": 13744.0,
+     "inst_fin_inv": 8891.0,
+     "inst_insurance": 1157.0,
+     "inst_trust": 3158.0,
+     "inst_bank": 4.0,
+     "inst_other_fin": -66.0,
+     "inst_pension": 600.0,
+     "other_corp": -275.0,
+     "tradingValue": 248107.0,
+     "cum": {
+      "individual": 352461.0,
+      "foreign": -397470.0,
+      "institution": 33727.0
+     }
+    },
+    {
+     "date": "2026-07-22",
+     "individual": -12176.0,
+     "foreign": 26211.0,
+     "institution": -13963.0,
+     "inst_fin_inv": -9758.0,
+     "inst_insurance": 162.0,
+     "inst_trust": -3670.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": 12.0,
+     "inst_pension": -706.0,
+     "other_corp": -72.0,
+     "tradingValue": 285741.0,
+     "cum": {
+      "individual": 340285.0,
+      "foreign": -371259.0,
+      "institution": 19764.0
+     }
+    },
+    {
+     "date": "2026-07-23",
+     "individual": -22077.0,
+     "foreign": 21359.0,
+     "institution": 976.0,
+     "inst_fin_inv": -10139.0,
+     "inst_insurance": 261.0,
+     "inst_trust": 10118.0,
+     "inst_bank": 43.0,
+     "inst_other_fin": -49.0,
+     "inst_pension": 741.0,
+     "other_corp": -257.0,
+     "tradingValue": 268561.0,
+     "cum": {
+      "individual": 318208.0,
+      "foreign": -349900.0,
+      "institution": 20740.0
+     }
+    },
+    {
+     "date": "2026-07-24",
+     "individual": 51782.0,
+     "foreign": -32683.0,
+     "institution": -19514.0,
+     "inst_fin_inv": -8740.0,
+     "inst_insurance": -1753.0,
+     "inst_trust": -9393.0,
+     "inst_bank": 12.0,
+     "inst_other_fin": 33.0,
+     "inst_pension": 326.0,
+     "other_corp": 416.0,
+     "tradingValue": 309920.0,
+     "cum": {
+      "individual": 369990.0,
+      "foreign": -382583.0,
+      "institution": 1226.0
+     }
+    },
+    {
+     "date": "2026-07-27",
+     "individual": 19788.0,
+     "foreign": -28811.0,
+     "institution": 8595.0,
+     "inst_fin_inv": 4691.0,
+     "inst_insurance": 614.0,
+     "inst_trust": 4089.0,
+     "inst_bank": -70.0,
+     "inst_other_fin": -5.0,
+     "inst_pension": -724.0,
+     "other_corp": 427.0,
+     "tradingValue": 242947.0,
+     "cum": {
+      "individual": 389778.0,
+      "foreign": -411394.0,
+      "institution": 9821.0
+     }
+    },
+    {
+     "date": "2026-07-28",
+     "individual": 43152.0,
+     "foreign": -45009.0,
+     "institution": 1830.0,
+     "inst_fin_inv": 6947.0,
+     "inst_insurance": 213.0,
+     "inst_trust": -6301.0,
+     "inst_bank": -184.0,
+     "inst_other_fin": -10.0,
+     "inst_pension": 1165.0,
+     "other_corp": 26.0,
+     "tradingValue": 360739.0,
+     "cum": {
+      "individual": 432930.0,
+      "foreign": -456403.0,
+      "institution": 11651.0
+     }
+    },
+    {
+     "date": "2026-07-29",
+     "individual": -19701.0,
+     "foreign": -12502.0,
+     "institution": 31769.0,
+     "inst_fin_inv": 18563.0,
+     "inst_insurance": 1260.0,
+     "inst_trust": 8639.0,
+     "inst_bank": -126.0,
+     "inst_other_fin": 53.0,
+     "inst_pension": 3381.0,
+     "other_corp": 434.0,
+     "tradingValue": 492174.0,
+     "cum": {
+      "individual": 413229.0,
+      "foreign": -468905.0,
+      "institution": 43420.0
+     }
+    },
+    {
+     "date": "2026-07-30",
+     "individual": -14309.0,
+     "foreign": 13280.0,
+     "institution": 805.0,
+     "inst_fin_inv": -2713.0,
+     "inst_insurance": 1053.0,
+     "inst_trust": -1371.0,
+     "inst_bank": -164.0,
+     "inst_other_fin": 199.0,
+     "inst_pension": 3802.0,
+     "other_corp": 224.0,
+     "tradingValue": 383209.0,
+     "cum": {
+      "individual": 398920.0,
+      "foreign": -455625.0,
+      "institution": 44225.0
+     }
+    },
+    {
+     "date": "2026-07-31",
+     "individual": -82840.0,
+     "foreign": 72410.0,
+     "institution": 11503.0,
+     "inst_fin_inv": -6663.0,
+     "inst_insurance": -1071.0,
+     "inst_trust": 17194.0,
+     "inst_bank": -35.0,
+     "inst_other_fin": 431.0,
+     "inst_pension": 1647.0,
+     "other_corp": -1073.0,
+     "tradingValue": 495677.0,
+     "cum": {
+      "individual": 316080.0,
+      "foreign": -383215.0,
+      "institution": 55728.0
+     }
+    },
+    {
+     "date": "2026-08-03",
+     "individual": 46523.0,
+     "foreign": -28220.0,
+     "institution": -19516.0,
+     "inst_fin_inv": -15601.0,
+     "inst_insurance": 588.0,
+     "inst_trust": -4713.0,
+     "inst_bank": 94.0,
+     "inst_other_fin": 320.0,
+     "inst_pension": -204.0,
+     "other_corp": 1213.0,
+     "tradingValue": 263346.0,
+     "cum": {
+      "individual": 362603.0,
+      "foreign": -411435.0,
+      "institution": 36212.0
+     }
+    },
+    {
+     "date": "2026-08-04",
+     "individual": 8187.0,
+     "foreign": -3716.0,
+     "institution": -5385.0,
+     "inst_fin_inv": -1584.0,
+     "inst_insurance": 574.0,
+     "inst_trust": -4948.0,
+     "inst_bank": -120.0,
+     "inst_other_fin": 227.0,
+     "inst_pension": 466.0,
+     "other_corp": 914.0,
+     "tradingValue": 282108.0,
+     "cum": {
+      "individual": 370790.0,
+      "foreign": -415151.0,
+      "institution": 30827.0
+     }
+    },
+    {
+     "date": "2026-08-05",
+     "individual": -11844.0,
+     "foreign": 14464.0,
+     "institution": -2838.0,
+     "inst_fin_inv": 1357.0,
+     "inst_insurance": -105.0,
+     "inst_trust": -4093.0,
+     "inst_bank": 20.0,
+     "inst_other_fin": 252.0,
+     "inst_pension": -268.0,
+     "other_corp": 218.0,
+     "tradingValue": 256578.0,
+     "cum": {
+      "individual": 358946.0,
+      "foreign": -400687.0,
+      "institution": 27989.0
+     }
+    },
+    {
+     "date": "2026-08-06",
+     "individual": 33367.0,
+     "foreign": -32893.0,
+     "institution": -1214.0,
+     "inst_fin_inv": 6787.0,
+     "inst_insurance": 480.0,
+     "inst_trust": -9049.0,
+     "inst_bank": -78.0,
+     "inst_other_fin": 175.0,
+     "inst_pension": 471.0,
+     "other_corp": 740.0,
+     "tradingValue": 264521.0,
+     "cum": {
+      "individual": 392313.0,
+      "foreign": -433580.0,
+      "institution": 26775.0
+     }
+    },
+    {
+     "date": "2026-08-07",
+     "individual": 2675.0,
+     "foreign": -8651.0,
+     "institution": 5854.0,
+     "inst_fin_inv": 6401.0,
+     "inst_insurance": 526.0,
+     "inst_trust": -25.0,
+     "inst_bank": -36.0,
+     "inst_other_fin": 153.0,
+     "inst_pension": -1166.0,
+     "other_corp": 122.0,
+     "tradingValue": 247305.0,
+     "cum": {
+      "individual": 394988.0,
+      "foreign": -442231.0,
+      "institution": 32629.0
+     }
+    },
+    {
+     "date": "2026-08-10",
+     "individual": 9003.0,
+     "foreign": -14909.0,
+     "institution": 5692.0,
+     "inst_fin_inv": 6197.0,
+     "inst_insurance": 692.0,
+     "inst_trust": 124.0,
+     "inst_bank": -26.0,
+     "inst_other_fin": 154.0,
+     "inst_pension": -1449.0,
+     "other_corp": 215.0,
+     "tradingValue": 190121.0,
+     "cum": {
+      "individual": 403991.0,
+      "foreign": -457140.0,
+      "institution": 38321.0
+     }
+    },
+    {
+     "date": "2026-08-11",
+     "individual": -708.0,
+     "foreign": 535.0,
+     "institution": 212.0,
+     "inst_fin_inv": -2089.0,
+     "inst_insurance": -65.0,
+     "inst_trust": 2717.0,
+     "inst_bank": -76.0,
+     "inst_other_fin": 151.0,
+     "inst_pension": -426.0,
+     "other_corp": -40.0,
+     "tradingValue": 219607.0,
+     "cum": {
+      "individual": 403283.0,
+      "foreign": -456605.0,
+      "institution": 38533.0
+     }
+    },
+    {
+     "date": "2026-08-12",
+     "individual": -31911.0,
+     "foreign": 28354.0,
+     "institution": 5279.0,
+     "inst_fin_inv": 2535.0,
+     "inst_insurance": 215.0,
+     "inst_trust": 2642.0,
+     "inst_bank": -25.0,
+     "inst_other_fin": 193.0,
+     "inst_pension": -281.0,
+     "other_corp": -1722.0,
+     "tradingValue": 270995.0,
+     "cum": {
+      "individual": 371372.0,
+      "foreign": -428251.0,
+      "institution": 43812.0
+     }
+    },
+    {
+     "date": "2026-08-13",
+     "individual": -27410.0,
+     "foreign": 21102.0,
+     "institution": 6834.0,
+     "inst_fin_inv": 20.0,
+     "inst_insurance": -76.0,
+     "inst_trust": 7385.0,
+     "inst_bank": -21.0,
+     "inst_other_fin": 166.0,
+     "inst_pension": -641.0,
+     "other_corp": -526.0,
+     "tradingValue": 348331.0,
+     "cum": {
+      "individual": 343962.0,
+      "foreign": -407149.0,
+      "institution": 50646.0
+     }
+    },
+    {
+     "date": "2026-08-14",
+     "individual": -19820.0,
+     "foreign": 30387.0,
+     "institution": -10298.0,
+     "inst_fin_inv": -11634.0,
+     "inst_insurance": -142.0,
+     "inst_trust": 1011.0,
+     "inst_bank": -115.0,
+     "inst_other_fin": 192.0,
+     "inst_pension": 391.0,
+     "other_corp": -269.0,
+     "tradingValue": 271968.0,
+     "cum": {
+      "individual": 324142.0,
+      "foreign": -376762.0,
+      "institution": 40348.0
+     }
+    },
+    {
+     "date": "2026-08-18",
+     "individual": 7420.0,
+     "foreign": 914.0,
+     "institution": -7951.0,
+     "inst_fin_inv": -5473.0,
+     "inst_insurance": -385.0,
+     "inst_trust": -1218.0,
+     "inst_bank": -99.0,
+     "inst_other_fin": 29.0,
+     "inst_pension": -806.0,
+     "other_corp": -383.0,
+     "tradingValue": 299056.0,
+     "cum": {
+      "individual": 331562.0,
+      "foreign": -375848.0,
+      "institution": 32397.0
+     }
+    },
+    {
+     "date": "2026-08-19",
+     "individual": 46357.0,
+     "foreign": -34726.0,
+     "institution": -13390.0,
+     "inst_fin_inv": -9753.0,
+     "inst_insurance": 667.0,
+     "inst_trust": -5105.0,
+     "inst_bank": -116.0,
+     "inst_other_fin": 187.0,
+     "inst_pension": 731.0,
+     "other_corp": 1759.0,
+     "tradingValue": 231171.0,
+     "cum": {
+      "individual": 377919.0,
+      "foreign": -410574.0,
+      "institution": 19007.0
+     }
+    },
+    {
+     "date": "2026-08-20",
+     "individual": -22712.0,
+     "foreign": 17068.0,
+     "institution": -4895.0,
+     "inst_fin_inv": -12879.0,
+     "inst_insurance": -160.0,
+     "inst_trust": 9702.0,
+     "inst_bank": 35.0,
+     "inst_other_fin": 223.0,
+     "inst_pension": -1816.0,
+     "other_corp": 10539.0,
+     "tradingValue": 282145.0,
+     "cum": {
+      "individual": 355207.0,
+      "foreign": -393506.0,
+      "institution": 14112.0
+     }
+    },
+    {
+     "date": "2026-08-21",
+     "individual": -11652.0,
+     "foreign": -1760.0,
+     "institution": 2481.0,
+     "inst_fin_inv": 1119.0,
+     "inst_insurance": -109.0,
+     "inst_trust": 840.0,
+     "inst_bank": -54.0,
+     "inst_other_fin": 221.0,
+     "inst_pension": 464.0,
+     "other_corp": 10931.0,
+     "tradingValue": 288978.0,
+     "cum": {
+      "individual": 343555.0,
+      "foreign": -395266.0,
+      "institution": 16593.0
+     }
+    },
+    {
+     "date": "2026-08-24",
+     "individual": 33217.0,
+     "foreign": -36691.0,
+     "institution": -12901.0,
+     "inst_fin_inv": -4039.0,
+     "inst_insurance": -184.0,
+     "inst_trust": -8894.0,
+     "inst_bank": 3.0,
+     "inst_other_fin": 169.0,
+     "inst_pension": 44.0,
+     "other_corp": 16375.0,
+     "tradingValue": 261641.0,
+     "cum": {
+      "individual": 376772.0,
+      "foreign": -431957.0,
+      "institution": 3692.0
+     }
+    },
+    {
+     "date": "2026-08-25",
+     "individual": 10509.0,
+     "foreign": -38140.0,
+     "institution": 11711.0,
+     "inst_fin_inv": 10709.0,
+     "inst_insurance": 57.0,
+     "inst_trust": 625.0,
+     "inst_bank": -147.0,
+     "inst_other_fin": 232.0,
+     "inst_pension": 234.0,
+     "other_corp": 15920.0,
+     "tradingValue": 240912.0,
+     "cum": {
+      "individual": 387281.0,
+      "foreign": -470097.0,
+      "institution": 15403.0
+     }
+    },
+    {
+     "date": "2026-08-26",
+     "individual": -22461.0,
+     "foreign": -1148.0,
+     "institution": 7615.0,
+     "inst_fin_inv": 6857.0,
+     "inst_insurance": 75.0,
+     "inst_trust": 849.0,
+     "inst_bank": 1.0,
+     "inst_other_fin": 173.0,
+     "inst_pension": -339.0,
+     "other_corp": 15994.0,
+     "tradingValue": 229193.0,
+     "cum": {
+      "individual": 364820.0,
+      "foreign": -471245.0,
+      "institution": 23018.0
+     }
+    },
+    {
+     "date": "2026-08-27",
+     "individual": -19116.0,
+     "foreign": 1333.0,
+     "institution": 1835.0,
+     "inst_fin_inv": 4933.0,
+     "inst_insurance": 181.0,
+     "inst_trust": -2063.0,
+     "inst_bank": 24.0,
+     "inst_other_fin": 189.0,
+     "inst_pension": -1429.0,
+     "other_corp": 15948.0,
+     "tradingValue": 229436.0,
+     "cum": {
+      "individual": 345704.0,
+      "foreign": -469912.0,
+      "institution": 24853.0
+     }
+    },
+    {
+     "date": "2026-08-28",
+     "individual": 4194.0,
+     "foreign": -8525.0,
+     "institution": -11876.0,
+     "inst_fin_inv": -2874.0,
+     "inst_insurance": 244.0,
+     "inst_trust": -9224.0,
+     "inst_bank": 5.0,
+     "inst_other_fin": 202.0,
+     "inst_pension": -229.0,
+     "other_corp": 16206.0,
+     "tradingValue": 216374.0,
+     "cum": {
+      "individual": 349898.0,
+      "foreign": -478437.0,
+      "institution": 12977.0
+     }
+    },
+    {
+     "date": "2026-08-31",
+     "individual": -1464.0,
+     "foreign": -6434.0,
+     "institution": -7891.0,
+     "inst_fin_inv": -2435.0,
+     "inst_insurance": 167.0,
+     "inst_trust": -5495.0,
+     "inst_bank": 12.0,
+     "inst_other_fin": 217.0,
+     "inst_pension": -357.0,
+     "other_corp": 15790.0,
+     "tradingValue": 275420.0,
+     "cum": {
+      "individual": 348434.0,
+      "foreign": -484871.0,
+      "institution": 5086.0
+     }
+    },
+    {
+     "date": "2026-09-01",
+     "individual": -5402.0,
+     "foreign": -4968.0,
+     "institution": -6286.0,
+     "inst_fin_inv": -6344.0,
+     "inst_insurance": -231.0,
+     "inst_trust": 238.0,
+     "inst_bank": 24.0,
+     "inst_other_fin": 174.0,
+     "inst_pension": -147.0,
+     "other_corp": 16656.0,
+     "tradingValue": 192034.0,
+     "cum": {
+      "individual": 343032.0,
+      "foreign": -489839.0,
+      "institution": -1200.0
+     }
+    },
+    {
+     "date": "2026-09-02",
+     "individual": 23029.0,
+     "foreign": -19173.0,
+     "institution": -20361.0,
+     "inst_fin_inv": -14238.0,
+     "inst_insurance": 133.0,
+     "inst_trust": -5161.0,
+     "inst_bank": -12.0,
+     "inst_other_fin": 153.0,
+     "inst_pension": -1236.0,
+     "other_corp": 16505.0,
+     "tradingValue": 187768.0,
+     "cum": {
+      "individual": 366061.0,
+      "foreign": -509012.0,
+      "institution": -21561.0
+     }
+    },
+    {
+     "date": "2026-09-03",
+     "individual": -9552.0,
+     "foreign": 414.0,
+     "institution": 9143.0,
+     "inst_fin_inv": 10281.0,
+     "inst_insurance": 202.0,
+     "inst_trust": -1077.0,
+     "inst_bank": 18.0,
+     "inst_other_fin": 163.0,
+     "inst_pension": -444.0,
+     "other_corp": -6.0,
+     "tradingValue": 221650.0,
+     "cum": {
+      "individual": 356509.0,
+      "foreign": -508598.0,
+      "institution": -12418.0
+     }
+    },
+    {
+     "date": "2026-09-04",
+     "individual": -37229.0,
+     "foreign": 4796.0,
+     "institution": 16694.0,
+     "inst_fin_inv": 11870.0,
+     "inst_insurance": 359.0,
+     "inst_trust": 3370.0,
+     "inst_bank": 27.0,
+     "inst_other_fin": 220.0,
+     "inst_pension": 846.0,
+     "other_corp": 15739.0,
+     "tradingValue": 177236.0,
+     "cum": {
+      "individual": 319280.0,
+      "foreign": -503802.0,
+      "institution": 4276.0
+     }
+    },
+    {
+     "date": "2026-09-07",
+     "individual": -68374.0,
+     "foreign": 25532.0,
+     "institution": 26491.0,
+     "inst_fin_inv": 22185.0,
+     "inst_insurance": 156.0,
+     "inst_trust": 3860.0,
+     "inst_bank": 60.0,
+     "inst_other_fin": 133.0,
+     "inst_pension": 96.0,
+     "other_corp": 16352.0,
+     "tradingValue": 217623.0,
+     "cum": {
+      "individual": 250906.0,
+      "foreign": -478270.0,
+      "institution": 30767.0
+     }
+    },
+    {
+     "date": "2026-09-08",
+     "individual": -30329.0,
+     "foreign": 6316.0,
+     "institution": 6427.0,
+     "inst_fin_inv": 7643.0,
+     "inst_insurance": -613.0,
+     "inst_trust": 1406.0,
+     "inst_bank": 154.0,
+     "inst_other_fin": 206.0,
+     "inst_pension": -2370.0,
+     "other_corp": 17586.0,
+     "tradingValue": 261878.0,
+     "cum": {
+      "individual": 220577.0,
+      "foreign": -471954.0,
+      "institution": 37194.0
+     }
+    },
+    {
+     "date": "2026-09-09",
+     "individual": -22879.0,
+     "foreign": -4348.0,
+     "institution": 9422.0,
+     "inst_fin_inv": 7347.0,
+     "inst_insurance": 78.0,
+     "inst_trust": 2463.0,
+     "inst_bank": -112.0,
+     "inst_other_fin": 58.0,
+     "inst_pension": -411.0,
+     "other_corp": 17804.0,
+     "tradingValue": 226258.0,
+     "cum": {
+      "individual": 197698.0,
+      "foreign": -476302.0,
+      "institution": 46616.0
+     }
+    },
+    {
+     "date": "2026-09-10",
+     "individual": 3802.0,
+     "foreign": -26217.0,
+     "institution": 5744.0,
+     "inst_fin_inv": 11628.0,
+     "inst_insurance": 155.0,
+     "inst_trust": -4803.0,
+     "inst_bank": 24.0,
+     "inst_other_fin": 184.0,
+     "inst_pension": -1444.0,
+     "other_corp": 16671.0,
+     "tradingValue": 289279.0,
+     "cum": {
+      "individual": 201500.0,
+      "foreign": -502519.0,
+      "institution": 52360.0
+     }
+    },
+    {
+     "date": "2026-09-11",
+     "individual": 18675.0,
+     "foreign": -22984.0,
+     "institution": -12184.0,
+     "inst_fin_inv": -10345.0,
+     "inst_insurance": -17.0,
+     "inst_trust": -4703.0,
+     "inst_bank": 7.0,
+     "inst_other_fin": 216.0,
+     "inst_pension": 2659.0,
+     "other_corp": 16493.0,
+     "tradingValue": 196741.0,
+     "cum": {
+      "individual": 220175.0,
+      "foreign": -525503.0,
+      "institution": 40176.0
+     }
+    },
+    {
+     "date": "2026-09-14",
+     "individual": 30351.0,
+     "foreign": -33363.0,
+     "institution": -11869.0,
+     "inst_fin_inv": -5524.0,
+     "inst_insurance": 259.0,
+     "inst_trust": -6105.0,
+     "inst_bank": 9.0,
+     "inst_other_fin": 195.0,
+     "inst_pension": -703.0,
+     "other_corp": 14880.0,
+     "tradingValue": 215225.0,
+     "cum": {
+      "individual": 250526.0,
+      "foreign": -558866.0,
+      "institution": 28307.0
+     }
+    },
+    {
+     "date": "2026-09-15",
+     "individual": 8596.0,
+     "foreign": -15458.0,
+     "institution": -9585.0,
+     "inst_fin_inv": -6605.0,
+     "inst_insurance": 101.0,
+     "inst_trust": -3510.0,
+     "inst_bank": 113.0,
+     "inst_other_fin": 204.0,
+     "inst_pension": 114.0,
+     "other_corp": 16447.0,
+     "tradingValue": 168468.0,
+     "cum": {
+      "individual": 259122.0,
+      "foreign": -574324.0,
+      "institution": 18722.0
+     }
+    },
+    {
+     "date": "2026-09-16",
+     "individual": -12061.0,
+     "foreign": -16726.0,
+     "institution": 12251.0,
+     "inst_fin_inv": 7742.0,
+     "inst_insurance": 171.0,
+     "inst_trust": 2470.0,
+     "inst_bank": -63.0,
+     "inst_other_fin": 197.0,
+     "inst_pension": 1734.0,
+     "other_corp": 16536.0,
+     "tradingValue": 163750.0,
+     "cum": {
+      "individual": 247061.0,
+      "foreign": -591050.0,
+      "institution": 30973.0
+     }
+    },
+    {
+     "date": "2026-09-17",
+     "individual": 3020.0,
+     "foreign": -22546.0,
+     "institution": 2480.0,
+     "inst_fin_inv": 4039.0,
+     "inst_insurance": -301.0,
+     "inst_trust": -1075.0,
+     "inst_bank": 12.0,
+     "inst_other_fin": 287.0,
+     "inst_pension": -482.0,
+     "other_corp": 17046.0,
+     "tradingValue": 161698.0,
+     "cum": {
+      "individual": 250081.0,
+      "foreign": -613596.0,
+      "institution": 33453.0
+     }
+    },
+    {
+     "date": "2026-09-18",
+     "individual": -36359.0,
+     "foreign": 4486.0,
+     "institution": 15322.0,
+     "inst_fin_inv": 12193.0,
+     "inst_insurance": -190.0,
+     "inst_trust": 2072.0,
+     "inst_bank": 61.0,
+     "inst_other_fin": 218.0,
+     "inst_pension": 966.0,
+     "other_corp": 16551.0,
+     "tradingValue": 262905.0,
+     "cum": {
+      "individual": 213722.0,
+      "foreign": -609110.0,
+      "institution": 48775.0
+     }
+    },
+    {
+     "date": "2026-09-21",
+     "individual": -31850.0,
+     "foreign": 117.0,
+     "institution": 15162.0,
+     "inst_fin_inv": 12694.0,
+     "inst_insurance": -49.0,
+     "inst_trust": 2913.0,
+     "inst_bank": 27.0,
+     "inst_other_fin": 205.0,
+     "inst_pension": -630.0,
+     "other_corp": 16572.0,
+     "tradingValue": 205719.0,
+     "cum": {
+      "individual": 181872.0,
+      "foreign": -608993.0,
+      "institution": 63937.0
+     }
+    },
+    {
+     "date": "2026-09-22",
+     "individual": -15643.0,
+     "foreign": 494.0,
+     "institution": -1295.0,
+     "inst_fin_inv": 2030.0,
+     "inst_insurance": 42.0,
+     "inst_trust": -1008.0,
+     "inst_bank": 42.0,
+     "inst_other_fin": 187.0,
+     "inst_pension": -2589.0,
+     "other_corp": 16443.0,
+     "tradingValue": 233992.0,
+     "cum": {
+      "individual": 166229.0,
+      "foreign": -608499.0,
+      "institution": 62642.0
+     }
+    },
+    {
+     "date": "2026-09-23",
+     "individual": -14649.0,
+     "foreign": -4942.0,
+     "institution": 3189.0,
+     "inst_fin_inv": 3778.0,
+     "inst_insurance": 77.0,
+     "inst_trust": -1378.0,
+     "inst_bank": -2.0,
+     "inst_other_fin": 135.0,
+     "inst_pension": 579.0,
+     "other_corp": 16403.0,
+     "tradingValue": 216427.0,
+     "cum": {
+      "individual": 151580.0,
+      "foreign": -613441.0,
+      "institution": 65831.0
+     }
+    },
+    {
+     "date": "2026-09-28",
+     "individual": 26467.0,
+     "foreign": -32682.0,
+     "institution": -10169.0,
+     "inst_fin_inv": -1403.0,
+     "inst_insurance": -312.0,
+     "inst_trust": -6759.0,
+     "inst_bank": -23.0,
+     "inst_other_fin": 149.0,
+     "inst_pension": -1821.0,
+     "other_corp": 16384.0,
+     "tradingValue": 227776.0,
+     "cum": {
+      "individual": 178047.0,
+      "foreign": -646123.0,
+      "institution": 55662.0
+     }
+    },
+    {
+     "date": "2026-09-29",
+     "individual": 12447.0,
+     "foreign": -29922.0,
+     "institution": 1041.0,
+     "inst_fin_inv": 179.0,
+     "inst_insurance": -153.0,
+     "inst_trust": 1238.0,
+     "inst_bank": -24.0,
+     "inst_other_fin": 159.0,
+     "inst_pension": -358.0,
+     "other_corp": 16434.0,
+     "tradingValue": 187820.0,
+     "cum": {
+      "individual": 190494.0,
+      "foreign": -676045.0,
+      "institution": 56703.0
+     }
+    },
+    {
+     "date": "2026-09-30",
+     "individual": 12109.0,
+     "foreign": -20646.0,
+     "institution": -7993.0,
+     "inst_fin_inv": -8108.0,
+     "inst_insurance": 16.0,
+     "inst_trust": 135.0,
+     "inst_bank": 3.0,
+     "inst_other_fin": 144.0,
+     "inst_pension": -183.0,
+     "other_corp": 16529.0,
+     "tradingValue": 194397.0,
+     "cum": {
+      "individual": 202603.0,
+      "foreign": -696691.0,
+      "institution": 48710.0
+     }
+    },
+    {
+     "date": "2026-10-01",
+     "individual": -14102.0,
+     "foreign": -5558.0,
+     "institution": 3239.0,
+     "inst_fin_inv": 1031.0,
+     "inst_insurance": 380.0,
+     "inst_trust": 1409.0,
+     "inst_bank": 16.0,
+     "inst_other_fin": 170.0,
+     "inst_pension": 233.0,
+     "other_corp": 16422.0,
+     "tradingValue": 174342.0,
+     "cum": {
+      "individual": 188501.0,
+      "foreign": -702249.0,
+      "institution": 51949.0
+     }
+    },
+    {
+     "date": "2026-10-02",
+     "individual": -17897.0,
+     "foreign": -1080.0,
+     "institution": 4155.0,
+     "inst_fin_inv": 4453.0,
+     "inst_insurance": -58.0,
+     "inst_trust": -980.0,
+     "inst_bank": 12.0,
+     "inst_other_fin": 156.0,
+     "inst_pension": 572.0,
+     "other_corp": 14822.0,
+     "tradingValue": 158330.0,
+     "cum": {
+      "individual": 170604.0,
+      "foreign": -703329.0,
+      "institution": 56104.0
+     }
+    },
+    {
+     "date": "2026-10-06",
+     "individual": 7441.0,
+     "foreign": -17575.0,
+     "institution": -39.0,
+     "inst_fin_inv": 1588.0,
+     "inst_insurance": 53.0,
+     "inst_trust": -1192.0,
+     "inst_bank": -1.0,
+     "inst_other_fin": 128.0,
+     "inst_pension": -615.0,
+     "other_corp": 10173.0,
+     "tradingValue": 197109.0,
+     "cum": {
+      "individual": 178045.0,
+      "foreign": -720904.0,
+      "institution": 56065.0
+     }
+    },
+    {
+     "date": "2026-10-07",
+     "individual": 26183.0,
+     "foreign": -26188.0,
+     "institution": -7101.0,
+     "inst_fin_inv": -3201.0,
+     "inst_insurance": -599.0,
+     "inst_trust": -582.0,
+     "inst_bank": -6.0,
+     "inst_other_fin": 83.0,
+     "inst_pension": -2796.0,
+     "other_corp": 7105.0,
+     "tradingValue": 204491.0,
+     "cum": {
+      "individual": 204228.0,
+      "foreign": -747092.0,
+      "institution": 48964.0
+     }
+    },
+    {
+     "date": "2026-10-08",
+     "individual": 29972.0,
+     "foreign": -20704.0,
+     "institution": -16789.0,
+     "inst_fin_inv": -20945.0,
+     "inst_insurance": 109.0,
+     "inst_trust": 4246.0,
+     "inst_bank": -16.0,
+     "inst_other_fin": 134.0,
+     "inst_pension": -316.0,
+     "other_corp": 7521.0,
+     "tradingValue": 239508.0,
+     "cum": {
+      "individual": 234200.0,
+      "foreign": -767796.0,
+      "institution": 32175.0
+     }
+    },
+    {
+     "date": "2026-10-12",
+     "individual": 14857.0,
+     "foreign": -20103.0,
+     "institution": -1345.0,
+     "inst_fin_inv": 4117.0,
+     "inst_insurance": 1331.0,
+     "inst_trust": -8405.0,
+     "inst_bank": 47.0,
+     "inst_other_fin": 115.0,
+     "inst_pension": 1451.0,
+     "other_corp": 6590.0,
+     "tradingValue": 221923.0,
+     "cum": {
+      "individual": 249057.0,
+      "foreign": -787899.0,
+      "institution": 30830.0
+     }
+    },
+    {
+     "date": "2026-10-13",
+     "individual": 23169.0,
+     "foreign": -45789.0,
+     "institution": 16685.0,
+     "inst_fin_inv": 19361.0,
+     "inst_insurance": 962.0,
+     "inst_trust": -4177.0,
+     "inst_bank": -193.0,
+     "inst_other_fin": 217.0,
+     "inst_pension": 514.0,
+     "other_corp": 5935.0,
+     "tradingValue": 279220.0,
+     "cum": {
+      "individual": 272226.0,
+      "foreign": -833688.0,
+      "institution": 47515.0
+     }
+    },
+    {
+     "date": "2026-10-14",
+     "individual": -3203.0,
+     "foreign": -11614.0,
+     "institution": 7876.0,
+     "inst_fin_inv": 4994.0,
+     "inst_insurance": 1093.0,
+     "inst_trust": 1422.0,
+     "inst_bank": 38.0,
+     "inst_other_fin": 176.0,
+     "inst_pension": 152.0,
+     "other_corp": 6942.0,
+     "tradingValue": 205270.0,
+     "cum": {
+      "individual": 269023.0,
+      "foreign": -845302.0,
+      "institution": 55391.0
+     }
+    },
+    {
+     "date": "2026-10-15",
+     "individual": 13967.0,
+     "foreign": -37637.0,
+     "institution": 17176.0,
+     "inst_fin_inv": 21251.0,
+     "inst_insurance": 1038.0,
+     "inst_trust": -5260.0,
+     "inst_bank": -146.0,
+     "inst_other_fin": -58.0,
+     "inst_pension": 350.0,
+     "other_corp": 6494.0,
+     "tradingValue": 282890.0,
+     "cum": {
+      "individual": 282990.0,
+      "foreign": -882939.0,
+      "institution": 72567.0
+     }
+    },
+    {
+     "date": "2026-10-16",
+     "individual": -5126.0,
+     "foreign": 3637.0,
+     "institution": -6815.0,
+     "inst_fin_inv": -9560.0,
+     "inst_insurance": 555.0,
+     "inst_trust": 3723.0,
+     "inst_bank": 82.0,
+     "inst_other_fin": 63.0,
+     "inst_pension": -1677.0,
+     "other_corp": 8304.0,
+     "tradingValue": 205754.0,
+     "cum": {
+      "individual": 277864.0,
+      "foreign": -879302.0,
+      "institution": 65752.0
+     }
+    },
+    {
+     "date": "2026-10-19",
+     "individual": -11767.0,
+     "foreign": 947.0,
+     "institution": 5302.0,
+     "inst_fin_inv": 903.0,
+     "inst_insurance": 573.0,
+     "inst_trust": 1650.0,
+     "inst_bank": 14.0,
+     "inst_other_fin": 10.0,
+     "inst_pension": 2151.0,
+     "other_corp": 5518.0,
+     "tradingValue": 183198.0,
+     "cum": {
+      "individual": 266097.0,
+      "foreign": -878355.0,
+      "institution": 71054.0
+     }
+    },
+    {
+     "date": "2026-10-20",
+     "individual": 8475.0,
+     "foreign": -4884.0,
+     "institution": -9901.0,
+     "inst_fin_inv": -2750.0,
+     "inst_insurance": 593.0,
+     "inst_trust": -7091.0,
+     "inst_bank": -63.0,
+     "inst_other_fin": -38.0,
+     "inst_pension": -553.0,
+     "other_corp": 6310.0,
+     "tradingValue": 167687.0,
+     "cum": {
+      "individual": 274572.0,
+      "foreign": -883239.0,
+      "institution": 61153.0
+     }
+    },
+    {
+     "date": "2026-10-21",
+     "individual": -11159.0,
+     "foreign": 6462.0,
+     "institution": -781.0,
+     "inst_fin_inv": -5454.0,
+     "inst_insurance": 650.0,
+     "inst_trust": 4917.0,
+     "inst_bank": -43.0,
+     "inst_other_fin": -1.0,
+     "inst_pension": -850.0,
+     "other_corp": 5478.0,
+     "tradingValue": 176947.0,
+     "cum": {
+      "individual": 263413.0,
+      "foreign": -876777.0,
+      "institution": 60372.0
+     }
+    },
+    {
+     "date": "2026-10-22",
+     "individual": 3666.0,
+     "foreign": 505.0,
+     "institution": -4599.0,
+     "inst_fin_inv": -3679.0,
+     "inst_insurance": 739.0,
+     "inst_trust": -2908.0,
+     "inst_bank": -19.0,
+     "inst_other_fin": -46.0,
+     "inst_pension": 1313.0,
+     "other_corp": 428.0,
+     "tradingValue": 143741.0,
+     "cum": {
+      "individual": 267079.0,
+      "foreign": -876272.0,
+      "institution": 55773.0
+     }
+    },
+    {
+     "date": "2026-10-23",
+     "individual": 422.0,
+     "foreign": -9811.0,
+     "institution": 8682.0,
+     "inst_fin_inv": 5549.0,
+     "inst_insurance": 830.0,
+     "inst_trust": 1710.0,
+     "inst_bank": -5.0,
+     "inst_other_fin": 68.0,
+     "inst_pension": 529.0,
+     "other_corp": 708.0,
+     "tradingValue": 170241.0,
+     "cum": {
+      "individual": 267501.0,
+      "foreign": -886083.0,
+      "institution": 64455.0
+     }
+    },
+    {
+     "date": "2026-10-26",
+     "individual": 331.0,
+     "foreign": -6827.0,
+     "institution": 6131.0,
+     "inst_fin_inv": 6767.0,
+     "inst_insurance": 37.0,
+     "inst_trust": -1100.0,
+     "inst_bank": -27.0,
+     "inst_other_fin": 50.0,
+     "inst_pension": 403.0,
+     "other_corp": 364.0,
+     "tradingValue": 125376.0,
+     "cum": {
+      "individual": 267832.0,
+      "foreign": -892910.0,
+      "institution": 70586.0
+     }
+    },
+    {
+     "date": "2026-10-27",
+     "individual": -9407.0,
+     "foreign": 5826.0,
+     "institution": 2824.0,
+     "inst_fin_inv": 1599.0,
+     "inst_insurance": -42.0,
+     "inst_trust": 2518.0,
+     "inst_bank": -30.0,
+     "inst_other_fin": 44.0,
+     "inst_pension": -1265.0,
+     "other_corp": 757.0,
+     "tradingValue": 159798.0,
+     "cum": {
+      "individual": 258425.0,
+      "foreign": -887084.0,
+      "institution": 73410.0
+     }
+    },
+    {
+     "date": "2026-10-28",
+     "individual": -17037.0,
+     "foreign": 7677.0,
+     "institution": 9131.0,
+     "inst_fin_inv": 6641.0,
+     "inst_insurance": 208.0,
+     "inst_trust": 1486.0,
+     "inst_bank": 42.0,
+     "inst_other_fin": -56.0,
+     "inst_pension": 811.0,
+     "other_corp": 230.0,
+     "tradingValue": 207601.0,
+     "cum": {
+      "individual": 241388.0,
+      "foreign": -879407.0,
+      "institution": 82541.0
+     }
+    },
+    {
+     "date": "2026-10-29",
+     "individual": -429.0,
+     "foreign": 1221.0,
+     "institution": -4132.0,
+     "inst_fin_inv": -2462.0,
+     "inst_insurance": 114.0,
+     "inst_trust": -630.0,
+     "inst_bank": -30.0,
+     "inst_other_fin": 157.0,
+     "inst_pension": -1281.0,
+     "other_corp": 3340.0,
+     "tradingValue": 256894.0,
+     "cum": {
+      "individual": 240959.0,
+      "foreign": -878186.0,
+      "institution": 78409.0
+     }
+    },
+    {
+     "date": "2026-10-30",
+     "individual": 6028.0,
+     "foreign": -16149.0,
+     "institution": 7540.0,
+     "inst_fin_inv": 3481.0,
+     "inst_insurance": 125.0,
+     "inst_trust": -5081.0,
+     "inst_bank": -33.0,
+     "inst_other_fin": 119.0,
+     "inst_pension": 8929.0,
+     "other_corp": 2581.0,
+     "tradingValue": 199806.0,
+     "cum": {
+      "individual": 246987.0,
+      "foreign": -894335.0,
+      "institution": 85949.0
+     }
+    },
+    {
+     "date": "2026-11-02",
+     "individual": -13303.0,
+     "foreign": -3845.0,
+     "institution": 12257.0,
+     "inst_fin_inv": 5704.0,
+     "inst_insurance": 309.0,
+     "inst_trust": 4304.0,
+     "inst_bank": 39.0,
+     "inst_other_fin": 202.0,
+     "inst_pension": 1699.0,
+     "other_corp": 4890.0,
+     "tradingValue": 154257.0,
+     "cum": {
+      "individual": 233684.0,
+      "foreign": -898180.0,
+      "institution": 98206.0
+     }
+    },
+    {
+     "date": "2026-11-03",
+     "individual": 16388.0,
+     "foreign": -15086.0,
+     "institution": -4941.0,
+     "inst_fin_inv": -3279.0,
+     "inst_insurance": 188.0,
+     "inst_trust": -2972.0,
+     "inst_bank": -77.0,
+     "inst_other_fin": 62.0,
+     "inst_pension": 1138.0,
+     "other_corp": 3639.0,
+     "tradingValue": 146211.0,
+     "cum": {
+      "individual": 250072.0,
+      "foreign": -913266.0,
+      "institution": 93265.0
+     }
+    },
+    {
+     "date": "2026-11-04",
+     "individual": 9629.0,
+     "foreign": -24528.0,
+     "institution": 11334.0,
+     "inst_fin_inv": 6927.0,
+     "inst_insurance": 597.0,
+     "inst_trust": 2871.0,
+     "inst_bank": 44.0,
+     "inst_other_fin": 155.0,
+     "inst_pension": 740.0,
+     "other_corp": 3565.0,
+     "tradingValue": 237417.0,
+     "cum": {
+      "individual": 259701.0,
+      "foreign": -937794.0,
+      "institution": 104599.0
+     }
+    },
+    {
+     "date": "2026-11-05",
+     "individual": 22087.0,
+     "foreign": -33733.0,
+     "institution": 8819.0,
+     "inst_fin_inv": 11443.0,
+     "inst_insurance": 300.0,
+     "inst_trust": -4623.0,
+     "inst_bank": 77.0,
+     "inst_other_fin": 20.0,
+     "inst_pension": 1602.0,
+     "other_corp": 2827.0,
+     "tradingValue": 234455.0,
+     "cum": {
+      "individual": 281788.0,
+      "foreign": -971527.0,
+      "institution": 113418.0
+     }
+    },
+    {
+     "date": "2026-11-06",
+     "individual": 5207.0,
+     "foreign": -26892.0,
+     "institution": 17092.0,
+     "inst_fin_inv": 16249.0,
+     "inst_insurance": 631.0,
+     "inst_trust": -2734.0,
+     "inst_bank": -35.0,
+     "inst_other_fin": 108.0,
+     "inst_pension": 2874.0,
+     "other_corp": 4593.0,
+     "tradingValue": 287028.0,
+     "cum": {
+      "individual": 286995.0,
+      "foreign": -998419.0,
+      "institution": 130510.0
+     }
+    },
+    {
+     "date": "2026-11-09",
+     "individual": -6886.0,
+     "foreign": -5256.0,
+     "institution": 7535.0,
+     "inst_fin_inv": 11456.0,
+     "inst_insurance": 402.0,
+     "inst_trust": -2402.0,
+     "inst_bank": -40.0,
+     "inst_other_fin": -358.0,
+     "inst_pension": -1523.0,
+     "other_corp": 4607.0,
+     "tradingValue": 184243.0,
+     "cum": {
+      "individual": 280109.0,
+      "foreign": -1003675.0,
+      "institution": 138045.0
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "individual": -13947.0,
+     "foreign": 4439.0,
+     "institution": 4642.0,
+     "inst_fin_inv": 741.0,
+     "inst_insurance": 433.0,
+     "inst_trust": 4455.0,
+     "inst_bank": 31.0,
+     "inst_other_fin": 86.0,
+     "inst_pension": -1104.0,
+     "other_corp": 4867.0,
+     "tradingValue": 168855.0,
+     "cum": {
+      "individual": 266162.0,
+      "foreign": -999236.0,
+      "institution": 142687.0
+     }
+    },
+    {
+     "date": "2026-11-11",
+     "individual": -7145.0,
+     "foreign": 6729.0,
+     "institution": -5034.0,
+     "inst_fin_inv": -5419.0,
+     "inst_insurance": 190.0,
+     "inst_trust": 1134.0,
+     "inst_bank": -52.0,
+     "inst_other_fin": 103.0,
+     "inst_pension": -990.0,
+     "other_corp": 5450.0,
+     "tradingValue": 170828.0,
+     "cum": {
+      "individual": 259017.0,
+      "foreign": -992507.0,
+      "institution": 137653.0
+     }
+    },
+    {
+     "date": "2026-11-12",
+     "individual": -2689.0,
+     "foreign": 4123.0,
+     "institution": -6624.0,
+     "inst_fin_inv": -9463.0,
+     "inst_insurance": -129.0,
+     "inst_trust": 2845.0,
+     "inst_bank": -47.0,
+     "inst_other_fin": 196.0,
+     "inst_pension": -27.0,
+     "other_corp": 5190.0,
+     "tradingValue": 211706.0,
+     "cum": {
+      "individual": 256328.0,
+      "foreign": -988384.0,
+      "institution": 131029.0
+     }
+    },
+    {
+     "date": "2026-11-13",
+     "individual": 145.0,
+     "foreign": -5419.0,
+     "institution": -59.0,
+     "inst_fin_inv": -1224.0,
+     "inst_insurance": -127.0,
+     "inst_trust": -964.0,
+     "inst_bank": 12.0,
+     "inst_other_fin": 134.0,
+     "inst_pension": 2109.0,
+     "other_corp": 5333.0,
+     "tradingValue": 164520.0,
+     "cum": {
+      "individual": 256473.0,
+      "foreign": -993803.0,
+      "institution": 130970.0
+     }
+    },
+    {
+     "date": "2026-11-16",
+     "individual": 12904.0,
+     "foreign": -13287.0,
+     "institution": -4562.0,
+     "inst_fin_inv": 5328.0,
+     "inst_insurance": 13.0,
+     "inst_trust": -4229.0,
+     "inst_bank": -29.0,
+     "inst_other_fin": 3.0,
+     "inst_pension": -5647.0,
+     "other_corp": 4945.0,
+     "tradingValue": 163870.0,
+     "cum": {
+      "individual": 269377.0,
+      "foreign": -1007090.0,
+      "institution": 126408.0
+     }
+    },
+    {
+     "date": "2026-11-17",
+     "individual": 4310.0,
+     "foreign": -14190.0,
+     "institution": 5134.0,
+     "inst_fin_inv": 7675.0,
+     "inst_insurance": 174.0,
+     "inst_trust": -2286.0,
+     "inst_bank": -38.0,
+     "inst_other_fin": -306.0,
+     "inst_pension": -84.0,
+     "other_corp": 4746.0,
+     "tradingValue": 147720.0,
+     "cum": {
+      "individual": 273687.0,
+      "foreign": -1021280.0,
+      "institution": 131542.0
+     }
+    },
+    {
+     "date": "2026-11-18",
+     "individual": -6169.0,
+     "foreign": -3405.0,
+     "institution": 4926.0,
+     "inst_fin_inv": 3069.0,
+     "inst_insurance": -223.0,
+     "inst_trust": 1371.0,
+     "inst_bank": -46.0,
+     "inst_other_fin": 95.0,
+     "inst_pension": 660.0,
+     "other_corp": 4648.0,
+     "tradingValue": 155300.0,
+     "cum": {
+      "individual": 267518.0,
+      "foreign": -1024685.0,
+      "institution": 136468.0
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "individual": -560.0,
+     "foreign": -4086.0,
+     "institution": 120.0,
+     "inst_fin_inv": 536.0,
+     "inst_insurance": 298.0,
+     "inst_trust": 66.0,
+     "inst_bank": 5.0,
+     "inst_other_fin": -14.0,
+     "inst_pension": -772.0,
+     "other_corp": 4526.0,
+     "tradingValue": 132025.0,
+     "cum": {
+      "individual": 266958.0,
+      "foreign": -1028771.0,
+      "institution": 136588.0
+     }
+    },
+    {
+     "date": "2026-11-20",
+     "individual": 15381.0,
+     "foreign": -10956.0,
+     "institution": -9330.0,
+     "inst_fin_inv": -4477.0,
+     "inst_insurance": -311.0,
+     "inst_trust": -5291.0,
+     "inst_bank": -11.0,
+     "inst_other_fin": -85.0,
+     "inst_pension": 845.0,
+     "other_corp": 4905.0,
+     "tradingValue": 148669.0,
+     "cum": {
+      "individual": 282339.0,
+      "foreign": -1039727.0,
+      "institution": 127258.0
+     }
+    },
+    {
+     "date": "2026-11-23",
+     "individual": -3532.0,
+     "foreign": -2560.0,
+     "institution": 1758.0,
+     "inst_fin_inv": 4695.0,
+     "inst_insurance": 568.0,
+     "inst_trust": -1588.0,
+     "inst_bank": -27.0,
+     "inst_other_fin": -312.0,
+     "inst_pension": -1577.0,
+     "other_corp": 4334.0,
+     "tradingValue": 159853.0,
+     "cum": {
+      "individual": 278807.0,
+      "foreign": -1042287.0,
+      "institution": 129016.0
+     }
+    },
+    {
+     "date": "2026-11-24",
+     "individual": -21350.0,
+     "foreign": 8130.0,
+     "institution": 8734.0,
+     "inst_fin_inv": 2571.0,
+     "inst_insurance": -1.0,
+     "inst_trust": 3323.0,
+     "inst_bank": -30.0,
+     "inst_other_fin": -153.0,
+     "inst_pension": 3024.0,
+     "other_corp": 4486.0,
+     "tradingValue": 156114.0,
+     "cum": {
+      "individual": 257457.0,
+      "foreign": -1034157.0,
+      "institution": 137750.0
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "individual": 13449.0,
+     "foreign": -18193.0,
+     "institution": 39.0,
+     "inst_fin_inv": 3714.0,
+     "inst_insurance": 362.0,
+     "inst_trust": -4365.0,
+     "inst_bank": -53.0,
+     "inst_other_fin": -69.0,
+     "inst_pension": 451.0,
+     "other_corp": 4704.0,
+     "tradingValue": 156550.0,
+     "cum": {
+      "individual": 270906.0,
+      "foreign": -1052350.0,
+      "institution": 137789.0
+     }
+    },
+    {
+     "date": "2026-11-26",
+     "individual": -10748.0,
+     "foreign": -880.0,
+     "institution": 7529.0,
+     "inst_fin_inv": 6248.0,
+     "inst_insurance": 374.0,
+     "inst_trust": 1097.0,
+     "inst_bank": 76.0,
+     "inst_other_fin": -46.0,
+     "inst_pension": -220.0,
+     "other_corp": 4098.0,
+     "tradingValue": 127559.0,
+     "cum": {
+      "individual": 260158.0,
+      "foreign": -1053230.0,
+      "institution": 145318.0
+     }
+    },
+    {
+     "date": "2026-11-27",
+     "individual": -17916.0,
+     "foreign": 11625.0,
+     "institution": 2190.0,
+     "inst_fin_inv": -5634.0,
+     "inst_insurance": 458.0,
+     "inst_trust": 4336.0,
+     "inst_bank": 22.0,
+     "inst_other_fin": 125.0,
+     "inst_pension": 2883.0,
+     "other_corp": 4101.0,
+     "tradingValue": 134593.0,
+     "cum": {
+      "individual": 242242.0,
+      "foreign": -1041605.0,
+      "institution": 147508.0
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "individual": -27870.0,
+     "foreign": 29596.0,
+     "institution": -10237.0,
+     "inst_fin_inv": -17222.0,
+     "inst_insurance": -53.0,
+     "inst_trust": 4394.0,
+     "inst_bank": 62.0,
+     "inst_other_fin": 129.0,
+     "inst_pension": 2453.0,
+     "other_corp": 8511.0,
+     "tradingValue": 239192.0,
+     "cum": {
+      "individual": 214372.0,
+      "foreign": -1012009.0,
+      "institution": 137271.0
+     }
+    },
+    {
+     "date": "2026-12-01",
+     "individual": -13921.0,
+     "foreign": 9571.0,
+     "institution": -4366.0,
+     "inst_fin_inv": -7247.0,
+     "inst_insurance": -278.0,
+     "inst_trust": -1641.0,
+     "inst_bank": 3.0,
+     "inst_other_fin": 49.0,
+     "inst_pension": 4748.0,
+     "other_corp": 8716.0,
+     "tradingValue": 196875.0,
+     "cum": {
+      "individual": 200451.0,
+      "foreign": -1002438.0,
+      "institution": 132905.0
+     }
+    },
+    {
+     "date": "2026-12-02",
+     "individual": -9320.0,
+     "foreign": 10197.0,
+     "institution": -9737.0,
+     "inst_fin_inv": -9399.0,
+     "inst_insurance": 35.0,
+     "inst_trust": -880.0,
+     "inst_bank": 49.0,
+     "inst_other_fin": 69.0,
+     "inst_pension": 390.0,
+     "other_corp": 8861.0,
+     "tradingValue": 183471.0,
+     "cum": {
+      "individual": 191131.0,
+      "foreign": -992241.0,
+      "institution": 123168.0
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "individual": -22751.0,
+     "foreign": 6572.0,
+     "institution": 6814.0,
+     "inst_fin_inv": 4046.0,
+     "inst_insurance": -351.0,
+     "inst_trust": 474.0,
+     "inst_bank": 5.0,
+     "inst_other_fin": 53.0,
+     "inst_pension": 2587.0,
+     "other_corp": 9365.0,
+     "tradingValue": 189796.0,
+     "cum": {
+      "individual": 168380.0,
+      "foreign": -985669.0,
+      "institution": 129982.0
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "individual": -4142.0,
+     "foreign": -10079.0,
+     "institution": 4706.0,
+     "inst_fin_inv": 7003.0,
+     "inst_insurance": -388.0,
+     "inst_trust": -4583.0,
+     "inst_bank": 26.0,
+     "inst_other_fin": 79.0,
+     "inst_pension": 2570.0,
+     "other_corp": 9515.0,
+     "tradingValue": 258347.0,
+     "cum": {
+      "individual": 164238.0,
+      "foreign": -995748.0,
+      "institution": 134688.0
+     }
+    },
+    {
+     "date": "2026-12-07",
+     "individual": 81.0,
+     "foreign": -5946.0,
+     "institution": -3034.0,
+     "inst_fin_inv": -2396.0,
+     "inst_insurance": -252.0,
+     "inst_trust": 84.0,
+     "inst_bank": 58.0,
+     "inst_other_fin": 116.0,
+     "inst_pension": -644.0,
+     "other_corp": 8899.0,
+     "tradingValue": 155592.0,
+     "cum": {
+      "individual": 164319.0,
+      "foreign": -1001694.0,
+      "institution": 131654.0
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "individual": -1523.0,
+     "foreign": -10520.0,
+     "institution": 2850.0,
+     "inst_fin_inv": -950.0,
+     "inst_insurance": 476.0,
+     "inst_trust": 1859.0,
+     "inst_bank": 41.0,
+     "inst_other_fin": 124.0,
+     "inst_pension": 1300.0,
+     "other_corp": 9192.0,
+     "tradingValue": 147861.0,
+     "cum": {
+      "individual": 162796.0,
+      "foreign": -1012214.0,
+      "institution": 134504.0
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "individual": 3409.0,
+     "foreign": -9306.0,
+     "institution": -3592.0,
+     "inst_fin_inv": -3680.0,
+     "inst_insurance": 173.0,
+     "inst_trust": 256.0,
+     "inst_bank": 26.0,
+     "inst_other_fin": 136.0,
+     "inst_pension": -503.0,
+     "other_corp": 9489.0,
+     "tradingValue": 124658.0,
+     "cum": {
+      "individual": 166205.0,
+      "foreign": -1021520.0,
+      "institution": 130912.0
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "individual": -5682.0,
+     "foreign": -5429.0,
+     "institution": 1575.0,
+     "inst_fin_inv": -4120.0,
+     "inst_insurance": 792.0,
+     "inst_trust": 5423.0,
+     "inst_bank": 3.0,
+     "inst_other_fin": 113.0,
+     "inst_pension": -637.0,
+     "other_corp": 9536.0,
+     "tradingValue": 204431.0,
+     "cum": {
+      "individual": 160523.0,
+      "foreign": -1026949.0,
+      "institution": 132487.0
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "individual": 23093.0,
+     "foreign": -26647.0,
+     "institution": -5203.0,
+     "inst_fin_inv": -4403.0,
+     "inst_insurance": 282.0,
+     "inst_trust": -3893.0,
+     "inst_bank": 1.0,
+     "inst_other_fin": 125.0,
+     "inst_pension": 2684.0,
+     "other_corp": 8758.0,
+     "tradingValue": 149829.0,
+     "cum": {
+      "individual": 183616.0,
+      "foreign": -1053596.0,
+      "institution": 127284.0
+     }
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "individual": 23093.0,
+    "foreign": -26647.0,
+    "institution": -5203.0,
+    "inst_fin_inv": -4403.0,
+    "inst_insurance": 282.0,
+    "inst_trust": -3893.0,
+    "inst_bank": 1.0,
+    "inst_other_fin": 125.0,
+    "inst_pension": 2684.0,
+    "other_corp": 8758.0,
+    "tradingValue": 149829.0,
+    "cum": {
+     "individual": 183616.0,
+     "foreign": -1053596.0,
+     "institution": 127284.0
+    }
+   },
+   "streaks": {
+    "individual": {
+     "days": 1,
+     "side": "buy",
+     "total": 23093.0,
+     "rarity": {
+      "since": "2009-03",
+      "pctRuns": 100.0,
+      "longest": {
+       "buy": {
+        "days": 17,
+        "ended": "2012-05-24"
+       },
+       "sell": {
+        "days": 19,
+        "ended": "2013-09-23"
+       }
+      }
+     }
+    },
+    "foreign": {
+     "days": 6,
+     "side": "sell",
+     "total": -67927.0,
+     "rarity": {
+      "since": "2009-03",
+      "pctRuns": 12.23,
+      "longest": {
+       "buy": {
+        "days": 44,
+        "ended": "2013-10-30"
+       },
+       "sell": {
+        "days": 30,
+        "ended": "2020-04-16"
+       }
+      }
+     }
+    },
+    "institution": {
+     "days": 1,
+     "side": "sell",
+     "total": -5203.0,
+     "rarity": {
+      "since": "2009-03",
+      "pctRuns": 100.0,
+      "longest": {
+       "buy": {
+        "days": 16,
+        "ended": "2013-12-26"
+       },
+       "sell": {
+        "days": 21,
+        "ended": "2013-10-10"
+       }
+      }
+     }
+    },
+    "other_corp": {
+     "days": 67,
+     "side": "buy",
+     "total": 578188.0,
+     "rarity": {
+      "since": "2009-03",
+      "pctRuns": 0.0,
+      "longest": {
+       "buy": {
+        "days": 58,
+        "ended": "2025-04-24"
+       },
+       "sell": {
+        "days": 17,
+        "ended": "2010-12-28"
+       }
+      }
+     }
+    }
+   },
+   "intraday": {
+    "date": "2026-12-11",
+    "open": "09:00",
+    "close": "15:30",
+    "points": [
+     {
+      "t": "09:04",
+      "individual": 2783.0,
+      "foreign": -2504.0,
+      "institution": -433.0,
+      "other_corp": 154.0
+     },
+     {
+      "t": "09:10",
+      "individual": 4187.0,
+      "foreign": -2880.0,
+      "institution": -1598.0,
+      "other_corp": 290.0
+     },
+     {
+      "t": "09:15",
+      "individual": 5302.0,
+      "foreign": -3976.0,
+      "institution": -1707.0,
+      "other_corp": 381.0
+     },
+     {
+      "t": "09:19",
+      "individual": 5779.0,
+      "foreign": -4516.0,
+      "institution": -1734.0,
+      "other_corp": 471.0
+     },
+     {
+      "t": "09:25",
+      "individual": 6349.0,
+      "foreign": -5037.0,
+      "institution": -2080.0,
+      "other_corp": 768.0
+     },
+     {
+      "t": "09:30",
+      "individual": 6422.0,
+      "foreign": -5280.0,
+      "institution": -2041.0,
+      "other_corp": 899.0
+     },
+     {
+      "t": "09:34",
+      "individual": 7051.0,
+      "foreign": -5731.0,
+      "institution": -2478.0,
+      "other_corp": 1158.0
+     },
+     {
+      "t": "09:40",
+      "individual": 7219.0,
+      "foreign": -6094.0,
+      "institution": -2523.0,
+      "other_corp": 1398.0
+     },
+     {
+      "t": "09:45",
+      "individual": 7215.0,
+      "foreign": -6408.0,
+      "institution": -2319.0,
+      "other_corp": 1512.0
+     },
+     {
+      "t": "09:49",
+      "individual": 7426.0,
+      "foreign": -6631.0,
+      "institution": -2386.0,
+      "other_corp": 1591.0
+     },
+     {
+      "t": "09:55",
+      "individual": 7374.0,
+      "foreign": -6828.0,
+      "institution": -2268.0,
+      "other_corp": 1722.0
+     },
+     {
+      "t": "10:00",
+      "individual": 7750.0,
+      "foreign": -7237.0,
+      "institution": -2382.0,
+      "other_corp": 1869.0
+     },
+     {
+      "t": "10:04",
+      "individual": 7914.0,
+      "foreign": -7742.0,
+      "institution": -2146.0,
+      "other_corp": 1974.0
+     },
+     {
+      "t": "10:10",
+      "individual": 8499.0,
+      "foreign": -8190.0,
+      "institution": -2438.0,
+      "other_corp": 2129.0
+     },
+     {
+      "t": "10:15",
+      "individual": 8713.0,
+      "foreign": -8443.0,
+      "institution": -2499.0,
+      "other_corp": 2229.0
+     },
+     {
+      "t": "10:19",
+      "individual": 9055.0,
+      "foreign": -8752.0,
+      "institution": -2646.0,
+      "other_corp": 2343.0
+     },
+     {
+      "t": "10:25",
+      "individual": 9252.0,
+      "foreign": -9247.0,
+      "institution": -2497.0,
+      "other_corp": 2492.0
+     },
+     {
+      "t": "10:30",
+      "individual": 10275.0,
+      "foreign": -9922.0,
+      "institution": -2975.0,
+      "other_corp": 2621.0
+     },
+     {
+      "t": "10:34",
+      "individual": 10465.0,
+      "foreign": -10330.0,
+      "institution": -2870.0,
+      "other_corp": 2736.0
+     },
+     {
+      "t": "10:40",
+      "individual": 10783.0,
+      "foreign": -10633.0,
+      "institution": -3035.0,
+      "other_corp": 2885.0
+     },
+     {
+      "t": "10:45",
+      "individual": 11843.0,
+      "foreign": -11329.0,
+      "institution": -3499.0,
+      "other_corp": 2985.0
+     },
+     {
+      "t": "10:49",
+      "individual": 12577.0,
+      "foreign": -11830.0,
+      "institution": -3819.0,
+      "other_corp": 3072.0
+     },
+     {
+      "t": "10:55",
+      "individual": 13120.0,
+      "foreign": -12420.0,
+      "institution": -3933.0,
+      "other_corp": 3234.0
+     },
+     {
+      "t": "11:00",
+      "individual": 13215.0,
+      "foreign": -12641.0,
+      "institution": -3888.0,
+      "other_corp": 3314.0
+     },
+     {
+      "t": "11:04",
+      "individual": 13581.0,
+      "foreign": -12937.0,
+      "institution": -4070.0,
+      "other_corp": 3426.0
+     },
+     {
+      "t": "11:10",
+      "individual": 14094.0,
+      "foreign": -13453.0,
+      "institution": -4189.0,
+      "other_corp": 3548.0
+     },
+     {
+      "t": "11:15",
+      "individual": 14296.0,
+      "foreign": -13689.0,
+      "institution": -4268.0,
+      "other_corp": 3661.0
+     },
+     {
+      "t": "11:19",
+      "individual": 14426.0,
+      "foreign": -13846.0,
+      "institution": -4343.0,
+      "other_corp": 3763.0
+     },
+     {
+      "t": "11:25",
+      "individual": 14585.0,
+      "foreign": -14125.0,
+      "institution": -4376.0,
+      "other_corp": 3917.0
+     },
+     {
+      "t": "11:30",
+      "individual": 14595.0,
+      "foreign": -14369.0,
+      "institution": -4222.0,
+      "other_corp": 3996.0
+     },
+     {
+      "t": "11:34",
+      "individual": 14963.0,
+      "foreign": -14626.0,
+      "institution": -4494.0,
+      "other_corp": 4157.0
+     },
+     {
+      "t": "11:40",
+      "individual": 15075.0,
+      "foreign": -14844.0,
+      "institution": -4490.0,
+      "other_corp": 4260.0
+     },
+     {
+      "t": "11:45",
+      "individual": 15136.0,
+      "foreign": -15038.0,
+      "institution": -4484.0,
+      "other_corp": 4386.0
+     },
+     {
+      "t": "11:49",
+      "individual": 15348.0,
+      "foreign": -15250.0,
+      "institution": -4590.0,
+      "other_corp": 4492.0
+     },
+     {
+      "t": "11:55",
+      "individual": 15555.0,
+      "foreign": -15552.0,
+      "institution": -4628.0,
+      "other_corp": 4626.0
+     },
+     {
+      "t": "12:00",
+      "individual": 15660.0,
+      "foreign": -15749.0,
+      "institution": -4644.0,
+      "other_corp": 4734.0
+     },
+     {
+      "t": "12:04",
+      "individual": 15949.0,
+      "foreign": -16102.0,
+      "institution": -4677.0,
+      "other_corp": 4830.0
+     },
+     {
+      "t": "12:10",
+      "individual": 16120.0,
+      "foreign": -16414.0,
+      "institution": -4680.0,
+      "other_corp": 4974.0
+     },
+     {
+      "t": "12:15",
+      "individual": 16635.0,
+      "foreign": -16823.0,
+      "institution": -4906.0,
+      "other_corp": 5094.0
+     },
+     {
+      "t": "12:19",
+      "individual": 16786.0,
+      "foreign": -17051.0,
+      "institution": -4897.0,
+      "other_corp": 5163.0
+     },
+     {
+      "t": "12:25",
+      "individual": 16816.0,
+      "foreign": -17335.0,
+      "institution": -4737.0,
+      "other_corp": 5256.0
+     },
+     {
+      "t": "12:30",
+      "individual": 16832.0,
+      "foreign": -17606.0,
+      "institution": -4566.0,
+      "other_corp": 5339.0
+     },
+     {
+      "t": "12:34",
+      "individual": 16843.0,
+      "foreign": -17799.0,
+      "institution": -4496.0,
+      "other_corp": 5452.0
+     },
+     {
+      "t": "12:40",
+      "individual": 16869.0,
+      "foreign": -18014.0,
+      "institution": -4431.0,
+      "other_corp": 5575.0
+     },
+     {
+      "t": "12:45",
+      "individual": 17042.0,
+      "foreign": -18254.0,
+      "institution": -4496.0,
+      "other_corp": 5707.0
+     },
+     {
+      "t": "12:49",
+      "individual": 17210.0,
+      "foreign": -18430.0,
+      "institution": -4646.0,
+      "other_corp": 5866.0
+     },
+     {
+      "t": "12:55",
+      "individual": 17395.0,
+      "foreign": -18573.0,
+      "institution": -4831.0,
+      "other_corp": 6009.0
+     },
+     {
+      "t": "13:00",
+      "individual": 17446.0,
+      "foreign": -18709.0,
+      "institution": -4832.0,
+      "other_corp": 6094.0
+     },
+     {
+      "t": "13:04",
+      "individual": 17665.0,
+      "foreign": -18887.0,
+      "institution": -4986.0,
+      "other_corp": 6208.0
+     },
+     {
+      "t": "13:10",
+      "individual": 17926.0,
+      "foreign": -19131.0,
+      "institution": -5131.0,
+      "other_corp": 6335.0
+     },
+     {
+      "t": "13:15",
+      "individual": 17888.0,
+      "foreign": -19289.0,
+      "institution": -5023.0,
+      "other_corp": 6424.0
+     },
+     {
+      "t": "13:19",
+      "individual": 17936.0,
+      "foreign": -19486.0,
+      "institution": -4971.0,
+      "other_corp": 6521.0
+     },
+     {
+      "t": "13:25",
+      "individual": 18155.0,
+      "foreign": -19744.0,
+      "institution": -5055.0,
+      "other_corp": 6644.0
+     },
+     {
+      "t": "13:30",
+      "individual": 18170.0,
+      "foreign": -19859.0,
+      "institution": -5064.0,
+      "other_corp": 6753.0
+     },
+     {
+      "t": "13:34",
+      "individual": 18253.0,
+      "foreign": -20006.0,
+      "institution": -5121.0,
+      "other_corp": 6875.0
+     },
+     {
+      "t": "13:40",
+      "individual": 18296.0,
+      "foreign": -20215.0,
+      "institution": -5056.0,
+      "other_corp": 6975.0
+     },
+     {
+      "t": "13:45",
+      "individual": 18462.0,
+      "foreign": -20431.0,
+      "institution": -5109.0,
+      "other_corp": 7079.0
+     },
+     {
+      "t": "13:49",
+      "individual": 18706.0,
+      "foreign": -20662.0,
+      "institution": -5237.0,
+      "other_corp": 7193.0
+     },
+     {
+      "t": "13:55",
+      "individual": 18914.0,
+      "foreign": -20962.0,
+      "institution": -5298.0,
+      "other_corp": 7346.0
+     },
+     {
+      "t": "14:00",
+      "individual": 19001.0,
+      "foreign": -21125.0,
+      "institution": -5341.0,
+      "other_corp": 7465.0
+     },
+     {
+      "t": "14:04",
+      "individual": 19011.0,
+      "foreign": -21261.0,
+      "institution": -5314.0,
+      "other_corp": 7564.0
+     },
+     {
+      "t": "14:10",
+      "individual": 19223.0,
+      "foreign": -21547.0,
+      "institution": -5382.0,
+      "other_corp": 7706.0
+     },
+     {
+      "t": "14:15",
+      "individual": 19302.0,
+      "foreign": -21701.0,
+      "institution": -5410.0,
+      "other_corp": 7810.0
+     },
+     {
+      "t": "14:19",
+      "individual": 19331.0,
+      "foreign": -21895.0,
+      "institution": -5318.0,
+      "other_corp": 7882.0
+     },
+     {
+      "t": "14:25",
+      "individual": 19457.0,
+      "foreign": -22180.0,
+      "institution": -5284.0,
+      "other_corp": 8007.0
+     },
+     {
+      "t": "14:30",
+      "individual": 19573.0,
+      "foreign": -22390.0,
+      "institution": -5298.0,
+      "other_corp": 8116.0
+     },
+     {
+      "t": "14:34",
+      "individual": 19869.0,
+      "foreign": -22687.0,
+      "institution": -5406.0,
+      "other_corp": 8224.0
+     },
+     {
+      "t": "14:40",
+      "individual": 19990.0,
+      "foreign": -23011.0,
+      "institution": -5319.0,
+      "other_corp": 8341.0
+     },
+     {
+      "t": "14:45",
+      "individual": 20151.0,
+      "foreign": -23220.0,
+      "institution": -5353.0,
+      "other_corp": 8422.0
+     },
+     {
+      "t": "14:49",
+      "individual": 20200.0,
+      "foreign": -23424.0,
+      "institution": -5357.0,
+      "other_corp": 8581.0
+     },
+     {
+      "t": "14:55",
+      "individual": 20346.0,
+      "foreign": -23582.0,
+      "institution": -5433.0,
+      "other_corp": 8668.0
+     },
+     {
+      "t": "15:00",
+      "individual": 20582.0,
+      "foreign": -23682.0,
+      "institution": -5574.0,
+      "other_corp": 8674.0
+     },
+     {
+      "t": "15:04",
+      "individual": 21023.0,
+      "foreign": -23803.0,
+      "institution": -5912.0,
+      "other_corp": 8691.0
+     },
+     {
+      "t": "15:10",
+      "individual": 21304.0,
+      "foreign": -24025.0,
+      "institution": -5950.0,
+      "other_corp": 8671.0
+     },
+     {
+      "t": "15:15",
+      "individual": 22008.0,
+      "foreign": -24452.0,
+      "institution": -6250.0,
+      "other_corp": 8695.0
+     },
+     {
+      "t": "15:19",
+      "individual": 22365.0,
+      "foreign": -24797.0,
+      "institution": -6273.0,
+      "other_corp": 8705.0
+     },
+     {
+      "t": "15:25",
+      "individual": 22447.0,
+      "foreign": -24801.0,
+      "institution": -6353.0,
+      "other_corp": 8707.0
+     },
+     {
+      "t": "15:30",
+      "individual": 23549.0,
+      "foreign": -26918.0,
+      "institution": -5392.0,
+      "other_corp": 8761.0
+     }
+    ],
+    "final": {
+     "t": "20:04",
+     "individual": 23093.0,
+     "foreign": -26647.0,
+     "institution": -5203.0,
+     "other_corp": 8758.0
+    },
+    "after": null
+   }
+  },
+  "KOSDAQ": {
+   "daily": [
+    {
+     "date": "2026-06-19",
+     "individual": 750.0,
+     "foreign": 4977.0,
+     "institution": -5838.0,
+     "inst_fin_inv": -2801.0,
+     "inst_insurance": -161.0,
+     "inst_trust": -2744.0,
+     "inst_bank": -6.0,
+     "inst_other_fin": -2.0,
+     "inst_pension": -125.0,
+     "other_corp": 112.0,
+     "tradingValue": 107046.0,
+     "cum": {
+      "individual": 750.0,
+      "foreign": 4977.0,
+      "institution": -5838.0
+     }
+    },
+    {
+     "date": "2026-06-22",
+     "individual": -4634.0,
+     "foreign": 3152.0,
+     "institution": 1456.0,
+     "inst_fin_inv": 1434.0,
+     "inst_insurance": 3.0,
+     "inst_trust": -246.0,
+     "inst_bank": 3.0,
+     "inst_other_fin": -68.0,
+     "inst_pension": 330.0,
+     "other_corp": 26.0,
+     "tradingValue": 91223.0,
+     "cum": {
+      "individual": -3884.0,
+      "foreign": 8129.0,
+      "institution": -4382.0
+     }
+    },
+    {
+     "date": "2026-06-23",
+     "individual": -3979.0,
+     "foreign": 2746.0,
+     "institution": 1329.0,
+     "inst_fin_inv": 3423.0,
+     "inst_insurance": -28.0,
+     "inst_trust": -1940.0,
+     "inst_bank": -7.0,
+     "inst_other_fin": -13.0,
+     "inst_pension": -107.0,
+     "other_corp": -96.0,
+     "tradingValue": 86555.0,
+     "cum": {
+      "individual": -7863.0,
+      "foreign": 10875.0,
+      "institution": -3053.0
+     }
+    },
+    {
+     "date": "2026-06-24",
+     "individual": -3184.0,
+     "foreign": -320.0,
+     "institution": 3363.0,
+     "inst_fin_inv": 2777.0,
+     "inst_insurance": 8.0,
+     "inst_trust": 292.0,
+     "inst_bank": 3.0,
+     "inst_other_fin": 6.0,
+     "inst_pension": 277.0,
+     "other_corp": 141.0,
+     "tradingValue": 70489.0,
+     "cum": {
+      "individual": -11047.0,
+      "foreign": 10555.0,
+      "institution": 310.0
+     }
+    },
+    {
+     "date": "2026-06-25",
+     "individual": 1452.0,
+     "foreign": 212.0,
+     "institution": -1707.0,
+     "inst_fin_inv": -1713.0,
+     "inst_insurance": 11.0,
+     "inst_trust": -155.0,
+     "inst_bank": -1.0,
+     "inst_other_fin": -2.0,
+     "inst_pension": 153.0,
+     "other_corp": 43.0,
+     "tradingValue": 70594.0,
+     "cum": {
+      "individual": -9595.0,
+      "foreign": 10767.0,
+      "institution": -1397.0
+     }
+    },
+    {
+     "date": "2026-06-26",
+     "individual": -6688.0,
+     "foreign": 3510.0,
+     "institution": 3084.0,
+     "inst_fin_inv": 3049.0,
+     "inst_insurance": 16.0,
+     "inst_trust": -244.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": -65.0,
+     "inst_pension": 331.0,
+     "other_corp": 95.0,
+     "tradingValue": 82466.0,
+     "cum": {
+      "individual": -16283.0,
+      "foreign": 14277.0,
+      "institution": 1687.0
+     }
+    },
+    {
+     "date": "2026-06-29",
+     "individual": -5272.0,
+     "foreign": 266.0,
+     "institution": 5043.0,
+     "inst_fin_inv": 5305.0,
+     "inst_insurance": 52.0,
+     "inst_trust": -861.0,
+     "inst_bank": -2.0,
+     "inst_other_fin": -13.0,
+     "inst_pension": 562.0,
+     "other_corp": -37.0,
+     "tradingValue": 81363.0,
+     "cum": {
+      "individual": -21555.0,
+      "foreign": 14543.0,
+      "institution": 6730.0
+     }
+    },
+    {
+     "date": "2026-06-30",
+     "individual": 3909.0,
+     "foreign": -2464.0,
+     "institution": -1428.0,
+     "inst_fin_inv": 1559.0,
+     "inst_insurance": 74.0,
+     "inst_trust": -3348.0,
+     "inst_bank": -5.0,
+     "inst_other_fin": -39.0,
+     "inst_pension": 330.0,
+     "other_corp": -17.0,
+     "tradingValue": 79528.0,
+     "cum": {
+      "individual": -17646.0,
+      "foreign": 12079.0,
+      "institution": 5302.0
+     }
+    },
+    {
+     "date": "2026-07-01",
+     "individual": -1082.0,
+     "foreign": 2472.0,
+     "institution": -1255.0,
+     "inst_fin_inv": 1537.0,
+     "inst_insurance": 49.0,
+     "inst_trust": -3331.0,
+     "inst_bank": 2.0,
+     "inst_other_fin": -12.0,
+     "inst_pension": 498.0,
+     "other_corp": -134.0,
+     "tradingValue": 118122.0,
+     "cum": {
+      "individual": -18728.0,
+      "foreign": 14551.0,
+      "institution": 4047.0
+     }
+    },
+    {
+     "date": "2026-07-02",
+     "individual": 4859.0,
+     "foreign": -1942.0,
+     "institution": -3091.0,
+     "inst_fin_inv": 1680.0,
+     "inst_insurance": -40.0,
+     "inst_trust": -3905.0,
+     "inst_bank": 4.0,
+     "inst_other_fin": -1.0,
+     "inst_pension": -829.0,
+     "other_corp": 173.0,
+     "tradingValue": 79838.0,
+     "cum": {
+      "individual": -13869.0,
+      "foreign": 12609.0,
+      "institution": 956.0
+     }
+    },
+    {
+     "date": "2026-07-03",
+     "individual": 1075.0,
+     "foreign": -202.0,
+     "institution": -1037.0,
+     "inst_fin_inv": -345.0,
+     "inst_insurance": -98.0,
+     "inst_trust": -323.0,
+     "inst_bank": 7.0,
+     "inst_other_fin": -1.0,
+     "inst_pension": -277.0,
+     "other_corp": 164.0,
+     "tradingValue": 68852.0,
+     "cum": {
+      "individual": -12794.0,
+      "foreign": 12407.0,
+      "institution": -81.0
+     }
+    },
+    {
+     "date": "2026-07-06",
+     "individual": 2591.0,
+     "foreign": -447.0,
+     "institution": -2244.0,
+     "inst_fin_inv": -603.0,
+     "inst_insurance": -145.0,
+     "inst_trust": -804.0,
+     "inst_bank": -5.0,
+     "inst_other_fin": -73.0,
+     "inst_pension": -615.0,
+     "other_corp": 100.0,
+     "tradingValue": 61568.0,
+     "cum": {
+      "individual": -10203.0,
+      "foreign": 11960.0,
+      "institution": -2325.0
+     }
+    },
+    {
+     "date": "2026-07-07",
+     "individual": -3616.0,
+     "foreign": 3742.0,
+     "institution": -100.0,
+     "inst_fin_inv": 1454.0,
+     "inst_insurance": -23.0,
+     "inst_trust": -1477.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": -11.0,
+     "inst_pension": -43.0,
+     "other_corp": -27.0,
+     "tradingValue": 63313.0,
+     "cum": {
+      "individual": -13819.0,
+      "foreign": 15702.0,
+      "institution": -2425.0
+     }
+    },
+    {
+     "date": "2026-07-08",
+     "individual": -1959.0,
+     "foreign": 3376.0,
+     "institution": -1453.0,
+     "inst_fin_inv": -87.0,
+     "inst_insurance": -70.0,
+     "inst_trust": -999.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": -9.0,
+     "inst_pension": -288.0,
+     "other_corp": 36.0,
+     "tradingValue": 61436.0,
+     "cum": {
+      "individual": -15778.0,
+      "foreign": 19078.0,
+      "institution": -3878.0
+     }
+    },
+    {
+     "date": "2026-07-09",
+     "individual": -3217.0,
+     "foreign": 221.0,
+     "institution": 3081.0,
+     "inst_fin_inv": 1488.0,
+     "inst_insurance": 83.0,
+     "inst_trust": 1218.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": 11.0,
+     "inst_pension": 284.0,
+     "other_corp": -86.0,
+     "tradingValue": 59008.0,
+     "cum": {
+      "individual": -18995.0,
+      "foreign": 19299.0,
+      "institution": -797.0
+     }
+    },
+    {
+     "date": "2026-07-10",
+     "individual": -4213.0,
+     "foreign": -1563.0,
+     "institution": 5825.0,
+     "inst_fin_inv": 1845.0,
+     "inst_insurance": 68.0,
+     "inst_trust": 3501.0,
+     "inst_bank": 5.0,
+     "inst_other_fin": -11.0,
+     "inst_pension": 416.0,
+     "other_corp": -49.0,
+     "tradingValue": 69030.0,
+     "cum": {
+      "individual": -23208.0,
+      "foreign": 17736.0,
+      "institution": 5028.0
+     }
+    },
+    {
+     "date": "2026-07-13",
+     "individual": 1833.0,
+     "foreign": -3878.0,
+     "institution": 1843.0,
+     "inst_fin_inv": -910.0,
+     "inst_insurance": 30.0,
+     "inst_trust": 2828.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": 2.0,
+     "inst_pension": -107.0,
+     "other_corp": 203.0,
+     "tradingValue": 74203.0,
+     "cum": {
+      "individual": -21375.0,
+      "foreign": 13858.0,
+      "institution": 6871.0
+     }
+    },
+    {
+     "date": "2026-07-14",
+     "individual": 698.0,
+     "foreign": -2471.0,
+     "institution": 1587.0,
+     "inst_fin_inv": 245.0,
+     "inst_insurance": -43.0,
+     "inst_trust": 1436.0,
+     "inst_bank": -32.0,
+     "inst_other_fin": -11.0,
+     "inst_pension": -9.0,
+     "other_corp": 186.0,
+     "tradingValue": 67350.0,
+     "cum": {
+      "individual": -20677.0,
+      "foreign": 11387.0,
+      "institution": 8458.0
+     }
+    },
+    {
+     "date": "2026-07-15",
+     "individual": -1542.0,
+     "foreign": 231.0,
+     "institution": 1086.0,
+     "inst_fin_inv": -884.0,
+     "inst_insurance": 74.0,
+     "inst_trust": 1817.0,
+     "inst_bank": -4.0,
+     "inst_other_fin": -14.0,
+     "inst_pension": 97.0,
+     "other_corp": 226.0,
+     "tradingValue": 63924.0,
+     "cum": {
+      "individual": -22219.0,
+      "foreign": 11618.0,
+      "institution": 9544.0
+     }
+    },
+    {
+     "date": "2026-07-16",
+     "individual": 4184.0,
+     "foreign": -2919.0,
+     "institution": -1553.0,
+     "inst_fin_inv": -1123.0,
+     "inst_insurance": -72.0,
+     "inst_trust": 86.0,
+     "inst_bank": -2.0,
+     "inst_other_fin": -26.0,
+     "inst_pension": -416.0,
+     "other_corp": 287.0,
+     "tradingValue": 47204.0,
+     "cum": {
+      "individual": -18035.0,
+      "foreign": 8699.0,
+      "institution": 7991.0
+     }
+    },
+    {
+     "date": "2026-07-20",
+     "individual": 1907.0,
+     "foreign": -518.0,
+     "institution": -1330.0,
+     "inst_fin_inv": -573.0,
+     "inst_insurance": -42.0,
+     "inst_trust": -379.0,
+     "inst_bank": -7.0,
+     "inst_other_fin": -22.0,
+     "inst_pension": -307.0,
+     "other_corp": -59.0,
+     "tradingValue": 48323.0,
+     "cum": {
+      "individual": -16128.0,
+      "foreign": 8181.0,
+      "institution": 6661.0
+     }
+    },
+    {
+     "date": "2026-07-21",
+     "individual": 1474.0,
+     "foreign": -1360.0,
+     "institution": -129.0,
+     "inst_fin_inv": -115.0,
+     "inst_insurance": 29.0,
+     "inst_trust": 123.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": -43.0,
+     "inst_pension": -123.0,
+     "other_corp": 14.0,
+     "tradingValue": 46210.0,
+     "cum": {
+      "individual": -14654.0,
+      "foreign": 6821.0,
+      "institution": 6532.0
+     }
+    },
+    {
+     "date": "2026-07-22",
+     "individual": 2636.0,
+     "foreign": -815.0,
+     "institution": -1914.0,
+     "inst_fin_inv": -1644.0,
+     "inst_insurance": -21.0,
+     "inst_trust": -524.0,
+     "inst_bank": -1.0,
+     "inst_other_fin": -33.0,
+     "inst_pension": 308.0,
+     "other_corp": 93.0,
+     "tradingValue": 54214.0,
+     "cum": {
+      "individual": -12018.0,
+      "foreign": 6006.0,
+      "institution": 4618.0
+     }
+    },
+    {
+     "date": "2026-07-23",
+     "individual": -2373.0,
+     "foreign": 1675.0,
+     "institution": 643.0,
+     "inst_fin_inv": 1416.0,
+     "inst_insurance": -39.0,
+     "inst_trust": -630.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": -4.0,
+     "inst_pension": -100.0,
+     "other_corp": 55.0,
+     "tradingValue": 54694.0,
+     "cum": {
+      "individual": -14391.0,
+      "foreign": 7681.0,
+      "institution": 5261.0
+     }
+    },
+    {
+     "date": "2026-07-24",
+     "individual": 4881.0,
+     "foreign": -1315.0,
+     "institution": -3580.0,
+     "inst_fin_inv": -1523.0,
+     "inst_insurance": -167.0,
+     "inst_trust": -1015.0,
+     "inst_bank": -5.0,
+     "inst_other_fin": -71.0,
+     "inst_pension": -799.0,
+     "other_corp": 14.0,
+     "tradingValue": 51770.0,
+     "cum": {
+      "individual": -9510.0,
+      "foreign": 6366.0,
+      "institution": 1681.0
+     }
+    },
+    {
+     "date": "2026-07-27",
+     "individual": -1550.0,
+     "foreign": -1422.0,
+     "institution": 2731.0,
+     "inst_fin_inv": 2124.0,
+     "inst_insurance": 20.0,
+     "inst_trust": 438.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": -22.0,
+     "inst_pension": 172.0,
+     "other_corp": 241.0,
+     "tradingValue": 44616.0,
+     "cum": {
+      "individual": -11060.0,
+      "foreign": 4944.0,
+      "institution": 4412.0
+     }
+    },
+    {
+     "date": "2026-07-28",
+     "individual": 480.0,
+     "foreign": 860.0,
+     "institution": -1345.0,
+     "inst_fin_inv": 99.0,
+     "inst_insurance": -82.0,
+     "inst_trust": -1078.0,
+     "inst_bank": 2.0,
+     "inst_other_fin": -6.0,
+     "inst_pension": -280.0,
+     "other_corp": 5.0,
+     "tradingValue": 47703.0,
+     "cum": {
+      "individual": -10580.0,
+      "foreign": 5804.0,
+      "institution": 3067.0
+     }
+    },
+    {
+     "date": "2026-07-29",
+     "individual": -4579.0,
+     "foreign": 3082.0,
+     "institution": 1474.0,
+     "inst_fin_inv": 1952.0,
+     "inst_insurance": -36.0,
+     "inst_trust": -7.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": -21.0,
+     "inst_pension": -411.0,
+     "other_corp": 23.0,
+     "tradingValue": 64884.0,
+     "cum": {
+      "individual": -15159.0,
+      "foreign": 8886.0,
+      "institution": 4541.0
+     }
+    },
+    {
+     "date": "2026-07-30",
+     "individual": -1108.0,
+     "foreign": 2483.0,
+     "institution": -1435.0,
+     "inst_fin_inv": -456.0,
+     "inst_insurance": -68.0,
+     "inst_trust": -452.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": -17.0,
+     "inst_pension": -439.0,
+     "other_corp": 60.0,
+     "tradingValue": 44929.0,
+     "cum": {
+      "individual": -16267.0,
+      "foreign": 11369.0,
+      "institution": 3106.0
+     }
+    },
+    {
+     "date": "2026-07-31",
+     "individual": -4715.0,
+     "foreign": 1697.0,
+     "institution": 2985.0,
+     "inst_fin_inv": 678.0,
+     "inst_insurance": 69.0,
+     "inst_trust": 1495.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": 4.0,
+     "inst_pension": 738.0,
+     "other_corp": 33.0,
+     "tradingValue": 54357.0,
+     "cum": {
+      "individual": -20982.0,
+      "foreign": 13066.0,
+      "institution": 6091.0
+     }
+    },
+    {
+     "date": "2026-08-03",
+     "individual": 302.0,
+     "foreign": -2092.0,
+     "institution": 1669.0,
+     "inst_fin_inv": 136.0,
+     "inst_insurance": 78.0,
+     "inst_trust": 1309.0,
+     "inst_bank": 12.0,
+     "inst_other_fin": -3.0,
+     "inst_pension": 138.0,
+     "other_corp": 121.0,
+     "tradingValue": 54628.0,
+     "cum": {
+      "individual": -20680.0,
+      "foreign": 10974.0,
+      "institution": 7760.0
+     }
+    },
+    {
+     "date": "2026-08-04",
+     "individual": -2587.0,
+     "foreign": -2775.0,
+     "institution": 5438.0,
+     "inst_fin_inv": 3332.0,
+     "inst_insurance": 109.0,
+     "inst_trust": 1531.0,
+     "inst_bank": 2.0,
+     "inst_other_fin": 4.0,
+     "inst_pension": 460.0,
+     "other_corp": -76.0,
+     "tradingValue": 58630.0,
+     "cum": {
+      "individual": -23267.0,
+      "foreign": 8199.0,
+      "institution": 13198.0
+     }
+    },
+    {
+     "date": "2026-08-05",
+     "individual": 3941.0,
+     "foreign": -2979.0,
+     "institution": -1101.0,
+     "inst_fin_inv": -1645.0,
+     "inst_insurance": 35.0,
+     "inst_trust": 628.0,
+     "inst_bank": 4.0,
+     "inst_other_fin": -38.0,
+     "inst_pension": -84.0,
+     "other_corp": 138.0,
+     "tradingValue": 63827.0,
+     "cum": {
+      "individual": -19326.0,
+      "foreign": 5220.0,
+      "institution": 12097.0
+     }
+    },
+    {
+     "date": "2026-08-06",
+     "individual": 863.0,
+     "foreign": -2481.0,
+     "institution": 1615.0,
+     "inst_fin_inv": 1323.0,
+     "inst_insurance": 32.0,
+     "inst_trust": 244.0,
+     "inst_bank": 1.0,
+     "inst_other_fin": -26.0,
+     "inst_pension": 40.0,
+     "other_corp": 4.0,
+     "tradingValue": 61410.0,
+     "cum": {
+      "individual": -18463.0,
+      "foreign": 2739.0,
+      "institution": 13712.0
+     }
+    },
+    {
+     "date": "2026-08-07",
+     "individual": 3402.0,
+     "foreign": -2522.0,
+     "institution": -1044.0,
+     "inst_fin_inv": -1433.0,
+     "inst_insurance": 44.0,
+     "inst_trust": 353.0,
+     "inst_bank": 1.0,
+     "inst_other_fin": -3.0,
+     "inst_pension": -6.0,
+     "other_corp": 165.0,
+     "tradingValue": 52690.0,
+     "cum": {
+      "individual": -15061.0,
+      "foreign": 217.0,
+      "institution": 12668.0
+     }
+    },
+    {
+     "date": "2026-08-10",
+     "individual": -6729.0,
+     "foreign": 1027.0,
+     "institution": 5667.0,
+     "inst_fin_inv": 2988.0,
+     "inst_insurance": 173.0,
+     "inst_trust": 1690.0,
+     "inst_bank": 13.0,
+     "inst_other_fin": -20.0,
+     "inst_pension": 823.0,
+     "other_corp": 35.0,
+     "tradingValue": 71234.0,
+     "cum": {
+      "individual": -21790.0,
+      "foreign": 1244.0,
+      "institution": 18335.0
+     }
+    },
+    {
+     "date": "2026-08-11",
+     "individual": 4351.0,
+     "foreign": -3562.0,
+     "institution": -954.0,
+     "inst_fin_inv": -1377.0,
+     "inst_insurance": 28.0,
+     "inst_trust": 351.0,
+     "inst_bank": -9.0,
+     "inst_other_fin": -7.0,
+     "inst_pension": 59.0,
+     "other_corp": 165.0,
+     "tradingValue": 67942.0,
+     "cum": {
+      "individual": -17439.0,
+      "foreign": -2318.0,
+      "institution": 17381.0
+     }
+    },
+    {
+     "date": "2026-08-12",
+     "individual": 3127.0,
+     "foreign": -1623.0,
+     "institution": -1459.0,
+     "inst_fin_inv": -517.0,
+     "inst_insurance": -49.0,
+     "inst_trust": -684.0,
+     "inst_bank": 1.0,
+     "inst_other_fin": -21.0,
+     "inst_pension": -188.0,
+     "other_corp": -46.0,
+     "tradingValue": 65704.0,
+     "cum": {
+      "individual": -14312.0,
+      "foreign": -3941.0,
+      "institution": 15922.0
+     }
+    },
+    {
+     "date": "2026-08-13",
+     "individual": 2565.0,
+     "foreign": -1362.0,
+     "institution": -1132.0,
+     "inst_fin_inv": 142.0,
+     "inst_insurance": -99.0,
+     "inst_trust": -939.0,
+     "inst_bank": -5.0,
+     "inst_other_fin": -39.0,
+     "inst_pension": -193.0,
+     "other_corp": -71.0,
+     "tradingValue": 75916.0,
+     "cum": {
+      "individual": -11747.0,
+      "foreign": -5303.0,
+      "institution": 14790.0
+     }
+    },
+    {
+     "date": "2026-08-14",
+     "individual": 3145.0,
+     "foreign": -659.0,
+     "institution": -2524.0,
+     "inst_fin_inv": -2123.0,
+     "inst_insurance": -103.0,
+     "inst_trust": -216.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": -1.0,
+     "inst_pension": -82.0,
+     "other_corp": 38.0,
+     "tradingValue": 75587.0,
+     "cum": {
+      "individual": -8602.0,
+      "foreign": -5962.0,
+      "institution": 12266.0
+     }
+    },
+    {
+     "date": "2026-08-18",
+     "individual": 3905.0,
+     "foreign": 366.0,
+     "institution": -4176.0,
+     "inst_fin_inv": -3481.0,
+     "inst_insurance": -102.0,
+     "inst_trust": -328.0,
+     "inst_bank": -1.0,
+     "inst_other_fin": -68.0,
+     "inst_pension": -195.0,
+     "other_corp": -95.0,
+     "tradingValue": 81176.0,
+     "cum": {
+      "individual": -4697.0,
+      "foreign": -5596.0,
+      "institution": 8090.0
+     }
+    },
+    {
+     "date": "2026-08-19",
+     "individual": -664.0,
+     "foreign": 147.0,
+     "institution": 500.0,
+     "inst_fin_inv": 501.0,
+     "inst_insurance": 32.0,
+     "inst_trust": 16.0,
+     "inst_bank": 1.0,
+     "inst_other_fin": -14.0,
+     "inst_pension": -37.0,
+     "other_corp": 17.0,
+     "tradingValue": 61903.0,
+     "cum": {
+      "individual": -5361.0,
+      "foreign": -5449.0,
+      "institution": 8590.0
+     }
+    },
+    {
+     "date": "2026-08-20",
+     "individual": 16.0,
+     "foreign": -1328.0,
+     "institution": 1194.0,
+     "inst_fin_inv": 760.0,
+     "inst_insurance": 53.0,
+     "inst_trust": 239.0,
+     "inst_bank": -120.0,
+     "inst_other_fin": -17.0,
+     "inst_pension": 279.0,
+     "other_corp": 118.0,
+     "tradingValue": 57180.0,
+     "cum": {
+      "individual": -5345.0,
+      "foreign": -6777.0,
+      "institution": 9784.0
+     }
+    },
+    {
+     "date": "2026-08-21",
+     "individual": 6236.0,
+     "foreign": -2837.0,
+     "institution": -3462.0,
+     "inst_fin_inv": -1297.0,
+     "inst_insurance": -63.0,
+     "inst_trust": -1597.0,
+     "inst_bank": -32.0,
+     "inst_other_fin": -17.0,
+     "inst_pension": -456.0,
+     "other_corp": 63.0,
+     "tradingValue": 54518.0,
+     "cum": {
+      "individual": 891.0,
+      "foreign": -9614.0,
+      "institution": 6322.0
+     }
+    },
+    {
+     "date": "2026-08-24",
+     "individual": -2604.0,
+     "foreign": 2416.0,
+     "institution": 249.0,
+     "inst_fin_inv": 178.0,
+     "inst_insurance": 22.0,
+     "inst_trust": 78.0,
+     "inst_bank": -80.0,
+     "inst_other_fin": -141.0,
+     "inst_pension": 193.0,
+     "other_corp": -61.0,
+     "tradingValue": 44865.0,
+     "cum": {
+      "individual": -1713.0,
+      "foreign": -7198.0,
+      "institution": 6571.0
+     }
+    },
+    {
+     "date": "2026-08-25",
+     "individual": -1375.0,
+     "foreign": 1327.0,
+     "institution": 156.0,
+     "inst_fin_inv": 138.0,
+     "inst_insurance": 0.0,
+     "inst_trust": 73.0,
+     "inst_bank": -37.0,
+     "inst_other_fin": -3.0,
+     "inst_pension": -16.0,
+     "other_corp": -109.0,
+     "tradingValue": 47222.0,
+     "cum": {
+      "individual": -3088.0,
+      "foreign": -5871.0,
+      "institution": 6727.0
+     }
+    },
+    {
+     "date": "2026-08-26",
+     "individual": 1931.0,
+     "foreign": -918.0,
+     "institution": -1054.0,
+     "inst_fin_inv": -1176.0,
+     "inst_insurance": 2.0,
+     "inst_trust": -8.0,
+     "inst_bank": -40.0,
+     "inst_other_fin": 6.0,
+     "inst_pension": 161.0,
+     "other_corp": 41.0,
+     "tradingValue": 44613.0,
+     "cum": {
+      "individual": -1157.0,
+      "foreign": -6789.0,
+      "institution": 5673.0
+     }
+    },
+    {
+     "date": "2026-08-27",
+     "individual": -1752.0,
+     "foreign": 2955.0,
+     "institution": -1192.0,
+     "inst_fin_inv": 618.0,
+     "inst_insurance": 35.0,
+     "inst_trust": 187.0,
+     "inst_bank": -49.0,
+     "inst_other_fin": -2110.0,
+     "inst_pension": 127.0,
+     "other_corp": -11.0,
+     "tradingValue": 54720.0,
+     "cum": {
+      "individual": -2909.0,
+      "foreign": -3834.0,
+      "institution": 4481.0
+     }
+    },
+    {
+     "date": "2026-08-28",
+     "individual": 979.0,
+     "foreign": -942.0,
+     "institution": -30.0,
+     "inst_fin_inv": -189.0,
+     "inst_insurance": 38.0,
+     "inst_trust": 85.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": -2.0,
+     "inst_pension": 41.0,
+     "other_corp": -7.0,
+     "tradingValue": 49774.0,
+     "cum": {
+      "individual": -1930.0,
+      "foreign": -4776.0,
+      "institution": 4451.0
+     }
+    },
+    {
+     "date": "2026-08-31",
+     "individual": 2530.0,
+     "foreign": -552.0,
+     "institution": -2005.0,
+     "inst_fin_inv": -1857.0,
+     "inst_insurance": 10.0,
+     "inst_trust": 144.0,
+     "inst_bank": -10.0,
+     "inst_other_fin": 2.0,
+     "inst_pension": -294.0,
+     "other_corp": 26.0,
+     "tradingValue": 53834.0,
+     "cum": {
+      "individual": 600.0,
+      "foreign": -5328.0,
+      "institution": 2446.0
+     }
+    },
+    {
+     "date": "2026-09-01",
+     "individual": 4389.0,
+     "foreign": -1531.0,
+     "institution": -2787.0,
+     "inst_fin_inv": -2265.0,
+     "inst_insurance": -20.0,
+     "inst_trust": -286.0,
+     "inst_bank": -15.0,
+     "inst_other_fin": -1.0,
+     "inst_pension": -200.0,
+     "other_corp": -71.0,
+     "tradingValue": 46579.0,
+     "cum": {
+      "individual": 4989.0,
+      "foreign": -6859.0,
+      "institution": -341.0
+     }
+    },
+    {
+     "date": "2026-09-02",
+     "individual": 1727.0,
+     "foreign": 618.0,
+     "institution": -2322.0,
+     "inst_fin_inv": -1522.0,
+     "inst_insurance": 26.0,
+     "inst_trust": -884.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": 9.0,
+     "inst_pension": 50.0,
+     "other_corp": -24.0,
+     "tradingValue": 54558.0,
+     "cum": {
+      "individual": 6716.0,
+      "foreign": -6241.0,
+      "institution": -2663.0
+     }
+    },
+    {
+     "date": "2026-09-03",
+     "individual": 2950.0,
+     "foreign": -1082.0,
+     "institution": -1838.0,
+     "inst_fin_inv": -998.0,
+     "inst_insurance": -21.0,
+     "inst_trust": -586.0,
+     "inst_bank": -9.0,
+     "inst_other_fin": -5.0,
+     "inst_pension": -218.0,
+     "other_corp": -30.0,
+     "tradingValue": 49287.0,
+     "cum": {
+      "individual": 9666.0,
+      "foreign": -7323.0,
+      "institution": -4501.0
+     }
+    },
+    {
+     "date": "2026-09-04",
+     "individual": -4125.0,
+     "foreign": 2599.0,
+     "institution": 1609.0,
+     "inst_fin_inv": 173.0,
+     "inst_insurance": 14.0,
+     "inst_trust": 1295.0,
+     "inst_bank": 6.0,
+     "inst_other_fin": -61.0,
+     "inst_pension": 183.0,
+     "other_corp": -83.0,
+     "tradingValue": 66955.0,
+     "cum": {
+      "individual": 5541.0,
+      "foreign": -4724.0,
+      "institution": -2892.0
+     }
+    },
+    {
+     "date": "2026-09-07",
+     "individual": 1896.0,
+     "foreign": -717.0,
+     "institution": -1292.0,
+     "inst_fin_inv": -938.0,
+     "inst_insurance": -3.0,
+     "inst_trust": -159.0,
+     "inst_bank": -14.0,
+     "inst_other_fin": -133.0,
+     "inst_pension": -45.0,
+     "other_corp": 114.0,
+     "tradingValue": 63255.0,
+     "cum": {
+      "individual": 7437.0,
+      "foreign": -5441.0,
+      "institution": -4184.0
+     }
+    },
+    {
+     "date": "2026-09-08",
+     "individual": 479.0,
+     "foreign": 1583.0,
+     "institution": -2135.0,
+     "inst_fin_inv": -779.0,
+     "inst_insurance": -51.0,
+     "inst_trust": -1287.0,
+     "inst_bank": -81.0,
+     "inst_other_fin": -35.0,
+     "inst_pension": 98.0,
+     "other_corp": 72.0,
+     "tradingValue": 81523.0,
+     "cum": {
+      "individual": 7916.0,
+      "foreign": -3858.0,
+      "institution": -6319.0
+     }
+    },
+    {
+     "date": "2026-09-09",
+     "individual": -2548.0,
+     "foreign": 2646.0,
+     "institution": -190.0,
+     "inst_fin_inv": 192.0,
+     "inst_insurance": -12.0,
+     "inst_trust": -317.0,
+     "inst_bank": -39.0,
+     "inst_other_fin": -71.0,
+     "inst_pension": 56.0,
+     "other_corp": 92.0,
+     "tradingValue": 76684.0,
+     "cum": {
+      "individual": 5368.0,
+      "foreign": -1212.0,
+      "institution": -6509.0
+     }
+    },
+    {
+     "date": "2026-09-10",
+     "individual": -2698.0,
+     "foreign": -11253.0,
+     "institution": 13996.0,
+     "inst_fin_inv": 1340.0,
+     "inst_insurance": -96.0,
+     "inst_trust": 12724.0,
+     "inst_bank": -21.0,
+     "inst_other_fin": -29.0,
+     "inst_pension": 79.0,
+     "other_corp": -44.0,
+     "tradingValue": 114237.0,
+     "cum": {
+      "individual": 2670.0,
+      "foreign": -12465.0,
+      "institution": 7487.0
+     }
+    },
+    {
+     "date": "2026-09-11",
+     "individual": 5120.0,
+     "foreign": -3123.0,
+     "institution": -2159.0,
+     "inst_fin_inv": -867.0,
+     "inst_insurance": -44.0,
+     "inst_trust": -1334.0,
+     "inst_bank": -8.0,
+     "inst_other_fin": 2.0,
+     "inst_pension": 92.0,
+     "other_corp": 161.0,
+     "tradingValue": 64144.0,
+     "cum": {
+      "individual": 7790.0,
+      "foreign": -15588.0,
+      "institution": 5328.0
+     }
+    },
+    {
+     "date": "2026-09-14",
+     "individual": 1029.0,
+     "foreign": -923.0,
+     "institution": -238.0,
+     "inst_fin_inv": -729.0,
+     "inst_insurance": -10.0,
+     "inst_trust": 313.0,
+     "inst_bank": -4.0,
+     "inst_other_fin": 8.0,
+     "inst_pension": 184.0,
+     "other_corp": 132.0,
+     "tradingValue": 60403.0,
+     "cum": {
+      "individual": 8819.0,
+      "foreign": -16511.0,
+      "institution": 5090.0
+     }
+    },
+    {
+     "date": "2026-09-15",
+     "individual": -1478.0,
+     "foreign": 272.0,
+     "institution": 1149.0,
+     "inst_fin_inv": 625.0,
+     "inst_insurance": 14.0,
+     "inst_trust": 401.0,
+     "inst_bank": -27.0,
+     "inst_other_fin": 68.0,
+     "inst_pension": 68.0,
+     "other_corp": 58.0,
+     "tradingValue": 65046.0,
+     "cum": {
+      "individual": 7341.0,
+      "foreign": -16239.0,
+      "institution": 6239.0
+     }
+    },
+    {
+     "date": "2026-09-16",
+     "individual": 62.0,
+     "foreign": -272.0,
+     "institution": 222.0,
+     "inst_fin_inv": 156.0,
+     "inst_insurance": 16.0,
+     "inst_trust": 83.0,
+     "inst_bank": -15.0,
+     "inst_other_fin": -3.0,
+     "inst_pension": -15.0,
+     "other_corp": -12.0,
+     "tradingValue": 65700.0,
+     "cum": {
+      "individual": 7403.0,
+      "foreign": -16511.0,
+      "institution": 6461.0
+     }
+    },
+    {
+     "date": "2026-09-17",
+     "individual": -250.0,
+     "foreign": -329.0,
+     "institution": 455.0,
+     "inst_fin_inv": 178.0,
+     "inst_insurance": 8.0,
+     "inst_trust": 325.0,
+     "inst_bank": -35.0,
+     "inst_other_fin": 2.0,
+     "inst_pension": -23.0,
+     "other_corp": 125.0,
+     "tradingValue": 59912.0,
+     "cum": {
+      "individual": 7153.0,
+      "foreign": -16840.0,
+      "institution": 6916.0
+     }
+    },
+    {
+     "date": "2026-09-18",
+     "individual": 162.0,
+     "foreign": -511.0,
+     "institution": 250.0,
+     "inst_fin_inv": -173.0,
+     "inst_insurance": 36.0,
+     "inst_trust": 288.0,
+     "inst_bank": -12.0,
+     "inst_other_fin": -2.0,
+     "inst_pension": 113.0,
+     "other_corp": 99.0,
+     "tradingValue": 75581.0,
+     "cum": {
+      "individual": 7315.0,
+      "foreign": -17351.0,
+      "institution": 7166.0
+     }
+    },
+    {
+     "date": "2026-09-21",
+     "individual": 1416.0,
+     "foreign": -995.0,
+     "institution": -285.0,
+     "inst_fin_inv": -255.0,
+     "inst_insurance": -13.0,
+     "inst_trust": 102.0,
+     "inst_bank": -4.0,
+     "inst_other_fin": -108.0,
+     "inst_pension": -6.0,
+     "other_corp": -136.0,
+     "tradingValue": 81287.0,
+     "cum": {
+      "individual": 8731.0,
+      "foreign": -18346.0,
+      "institution": 6881.0
+     }
+    },
+    {
+     "date": "2026-09-22",
+     "individual": 1548.0,
+     "foreign": -545.0,
+     "institution": -953.0,
+     "inst_fin_inv": -485.0,
+     "inst_insurance": 75.0,
+     "inst_trust": -650.0,
+     "inst_bank": -124.0,
+     "inst_other_fin": -21.0,
+     "inst_pension": 251.0,
+     "other_corp": -50.0,
+     "tradingValue": 84909.0,
+     "cum": {
+      "individual": 10279.0,
+      "foreign": -18891.0,
+      "institution": 5928.0
+     }
+    },
+    {
+     "date": "2026-09-23",
+     "individual": 275.0,
+     "foreign": -462.0,
+     "institution": 76.0,
+     "inst_fin_inv": -668.0,
+     "inst_insurance": 44.0,
+     "inst_trust": 674.0,
+     "inst_bank": -42.0,
+     "inst_other_fin": -31.0,
+     "inst_pension": 99.0,
+     "other_corp": 111.0,
+     "tradingValue": 80803.0,
+     "cum": {
+      "individual": 10554.0,
+      "foreign": -19353.0,
+      "institution": 6004.0
+     }
+    },
+    {
+     "date": "2026-09-28",
+     "individual": 223.0,
+     "foreign": 469.0,
+     "institution": -747.0,
+     "inst_fin_inv": -740.0,
+     "inst_insurance": -22.0,
+     "inst_trust": 26.0,
+     "inst_bank": -20.0,
+     "inst_other_fin": -12.0,
+     "inst_pension": 21.0,
+     "other_corp": 56.0,
+     "tradingValue": 63243.0,
+     "cum": {
+      "individual": 10777.0,
+      "foreign": -18884.0,
+      "institution": 5257.0
+     }
+    },
+    {
+     "date": "2026-09-29",
+     "individual": 1469.0,
+     "foreign": -1305.0,
+     "institution": 66.0,
+     "inst_fin_inv": -595.0,
+     "inst_insurance": 41.0,
+     "inst_trust": 200.0,
+     "inst_bank": -98.0,
+     "inst_other_fin": -68.0,
+     "inst_pension": 587.0,
+     "other_corp": -230.0,
+     "tradingValue": 80337.0,
+     "cum": {
+      "individual": 12246.0,
+      "foreign": -20189.0,
+      "institution": 5323.0
+     }
+    },
+    {
+     "date": "2026-09-30",
+     "individual": 188.0,
+     "foreign": -713.0,
+     "institution": 482.0,
+     "inst_fin_inv": -98.0,
+     "inst_insurance": 58.0,
+     "inst_trust": 530.0,
+     "inst_bank": -61.0,
+     "inst_other_fin": -61.0,
+     "inst_pension": 115.0,
+     "other_corp": 43.0,
+     "tradingValue": 77556.0,
+     "cum": {
+      "individual": 12434.0,
+      "foreign": -20902.0,
+      "institution": 5805.0
+     }
+    },
+    {
+     "date": "2026-10-01",
+     "individual": -7770.0,
+     "foreign": 2280.0,
+     "institution": 5684.0,
+     "inst_fin_inv": 3249.0,
+     "inst_insurance": 175.0,
+     "inst_trust": 2154.0,
+     "inst_bank": -86.0,
+     "inst_other_fin": -538.0,
+     "inst_pension": 731.0,
+     "other_corp": -195.0,
+     "tradingValue": 88824.0,
+     "cum": {
+      "individual": 4664.0,
+      "foreign": -18622.0,
+      "institution": 11489.0
+     }
+    },
+    {
+     "date": "2026-10-02",
+     "individual": 841.0,
+     "foreign": -1767.0,
+     "institution": 936.0,
+     "inst_fin_inv": 867.0,
+     "inst_insurance": 34.0,
+     "inst_trust": 23.0,
+     "inst_bank": -27.0,
+     "inst_other_fin": -4.0,
+     "inst_pension": 43.0,
+     "other_corp": -10.0,
+     "tradingValue": 88456.0,
+     "cum": {
+      "individual": 5505.0,
+      "foreign": -20389.0,
+      "institution": 12425.0
+     }
+    },
+    {
+     "date": "2026-10-06",
+     "individual": -2111.0,
+     "foreign": 1073.0,
+     "institution": 1047.0,
+     "inst_fin_inv": 885.0,
+     "inst_insurance": 54.0,
+     "inst_trust": 135.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": -189.0,
+     "inst_pension": 163.0,
+     "other_corp": -9.0,
+     "tradingValue": 93211.0,
+     "cum": {
+      "individual": 3394.0,
+      "foreign": -19316.0,
+      "institution": 13472.0
+     }
+    },
+    {
+     "date": "2026-10-07",
+     "individual": 4871.0,
+     "foreign": -2495.0,
+     "institution": -2102.0,
+     "inst_fin_inv": 959.0,
+     "inst_insurance": -64.0,
+     "inst_trust": -2354.0,
+     "inst_bank": -15.0,
+     "inst_other_fin": -17.0,
+     "inst_pension": -610.0,
+     "other_corp": -274.0,
+     "tradingValue": 82461.0,
+     "cum": {
+      "individual": 8265.0,
+      "foreign": -21811.0,
+      "institution": 11370.0
+     }
+    },
+    {
+     "date": "2026-10-08",
+     "individual": 483.0,
+     "foreign": 625.0,
+     "institution": -1075.0,
+     "inst_fin_inv": 469.0,
+     "inst_insurance": 4.0,
+     "inst_trust": -1586.0,
+     "inst_bank": -21.0,
+     "inst_other_fin": -15.0,
+     "inst_pension": 73.0,
+     "other_corp": -33.0,
+     "tradingValue": 80380.0,
+     "cum": {
+      "individual": 8748.0,
+      "foreign": -21186.0,
+      "institution": 10295.0
+     }
+    },
+    {
+     "date": "2026-10-12",
+     "individual": 2316.0,
+     "foreign": -130.0,
+     "institution": -2196.0,
+     "inst_fin_inv": -81.0,
+     "inst_insurance": 33.0,
+     "inst_trust": -2426.0,
+     "inst_bank": -13.0,
+     "inst_other_fin": -10.0,
+     "inst_pension": 301.0,
+     "other_corp": 10.0,
+     "tradingValue": 68069.0,
+     "cum": {
+      "individual": 11064.0,
+      "foreign": -21316.0,
+      "institution": 8099.0
+     }
+    },
+    {
+     "date": "2026-10-13",
+     "individual": -1908.0,
+     "foreign": 1339.0,
+     "institution": 459.0,
+     "inst_fin_inv": 1746.0,
+     "inst_insurance": 18.0,
+     "inst_trust": -1247.0,
+     "inst_bank": -11.0,
+     "inst_other_fin": -12.0,
+     "inst_pension": -36.0,
+     "other_corp": 110.0,
+     "tradingValue": 72366.0,
+     "cum": {
+      "individual": 9156.0,
+      "foreign": -19977.0,
+      "institution": 8558.0
+     }
+    },
+    {
+     "date": "2026-10-14",
+     "individual": 3835.0,
+     "foreign": -2128.0,
+     "institution": -1787.0,
+     "inst_fin_inv": -867.0,
+     "inst_insurance": 8.0,
+     "inst_trust": -1108.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": -12.0,
+     "inst_pension": 195.0,
+     "other_corp": 80.0,
+     "tradingValue": 61615.0,
+     "cum": {
+      "individual": 12991.0,
+      "foreign": -22105.0,
+      "institution": 6771.0
+     }
+    },
+    {
+     "date": "2026-10-15",
+     "individual": -748.0,
+     "foreign": 2228.0,
+     "institution": -1614.0,
+     "inst_fin_inv": 1461.0,
+     "inst_insurance": -116.0,
+     "inst_trust": -2203.0,
+     "inst_bank": -20.0,
+     "inst_other_fin": -74.0,
+     "inst_pension": -662.0,
+     "other_corp": 134.0,
+     "tradingValue": 70324.0,
+     "cum": {
+      "individual": 12243.0,
+      "foreign": -19877.0,
+      "institution": 5157.0
+     }
+    },
+    {
+     "date": "2026-10-16",
+     "individual": -908.0,
+     "foreign": -945.0,
+     "institution": 1689.0,
+     "inst_fin_inv": 717.0,
+     "inst_insurance": 150.0,
+     "inst_trust": 429.0,
+     "inst_bank": 8.0,
+     "inst_other_fin": -27.0,
+     "inst_pension": 413.0,
+     "other_corp": 164.0,
+     "tradingValue": 60184.0,
+     "cum": {
+      "individual": 11335.0,
+      "foreign": -20822.0,
+      "institution": 6846.0
+     }
+    },
+    {
+     "date": "2026-10-19",
+     "individual": 783.0,
+     "foreign": -1618.0,
+     "institution": 686.0,
+     "inst_fin_inv": 724.0,
+     "inst_insurance": -1.0,
+     "inst_trust": 444.0,
+     "inst_bank": 1.0,
+     "inst_other_fin": -14.0,
+     "inst_pension": -468.0,
+     "other_corp": 149.0,
+     "tradingValue": 50293.0,
+     "cum": {
+      "individual": 12118.0,
+      "foreign": -22440.0,
+      "institution": 7532.0
+     }
+    },
+    {
+     "date": "2026-10-20",
+     "individual": 2778.0,
+     "foreign": -1697.0,
+     "institution": -1087.0,
+     "inst_fin_inv": -264.0,
+     "inst_insurance": 39.0,
+     "inst_trust": -683.0,
+     "inst_bank": -20.0,
+     "inst_other_fin": -52.0,
+     "inst_pension": -107.0,
+     "other_corp": 6.0,
+     "tradingValue": 53728.0,
+     "cum": {
+      "individual": 14896.0,
+      "foreign": -24137.0,
+      "institution": 6445.0
+     }
+    },
+    {
+     "date": "2026-10-21",
+     "individual": 553.0,
+     "foreign": -1752.0,
+     "institution": 1051.0,
+     "inst_fin_inv": 14.0,
+     "inst_insurance": 74.0,
+     "inst_trust": 750.0,
+     "inst_bank": -13.0,
+     "inst_other_fin": -22.0,
+     "inst_pension": 248.0,
+     "other_corp": 148.0,
+     "tradingValue": 52781.0,
+     "cum": {
+      "individual": 15449.0,
+      "foreign": -25889.0,
+      "institution": 7496.0
+     }
+    },
+    {
+     "date": "2026-10-22",
+     "individual": 2081.0,
+     "foreign": -1124.0,
+     "institution": -957.0,
+     "inst_fin_inv": -92.0,
+     "inst_insurance": 47.0,
+     "inst_trust": -672.0,
+     "inst_bank": 2.0,
+     "inst_other_fin": -90.0,
+     "inst_pension": -152.0,
+     "other_corp": 0.0,
+     "tradingValue": 68657.0,
+     "cum": {
+      "individual": 17530.0,
+      "foreign": -27013.0,
+      "institution": 6539.0
+     }
+    },
+    {
+     "date": "2026-10-23",
+     "individual": 659.0,
+     "foreign": -401.0,
+     "institution": -292.0,
+     "inst_fin_inv": 303.0,
+     "inst_insurance": -23.0,
+     "inst_trust": -266.0,
+     "inst_bank": -21.0,
+     "inst_other_fin": -30.0,
+     "inst_pension": -255.0,
+     "other_corp": 35.0,
+     "tradingValue": 58068.0,
+     "cum": {
+      "individual": 18189.0,
+      "foreign": -27414.0,
+      "institution": 6247.0
+     }
+    },
+    {
+     "date": "2026-10-26",
+     "individual": 801.0,
+     "foreign": 442.0,
+     "institution": -1268.0,
+     "inst_fin_inv": -780.0,
+     "inst_insurance": -8.0,
+     "inst_trust": -495.0,
+     "inst_bank": -9.0,
+     "inst_other_fin": -4.0,
+     "inst_pension": 29.0,
+     "other_corp": 25.0,
+     "tradingValue": 47743.0,
+     "cum": {
+      "individual": 18990.0,
+      "foreign": -26972.0,
+      "institution": 4979.0
+     }
+    },
+    {
+     "date": "2026-10-27",
+     "individual": -1723.0,
+     "foreign": 257.0,
+     "institution": 1507.0,
+     "inst_fin_inv": 268.0,
+     "inst_insurance": 50.0,
+     "inst_trust": 783.0,
+     "inst_bank": -15.0,
+     "inst_other_fin": -10.0,
+     "inst_pension": 431.0,
+     "other_corp": -41.0,
+     "tradingValue": 60260.0,
+     "cum": {
+      "individual": 17267.0,
+      "foreign": -26715.0,
+      "institution": 6486.0
+     }
+    },
+    {
+     "date": "2026-10-28",
+     "individual": -273.0,
+     "foreign": -1904.0,
+     "institution": 2246.0,
+     "inst_fin_inv": 407.0,
+     "inst_insurance": 60.0,
+     "inst_trust": 1137.0,
+     "inst_bank": -5.0,
+     "inst_other_fin": -9.0,
+     "inst_pension": 658.0,
+     "other_corp": -69.0,
+     "tradingValue": 70450.0,
+     "cum": {
+      "individual": 16994.0,
+      "foreign": -28619.0,
+      "institution": 8732.0
+     }
+    },
+    {
+     "date": "2026-10-29",
+     "individual": 2058.0,
+     "foreign": -1210.0,
+     "institution": -740.0,
+     "inst_fin_inv": -635.0,
+     "inst_insurance": 66.0,
+     "inst_trust": -94.0,
+     "inst_bank": -13.0,
+     "inst_other_fin": -94.0,
+     "inst_pension": 30.0,
+     "other_corp": -108.0,
+     "tradingValue": 61028.0,
+     "cum": {
+      "individual": 19052.0,
+      "foreign": -29829.0,
+      "institution": 7992.0
+     }
+    },
+    {
+     "date": "2026-10-30",
+     "individual": 1649.0,
+     "foreign": -211.0,
+     "institution": -1391.0,
+     "inst_fin_inv": -158.0,
+     "inst_insurance": -36.0,
+     "inst_trust": -752.0,
+     "inst_bank": -10.0,
+     "inst_other_fin": -52.0,
+     "inst_pension": -383.0,
+     "other_corp": -47.0,
+     "tradingValue": 62776.0,
+     "cum": {
+      "individual": 20701.0,
+      "foreign": -30040.0,
+      "institution": 6601.0
+     }
+    },
+    {
+     "date": "2026-11-02",
+     "individual": -223.0,
+     "foreign": -366.0,
+     "institution": 627.0,
+     "inst_fin_inv": 781.0,
+     "inst_insurance": 7.0,
+     "inst_trust": -23.0,
+     "inst_bank": -6.0,
+     "inst_other_fin": -92.0,
+     "inst_pension": -40.0,
+     "other_corp": -38.0,
+     "tradingValue": 51096.0,
+     "cum": {
+      "individual": 20478.0,
+      "foreign": -30406.0,
+      "institution": 7228.0
+     }
+    },
+    {
+     "date": "2026-11-03",
+     "individual": 3180.0,
+     "foreign": -713.0,
+     "institution": -2359.0,
+     "inst_fin_inv": -86.0,
+     "inst_insurance": -7.0,
+     "inst_trust": -1532.0,
+     "inst_bank": -23.0,
+     "inst_other_fin": -221.0,
+     "inst_pension": -490.0,
+     "other_corp": -108.0,
+     "tradingValue": 56422.0,
+     "cum": {
+      "individual": 23658.0,
+      "foreign": -31119.0,
+      "institution": 4869.0
+     }
+    },
+    {
+     "date": "2026-11-04",
+     "individual": -706.0,
+     "foreign": 114.0,
+     "institution": 704.0,
+     "inst_fin_inv": 1479.0,
+     "inst_insurance": 0.0,
+     "inst_trust": -31.0,
+     "inst_bank": -23.0,
+     "inst_other_fin": -147.0,
+     "inst_pension": -573.0,
+     "other_corp": -112.0,
+     "tradingValue": 61427.0,
+     "cum": {
+      "individual": 22952.0,
+      "foreign": -31005.0,
+      "institution": 5573.0
+     }
+    },
+    {
+     "date": "2026-11-05",
+     "individual": 1568.0,
+     "foreign": -585.0,
+     "institution": -1024.0,
+     "inst_fin_inv": 1442.0,
+     "inst_insurance": -115.0,
+     "inst_trust": -1524.0,
+     "inst_bank": -12.0,
+     "inst_other_fin": -32.0,
+     "inst_pension": -784.0,
+     "other_corp": 41.0,
+     "tradingValue": 51581.0,
+     "cum": {
+      "individual": 24520.0,
+      "foreign": -31590.0,
+      "institution": 4549.0
+     }
+    },
+    {
+     "date": "2026-11-06",
+     "individual": -1222.0,
+     "foreign": -896.0,
+     "institution": 2069.0,
+     "inst_fin_inv": 3436.0,
+     "inst_insurance": -71.0,
+     "inst_trust": -1074.0,
+     "inst_bank": 2.0,
+     "inst_other_fin": -7.0,
+     "inst_pension": -218.0,
+     "other_corp": 50.0,
+     "tradingValue": 50523.0,
+     "cum": {
+      "individual": 23298.0,
+      "foreign": -32486.0,
+      "institution": 6618.0
+     }
+    },
+    {
+     "date": "2026-11-09",
+     "individual": -606.0,
+     "foreign": -580.0,
+     "institution": 1119.0,
+     "inst_fin_inv": 888.0,
+     "inst_insurance": 40.0,
+     "inst_trust": 176.0,
+     "inst_bank": -4.0,
+     "inst_other_fin": -17.0,
+     "inst_pension": 37.0,
+     "other_corp": 68.0,
+     "tradingValue": 45573.0,
+     "cum": {
+      "individual": 22692.0,
+      "foreign": -33066.0,
+      "institution": 7737.0
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "individual": -556.0,
+     "foreign": -1479.0,
+     "institution": 2147.0,
+     "inst_fin_inv": 975.0,
+     "inst_insurance": 70.0,
+     "inst_trust": 755.0,
+     "inst_bank": -4.0,
+     "inst_other_fin": -2.0,
+     "inst_pension": 353.0,
+     "other_corp": -112.0,
+     "tradingValue": 46453.0,
+     "cum": {
+      "individual": 22136.0,
+      "foreign": -34545.0,
+      "institution": 9884.0
+     }
+    },
+    {
+     "date": "2026-11-11",
+     "individual": -1838.0,
+     "foreign": -1354.0,
+     "institution": 3130.0,
+     "inst_fin_inv": 424.0,
+     "inst_insurance": 178.0,
+     "inst_trust": 2038.0,
+     "inst_bank": 0.0,
+     "inst_other_fin": -17.0,
+     "inst_pension": 506.0,
+     "other_corp": 62.0,
+     "tradingValue": 56771.0,
+     "cum": {
+      "individual": 20298.0,
+      "foreign": -35899.0,
+      "institution": 13014.0
+     }
+    },
+    {
+     "date": "2026-11-12",
+     "individual": 3112.0,
+     "foreign": -3547.0,
+     "institution": 420.0,
+     "inst_fin_inv": 243.0,
+     "inst_insurance": 54.0,
+     "inst_trust": 131.0,
+     "inst_bank": -15.0,
+     "inst_other_fin": -91.0,
+     "inst_pension": 96.0,
+     "other_corp": 15.0,
+     "tradingValue": 58475.0,
+     "cum": {
+      "individual": 23410.0,
+      "foreign": -39446.0,
+      "institution": 13434.0
+     }
+    },
+    {
+     "date": "2026-11-13",
+     "individual": -512.0,
+     "foreign": -806.0,
+     "institution": 1259.0,
+     "inst_fin_inv": 215.0,
+     "inst_insurance": 36.0,
+     "inst_trust": 694.0,
+     "inst_bank": -6.0,
+     "inst_other_fin": -10.0,
+     "inst_pension": 330.0,
+     "other_corp": 59.0,
+     "tradingValue": 57804.0,
+     "cum": {
+      "individual": 22898.0,
+      "foreign": -40252.0,
+      "institution": 14693.0
+     }
+    },
+    {
+     "date": "2026-11-16",
+     "individual": 3674.0,
+     "foreign": -2005.0,
+     "institution": -1535.0,
+     "inst_fin_inv": -182.0,
+     "inst_insurance": -77.0,
+     "inst_trust": -665.0,
+     "inst_bank": -8.0,
+     "inst_other_fin": -30.0,
+     "inst_pension": -573.0,
+     "other_corp": -133.0,
+     "tradingValue": 48699.0,
+     "cum": {
+      "individual": 26572.0,
+      "foreign": -42257.0,
+      "institution": 13158.0
+     }
+    },
+    {
+     "date": "2026-11-17",
+     "individual": 1081.0,
+     "foreign": -882.0,
+     "institution": -265.0,
+     "inst_fin_inv": 594.0,
+     "inst_insurance": -46.0,
+     "inst_trust": -730.0,
+     "inst_bank": -33.0,
+     "inst_other_fin": -17.0,
+     "inst_pension": -34.0,
+     "other_corp": 66.0,
+     "tradingValue": 50972.0,
+     "cum": {
+      "individual": 27653.0,
+      "foreign": -43139.0,
+      "institution": 12893.0
+     }
+    },
+    {
+     "date": "2026-11-18",
+     "individual": -1215.0,
+     "foreign": -497.0,
+     "institution": 1794.0,
+     "inst_fin_inv": 909.0,
+     "inst_insurance": 45.0,
+     "inst_trust": 554.0,
+     "inst_bank": -36.0,
+     "inst_other_fin": -39.0,
+     "inst_pension": 361.0,
+     "other_corp": -82.0,
+     "tradingValue": 60911.0,
+     "cum": {
+      "individual": 26438.0,
+      "foreign": -43636.0,
+      "institution": 14687.0
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "individual": -64.0,
+     "foreign": -2162.0,
+     "institution": 2257.0,
+     "inst_fin_inv": 997.0,
+     "inst_insurance": 94.0,
+     "inst_trust": 912.0,
+     "inst_bank": -12.0,
+     "inst_other_fin": -8.0,
+     "inst_pension": 273.0,
+     "other_corp": -31.0,
+     "tradingValue": 47792.0,
+     "cum": {
+      "individual": 26374.0,
+      "foreign": -45798.0,
+      "institution": 16944.0
+     }
+    },
+    {
+     "date": "2026-11-20",
+     "individual": 2803.0,
+     "foreign": -1615.0,
+     "institution": -1065.0,
+     "inst_fin_inv": -98.0,
+     "inst_insurance": 19.0,
+     "inst_trust": -1002.0,
+     "inst_bank": -12.0,
+     "inst_other_fin": -26.0,
+     "inst_pension": 55.0,
+     "other_corp": -123.0,
+     "tradingValue": 44515.0,
+     "cum": {
+      "individual": 29177.0,
+      "foreign": -47413.0,
+      "institution": 15879.0
+     }
+    },
+    {
+     "date": "2026-11-23",
+     "individual": -1694.0,
+     "foreign": -376.0,
+     "institution": 1950.0,
+     "inst_fin_inv": 1485.0,
+     "inst_insurance": 47.0,
+     "inst_trust": 211.0,
+     "inst_bank": -9.0,
+     "inst_other_fin": -5.0,
+     "inst_pension": 220.0,
+     "other_corp": 120.0,
+     "tradingValue": 46694.0,
+     "cum": {
+      "individual": 27483.0,
+      "foreign": -47789.0,
+      "institution": 17829.0
+     }
+    },
+    {
+     "date": "2026-11-24",
+     "individual": -3366.0,
+     "foreign": 1299.0,
+     "institution": 2225.0,
+     "inst_fin_inv": 980.0,
+     "inst_insurance": -77.0,
+     "inst_trust": 1206.0,
+     "inst_bank": -34.0,
+     "inst_other_fin": -22.0,
+     "inst_pension": 171.0,
+     "other_corp": -157.0,
+     "tradingValue": 59113.0,
+     "cum": {
+      "individual": 24117.0,
+      "foreign": -46490.0,
+      "institution": 20054.0
+     }
+    },
+    {
+     "date": "2026-11-25",
+     "individual": -516.0,
+     "foreign": 165.0,
+     "institution": 281.0,
+     "inst_fin_inv": 1370.0,
+     "inst_insurance": -16.0,
+     "inst_trust": -820.0,
+     "inst_bank": -4.0,
+     "inst_other_fin": 10.0,
+     "inst_pension": -258.0,
+     "other_corp": 70.0,
+     "tradingValue": 54410.0,
+     "cum": {
+      "individual": 23601.0,
+      "foreign": -46325.0,
+      "institution": 20335.0
+     }
+    },
+    {
+     "date": "2026-11-26",
+     "individual": -1339.0,
+     "foreign": -1115.0,
+     "institution": 2378.0,
+     "inst_fin_inv": 1168.0,
+     "inst_insurance": 55.0,
+     "inst_trust": 865.0,
+     "inst_bank": -26.0,
+     "inst_other_fin": 22.0,
+     "inst_pension": 294.0,
+     "other_corp": 75.0,
+     "tradingValue": 51303.0,
+     "cum": {
+      "individual": 22262.0,
+      "foreign": -47440.0,
+      "institution": 22713.0
+     }
+    },
+    {
+     "date": "2026-11-27",
+     "individual": -8828.0,
+     "foreign": 2970.0,
+     "institution": 5879.0,
+     "inst_fin_inv": 4180.0,
+     "inst_insurance": 127.0,
+     "inst_trust": 905.0,
+     "inst_bank": -26.0,
+     "inst_other_fin": 9.0,
+     "inst_pension": 682.0,
+     "other_corp": -20.0,
+     "tradingValue": 67913.0,
+     "cum": {
+      "individual": 13434.0,
+      "foreign": -44470.0,
+      "institution": 28592.0
+     }
+    },
+    {
+     "date": "2026-11-30",
+     "individual": -1921.0,
+     "foreign": -872.0,
+     "institution": 2881.0,
+     "inst_fin_inv": 1598.0,
+     "inst_insurance": 19.0,
+     "inst_trust": 572.0,
+     "inst_bank": -21.0,
+     "inst_other_fin": -8.0,
+     "inst_pension": 722.0,
+     "other_corp": -89.0,
+     "tradingValue": 73461.0,
+     "cum": {
+      "individual": 11513.0,
+      "foreign": -45342.0,
+      "institution": 31473.0
+     }
+    },
+    {
+     "date": "2026-12-01",
+     "individual": -425.0,
+     "foreign": 1485.0,
+     "institution": -1032.0,
+     "inst_fin_inv": -1502.0,
+     "inst_insurance": -18.0,
+     "inst_trust": 258.0,
+     "inst_bank": 2.0,
+     "inst_other_fin": -12.0,
+     "inst_pension": 240.0,
+     "other_corp": -29.0,
+     "tradingValue": 71297.0,
+     "cum": {
+      "individual": 11088.0,
+      "foreign": -43857.0,
+      "institution": 30441.0
+     }
+    },
+    {
+     "date": "2026-12-02",
+     "individual": -413.0,
+     "foreign": 1863.0,
+     "institution": -1396.0,
+     "inst_fin_inv": -1422.0,
+     "inst_insurance": 2.0,
+     "inst_trust": -35.0,
+     "inst_bank": -40.0,
+     "inst_other_fin": 1.0,
+     "inst_pension": 97.0,
+     "other_corp": -54.0,
+     "tradingValue": 65947.0,
+     "cum": {
+      "individual": 10675.0,
+      "foreign": -41994.0,
+      "institution": 29045.0
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "individual": -3619.0,
+     "foreign": 1890.0,
+     "institution": 1569.0,
+     "inst_fin_inv": 784.0,
+     "inst_insurance": 34.0,
+     "inst_trust": 598.0,
+     "inst_bank": -27.0,
+     "inst_other_fin": -46.0,
+     "inst_pension": 226.0,
+     "other_corp": 160.0,
+     "tradingValue": 73281.0,
+     "cum": {
+      "individual": 7056.0,
+      "foreign": -40104.0,
+      "institution": 30614.0
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "individual": 3196.0,
+     "foreign": 1247.0,
+     "institution": -4361.0,
+     "inst_fin_inv": -2076.0,
+     "inst_insurance": -37.0,
+     "inst_trust": -1790.0,
+     "inst_bank": -17.0,
+     "inst_other_fin": -11.0,
+     "inst_pension": -429.0,
+     "other_corp": -82.0,
+     "tradingValue": 93333.0,
+     "cum": {
+      "individual": 10252.0,
+      "foreign": -38857.0,
+      "institution": 26253.0
+     }
+    },
+    {
+     "date": "2026-12-07",
+     "individual": 2388.0,
+     "foreign": -909.0,
+     "institution": -1486.0,
+     "inst_fin_inv": -837.0,
+     "inst_insurance": -86.0,
+     "inst_trust": -359.0,
+     "inst_bank": -18.0,
+     "inst_other_fin": -16.0,
+     "inst_pension": -170.0,
+     "other_corp": 8.0,
+     "tradingValue": 72185.0,
+     "cum": {
+      "individual": 12640.0,
+      "foreign": -39766.0,
+      "institution": 24767.0
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "individual": 10.0,
+     "foreign": -943.0,
+     "institution": 877.0,
+     "inst_fin_inv": 780.0,
+     "inst_insurance": -56.0,
+     "inst_trust": 185.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": -25.0,
+     "inst_pension": -4.0,
+     "other_corp": 56.0,
+     "tradingValue": 67351.0,
+     "cum": {
+      "individual": 12650.0,
+      "foreign": -40709.0,
+      "institution": 25644.0
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "individual": 604.0,
+     "foreign": -1227.0,
+     "institution": 795.0,
+     "inst_fin_inv": 746.0,
+     "inst_insurance": -59.0,
+     "inst_trust": 65.0,
+     "inst_bank": -3.0,
+     "inst_other_fin": -22.0,
+     "inst_pension": 67.0,
+     "other_corp": -172.0,
+     "tradingValue": 67320.0,
+     "cum": {
+      "individual": 13254.0,
+      "foreign": -41936.0,
+      "institution": 26439.0
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "individual": -687.0,
+     "foreign": 416.0,
+     "institution": 441.0,
+     "inst_fin_inv": 261.0,
+     "inst_insurance": -73.0,
+     "inst_trust": 396.0,
+     "inst_bank": -72.0,
+     "inst_other_fin": -37.0,
+     "inst_pension": -34.0,
+     "other_corp": -170.0,
+     "tradingValue": 101437.0,
+     "cum": {
+      "individual": 12567.0,
+      "foreign": -41520.0,
+      "institution": 26880.0
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "individual": 3792.0,
+     "foreign": -2319.0,
+     "institution": -1309.0,
+     "inst_fin_inv": -755.0,
+     "inst_insurance": -47.0,
+     "inst_trust": 393.0,
+     "inst_bank": -111.0,
+     "inst_other_fin": -605.0,
+     "inst_pension": -184.0,
+     "other_corp": -164.0,
+     "tradingValue": 78570.0,
+     "cum": {
+      "individual": 16359.0,
+      "foreign": -43839.0,
+      "institution": 25571.0
+     }
+    }
+   ],
+   "latest": {
+    "date": "2026-12-11",
+    "individual": 3792.0,
+    "foreign": -2319.0,
+    "institution": -1309.0,
+    "inst_fin_inv": -755.0,
+    "inst_insurance": -47.0,
+    "inst_trust": 393.0,
+    "inst_bank": -111.0,
+    "inst_other_fin": -605.0,
+    "inst_pension": -184.0,
+    "other_corp": -164.0,
+    "tradingValue": 78570.0,
+    "cum": {
+     "individual": 16359.0,
+     "foreign": -43839.0,
+     "institution": 25571.0
+    }
+   },
+   "streaks": {
+    "individual": {
+     "days": 1,
+     "side": "buy",
+     "total": 3792.0,
+     "rarity": {
+      "since": "2009-03",
+      "pctRuns": null,
+      "longest": null
+     }
+    },
+    "foreign": {
+     "days": 1,
+     "side": "sell",
+     "total": -2319.0,
+     "rarity": {
+      "since": "2009-03",
+      "pctRuns": null,
+      "longest": null
+     }
+    },
+    "institution": {
+     "days": 1,
+     "side": "sell",
+     "total": -1309.0,
+     "rarity": {
+      "since": "2009-03",
+      "pctRuns": null,
+      "longest": null
+     }
+    },
+    "other_corp": {
+     "days": 3,
+     "side": "sell",
+     "total": -506.0,
+     "rarity": {
+      "since": "2009-03",
+      "pctRuns": null,
+      "longest": null
+     }
+    }
+   },
+   "intraday": {
+    "date": "2026-12-11",
+    "open": "09:00",
+    "close": "15:30",
+    "points": [
+     {
+      "t": "09:04",
+      "individual": 317.0,
+      "foreign": -116.0,
+      "institution": -144.0,
+      "other_corp": -56.0
+     },
+     {
+      "t": "09:10",
+      "individual": 858.0,
+      "foreign": -528.0,
+      "institution": -284.0,
+      "other_corp": -46.0
+     },
+     {
+      "t": "09:15",
+      "individual": 1001.0,
+      "foreign": -634.0,
+      "institution": -309.0,
+      "other_corp": -58.0
+     },
+     {
+      "t": "09:19",
+      "individual": 1187.0,
+      "foreign": -812.0,
+      "institution": -318.0,
+      "other_corp": -57.0
+     },
+     {
+      "t": "09:25",
+      "individual": 1399.0,
+      "foreign": -983.0,
+      "institution": -343.0,
+      "other_corp": -72.0
+     },
+     {
+      "t": "09:30",
+      "individual": 1416.0,
+      "foreign": -997.0,
+      "institution": -343.0,
+      "other_corp": -76.0
+     },
+     {
+      "t": "09:34",
+      "individual": 1531.0,
+      "foreign": -1089.0,
+      "institution": -351.0,
+      "other_corp": -91.0
+     },
+     {
+      "t": "09:40",
+      "individual": 1590.0,
+      "foreign": -1182.0,
+      "institution": -325.0,
+      "other_corp": -84.0
+     },
+     {
+      "t": "09:45",
+      "individual": 1680.0,
+      "foreign": -1287.0,
+      "institution": -303.0,
+      "other_corp": -90.0
+     },
+     {
+      "t": "09:49",
+      "individual": 1742.0,
+      "foreign": -1335.0,
+      "institution": -286.0,
+      "other_corp": -121.0
+     },
+     {
+      "t": "09:55",
+      "individual": 1739.0,
+      "foreign": -1330.0,
+      "institution": -273.0,
+      "other_corp": -136.0
+     },
+     {
+      "t": "10:00",
+      "individual": 1869.0,
+      "foreign": -1459.0,
+      "institution": -276.0,
+      "other_corp": -134.0
+     },
+     {
+      "t": "10:04",
+      "individual": 1879.0,
+      "foreign": -1445.0,
+      "institution": -301.0,
+      "other_corp": -134.0
+     },
+     {
+      "t": "10:10",
+      "individual": 2066.0,
+      "foreign": -1548.0,
+      "institution": -389.0,
+      "other_corp": -130.0
+     },
+     {
+      "t": "10:15",
+      "individual": 2054.0,
+      "foreign": -1516.0,
+      "institution": -406.0,
+      "other_corp": -132.0
+     },
+     {
+      "t": "10:19",
+      "individual": 2161.0,
+      "foreign": -1579.0,
+      "institution": -453.0,
+      "other_corp": -129.0
+     },
+     {
+      "t": "10:25",
+      "individual": 2139.0,
+      "foreign": -1546.0,
+      "institution": -462.0,
+      "other_corp": -131.0
+     },
+     {
+      "t": "10:30",
+      "individual": 2258.0,
+      "foreign": -1626.0,
+      "institution": -499.0,
+      "other_corp": -133.0
+     },
+     {
+      "t": "10:34",
+      "individual": 2282.0,
+      "foreign": -1615.0,
+      "institution": -528.0,
+      "other_corp": -139.0
+     },
+     {
+      "t": "10:40",
+      "individual": 2383.0,
+      "foreign": -1681.0,
+      "institution": -559.0,
+      "other_corp": -143.0
+     },
+     {
+      "t": "10:45",
+      "individual": 2496.0,
+      "foreign": -1742.0,
+      "institution": -611.0,
+      "other_corp": -143.0
+     },
+     {
+      "t": "10:49",
+      "individual": 2548.0,
+      "foreign": -1762.0,
+      "institution": -644.0,
+      "other_corp": -142.0
+     },
+     {
+      "t": "10:55",
+      "individual": 2615.0,
+      "foreign": -1780.0,
+      "institution": -691.0,
+      "other_corp": -145.0
+     },
+     {
+      "t": "11:00",
+      "individual": 2605.0,
+      "foreign": -1731.0,
+      "institution": -729.0,
+      "other_corp": -145.0
+     },
+     {
+      "t": "11:04",
+      "individual": 2689.0,
+      "foreign": -1782.0,
+      "institution": -762.0,
+      "other_corp": -144.0
+     },
+     {
+      "t": "11:10",
+      "individual": 2778.0,
+      "foreign": -1820.0,
+      "institution": -813.0,
+      "other_corp": -146.0
+     },
+     {
+      "t": "11:15",
+      "individual": 2802.0,
+      "foreign": -1820.0,
+      "institution": -834.0,
+      "other_corp": -148.0
+     },
+     {
+      "t": "11:19",
+      "individual": 2780.0,
+      "foreign": -1786.0,
+      "institution": -844.0,
+      "other_corp": -150.0
+     },
+     {
+      "t": "11:25",
+      "individual": 2798.0,
+      "foreign": -1804.0,
+      "institution": -842.0,
+      "other_corp": -153.0
+     },
+     {
+      "t": "11:30",
+      "individual": 2774.0,
+      "foreign": -1773.0,
+      "institution": -846.0,
+      "other_corp": -155.0
+     },
+     {
+      "t": "11:34",
+      "individual": 2875.0,
+      "foreign": -1857.0,
+      "institution": -862.0,
+      "other_corp": -156.0
+     },
+     {
+      "t": "11:40",
+      "individual": 2892.0,
+      "foreign": -1855.0,
+      "institution": -879.0,
+      "other_corp": -158.0
+     },
+     {
+      "t": "11:45",
+      "individual": 2917.0,
+      "foreign": -1864.0,
+      "institution": -893.0,
+      "other_corp": -160.0
+     },
+     {
+      "t": "11:49",
+      "individual": 2987.0,
+      "foreign": -1922.0,
+      "institution": -906.0,
+      "other_corp": -160.0
+     },
+     {
+      "t": "11:55",
+      "individual": 2997.0,
+      "foreign": -1909.0,
+      "institution": -927.0,
+      "other_corp": -161.0
+     },
+     {
+      "t": "12:00",
+      "individual": 3007.0,
+      "foreign": -1917.0,
+      "institution": -928.0,
+      "other_corp": -162.0
+     },
+     {
+      "t": "12:04",
+      "individual": 3060.0,
+      "foreign": -1959.0,
+      "institution": -937.0,
+      "other_corp": -164.0
+     },
+     {
+      "t": "12:10",
+      "individual": 3073.0,
+      "foreign": -1973.0,
+      "institution": -936.0,
+      "other_corp": -163.0
+     },
+     {
+      "t": "12:15",
+      "individual": 3090.0,
+      "foreign": -1998.0,
+      "institution": -927.0,
+      "other_corp": -165.0
+     },
+     {
+      "t": "12:19",
+      "individual": 3101.0,
+      "foreign": -2004.0,
+      "institution": -934.0,
+      "other_corp": -163.0
+     },
+     {
+      "t": "12:25",
+      "individual": 3040.0,
+      "foreign": -1929.0,
+      "institution": -946.0,
+      "other_corp": -165.0
+     },
+     {
+      "t": "12:30",
+      "individual": 3021.0,
+      "foreign": -1892.0,
+      "institution": -962.0,
+      "other_corp": -167.0
+     },
+     {
+      "t": "12:34",
+      "individual": 3027.0,
+      "foreign": -1901.0,
+      "institution": -959.0,
+      "other_corp": -167.0
+     },
+     {
+      "t": "12:40",
+      "individual": 3043.0,
+      "foreign": -1908.0,
+      "institution": -968.0,
+      "other_corp": -167.0
+     },
+     {
+      "t": "12:45",
+      "individual": 3107.0,
+      "foreign": -1966.0,
+      "institution": -975.0,
+      "other_corp": -166.0
+     },
+     {
+      "t": "12:49",
+      "individual": 3137.0,
+      "foreign": -2004.0,
+      "institution": -972.0,
+      "other_corp": -161.0
+     },
+     {
+      "t": "12:55",
+      "individual": 3195.0,
+      "foreign": -2070.0,
+      "institution": -969.0,
+      "other_corp": -156.0
+     },
+     {
+      "t": "13:00",
+      "individual": 3211.0,
+      "foreign": -2108.0,
+      "institution": -949.0,
+      "other_corp": -155.0
+     },
+     {
+      "t": "13:04",
+      "individual": 3283.0,
+      "foreign": -2166.0,
+      "institution": -963.0,
+      "other_corp": -154.0
+     },
+     {
+      "t": "13:10",
+      "individual": 3324.0,
+      "foreign": -2199.0,
+      "institution": -971.0,
+      "other_corp": -153.0
+     },
+     {
+      "t": "13:15",
+      "individual": 3321.0,
+      "foreign": -2192.0,
+      "institution": -973.0,
+      "other_corp": -156.0
+     },
+     {
+      "t": "13:19",
+      "individual": 3297.0,
+      "foreign": -2207.0,
+      "institution": -941.0,
+      "other_corp": -149.0
+     },
+     {
+      "t": "13:25",
+      "individual": 3348.0,
+      "foreign": -2281.0,
+      "institution": -915.0,
+      "other_corp": -152.0
+     },
+     {
+      "t": "13:30",
+      "individual": 3340.0,
+      "foreign": -2276.0,
+      "institution": -909.0,
+      "other_corp": -155.0
+     },
+     {
+      "t": "13:34",
+      "individual": 3342.0,
+      "foreign": -2292.0,
+      "institution": -892.0,
+      "other_corp": -158.0
+     },
+     {
+      "t": "13:40",
+      "individual": 3384.0,
+      "foreign": -2340.0,
+      "institution": -885.0,
+      "other_corp": -159.0
+     },
+     {
+      "t": "13:45",
+      "individual": 3480.0,
+      "foreign": -2429.0,
+      "institution": -888.0,
+      "other_corp": -163.0
+     },
+     {
+      "t": "13:49",
+      "individual": 3559.0,
+      "foreign": -2505.0,
+      "institution": -882.0,
+      "other_corp": -172.0
+     },
+     {
+      "t": "13:55",
+      "individual": 3586.0,
+      "foreign": -2537.0,
+      "institution": -872.0,
+      "other_corp": -177.0
+     },
+     {
+      "t": "14:00",
+      "individual": 3569.0,
+      "foreign": -2543.0,
+      "institution": -849.0,
+      "other_corp": -177.0
+     },
+     {
+      "t": "14:04",
+      "individual": 3545.0,
+      "foreign": -2517.0,
+      "institution": -848.0,
+      "other_corp": -180.0
+     },
+     {
+      "t": "14:10",
+      "individual": 3539.0,
+      "foreign": -2518.0,
+      "institution": -838.0,
+      "other_corp": -182.0
+     },
+     {
+      "t": "14:15",
+      "individual": 3500.0,
+      "foreign": -2489.0,
+      "institution": -828.0,
+      "other_corp": -182.0
+     },
+     {
+      "t": "14:19",
+      "individual": 3491.0,
+      "foreign": -2486.0,
+      "institution": -820.0,
+      "other_corp": -185.0
+     },
+     {
+      "t": "14:25",
+      "individual": 3450.0,
+      "foreign": -2468.0,
+      "institution": -794.0,
+      "other_corp": -188.0
+     },
+     {
+      "t": "14:30",
+      "individual": 3399.0,
+      "foreign": -2442.0,
+      "institution": -769.0,
+      "other_corp": -188.0
+     },
+     {
+      "t": "14:34",
+      "individual": 3439.0,
+      "foreign": -2492.0,
+      "institution": -760.0,
+      "other_corp": -187.0
+     },
+     {
+      "t": "14:40",
+      "individual": 3474.0,
+      "foreign": -2535.0,
+      "institution": -750.0,
+      "other_corp": -189.0
+     },
+     {
+      "t": "14:45",
+      "individual": 3549.0,
+      "foreign": -2572.0,
+      "institution": -789.0,
+      "other_corp": -188.0
+     },
+     {
+      "t": "14:49",
+      "individual": 3525.0,
+      "foreign": -2536.0,
+      "institution": -805.0,
+      "other_corp": -184.0
+     },
+     {
+      "t": "14:55",
+      "individual": 3565.0,
+      "foreign": -2577.0,
+      "institution": -810.0,
+      "other_corp": -178.0
+     },
+     {
+      "t": "15:00",
+      "individual": 3609.0,
+      "foreign": -2582.0,
+      "institution": -853.0,
+      "other_corp": -174.0
+     },
+     {
+      "t": "15:04",
+      "individual": 3654.0,
+      "foreign": -2564.0,
+      "institution": -918.0,
+      "other_corp": -172.0
+     },
+     {
+      "t": "15:10",
+      "individual": 3736.0,
+      "foreign": -2586.0,
+      "institution": -964.0,
+      "other_corp": -186.0
+     },
+     {
+      "t": "15:15",
+      "individual": 3756.0,
+      "foreign": -2552.0,
+      "institution": -1020.0,
+      "other_corp": -184.0
+     },
+     {
+      "t": "15:19",
+      "individual": 3817.0,
+      "foreign": -2539.0,
+      "institution": -1100.0,
+      "other_corp": -178.0
+     },
+     {
+      "t": "15:25",
+      "individual": 3823.0,
+      "foreign": -2542.0,
+      "institution": -1104.0,
+      "other_corp": -177.0
+     },
+     {
+      "t": "15:30",
+      "individual": 3897.0,
+      "foreign": -2419.0,
+      "institution": -1304.0,
+      "other_corp": -174.0
+     }
+    ],
+    "final": {
+     "t": "20:04",
+     "individual": 3792.0,
+     "foreign": -2319.0,
+     "institution": -1309.0,
+     "other_corp": -164.0
+    },
+    "after": null
+   }
+  }
+ },
+ "streakBaseline": "연속 일수만으로는 1·5·20일 뒤 지수 방향이 평소와 구분되지 않았습니다(2009~2023, 외국인 5일 이상 연속 순매수 511일, 20일 +0.00%p [−0.55, +0.54])."
+}

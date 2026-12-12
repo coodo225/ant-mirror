@@ -1,0 +1,358 @@
+{
+ "market": "KOSPI",
+ "basis": "intensity",
+ "yearly": [
+  {
+   "year": "2024",
+   "days": 244,
+   "corrIF": -0.737,
+   "baseline20": 0.02,
+   "indivHeavyR20": 0.81,
+   "excess": 0.8,
+   "excessCI": [
+    -0.09,
+    1.64
+   ],
+   "significant": false,
+   "grade": "C"
+  },
+  {
+   "year": "2025",
+   "days": 242,
+   "corrIF": -0.849,
+   "baseline20": 5.74,
+   "indivHeavyR20": 5.91,
+   "excess": 0.17,
+   "excessCI": [
+    -1.16,
+    1.48
+   ],
+   "significant": false,
+   "grade": "C"
+  },
+  {
+   "year": "2026",
+   "days": 232,
+   "corrIF": -0.801,
+   "baseline20": 1.81,
+   "indivHeavyR20": -1.09,
+   "excess": -2.89,
+   "excessCI": [
+    -6.99,
+    0.7
+   ],
+   "significant": false,
+   "grade": "C"
+  }
+ ],
+ "sample": {
+  "days": 750,
+  "from": "2023-11-14",
+  "to": "2026-12-11"
+ },
+ "baseline": {
+  "r1": 0.13,
+  "r5": 0.62,
+  "r20": 2.46
+ },
+ "correlation": {
+  "individual_foreign": -0.788,
+  "individual_institution": -0.61,
+  "foreign_institution": 0.063
+ },
+ "oppositeRate": {
+  "vsForeign": 79.1,
+  "vsInstitution": 73.1
+ },
+ "actors": {
+  "individual": {
+   "timing": {
+    "corr1": -0.042,
+    "corr5": -0.026,
+    "corr20": -0.031
+   },
+   "heavyBuy": {
+    "r1": -0.35,
+    "r5": 0.09,
+    "r20": 1.27,
+    "n": 150,
+    "n20": 146
+   },
+   "excess20": -1.19,
+   "excessCI": [
+    -2.88,
+    0.49
+   ],
+   "significant": false,
+   "grade": "C",
+   "todayValue": 23093.0,
+   "todayIntensity": 15.41,
+   "todayPercentile": 98.9
+  },
+  "foreign": {
+   "timing": {
+    "corr1": 0.08,
+    "corr5": 0.045,
+    "corr20": 0.111
+   },
+   "heavyBuy": {
+    "r1": 0.17,
+    "r5": 0.78,
+    "r20": 3.26,
+    "n": 150,
+    "n20": 144
+   },
+   "excess20": 0.8,
+   "excessCI": [
+    -0.69,
+    2.52
+   ],
+   "significant": false,
+   "grade": "C",
+   "todayValue": -26647.0,
+   "todayIntensity": -17.78,
+   "todayPercentile": 0.6
+  },
+  "institution": {
+   "timing": {
+    "corr1": -0.03,
+    "corr5": 0.017,
+    "corr20": -0.007
+   },
+   "heavyBuy": {
+    "r1": -0.13,
+    "r5": 0.54,
+    "r20": 1.65,
+    "n": 150,
+    "n20": 146
+   },
+   "excess20": -0.81,
+   "excessCI": [
+    -1.91,
+    0.78
+   ],
+   "significant": false,
+   "grade": "C",
+   "todayValue": -5203.0,
+   "todayIntensity": -3.47,
+   "todayPercentile": 12.7
+  }
+ },
+ "contrarianRead": {
+  "label": "개미가 지금처럼 강하게 사들였던 날(상위 20%)",
+  "side": "buy",
+  "n": 146,
+  "r20": 1.27,
+  "baseline20": 2.46,
+  "excess": -1.19,
+  "excessCI": [
+   -2.88,
+   0.49
+  ],
+  "significant": false,
+  "longRun": {
+   "period": "2009-03~2023-08",
+   "excess": -0.2,
+   "ci": [
+    -0.62,
+    0.19
+   ],
+   "significant": false
+  }
+ },
+ "hallOfFame": [
+  {
+   "date": "2026-03-23",
+   "amount": 70029.0,
+   "intensity": 25.71,
+   "close": 5405.75,
+   "dayChange": -6.49,
+   "after20": 6219.09,
+   "return20": 15.05
+  },
+  {
+   "date": "2026-02-05",
+   "amount": 67791.0,
+   "intensity": 20.93,
+   "close": 5163.57,
+   "dayChange": -3.86,
+   "after20": 5609.95,
+   "return20": 8.64
+  },
+  {
+   "date": "2026-08-19",
+   "amount": 46357.0,
+   "intensity": 20.05,
+   "close": 6471.17,
+   "dayChange": -5.8,
+   "after20": 6717.97,
+   "return20": 3.81
+  },
+  {
+   "date": "2025-11-14",
+   "amount": 32346.0,
+   "intensity": 18.0,
+   "close": 4011.57,
+   "dayChange": -3.81,
+   "after20": 4167.16,
+   "return20": 3.88
+  },
+  {
+   "date": "2025-04-07",
+   "amount": 16721.0,
+   "intensity": 15.92,
+   "close": 2328.2,
+   "dayChange": -5.57,
+   "after20": 2579.48,
+   "return20": 10.79
+  }
+ ],
+ "caveats": [
+  "표본은 2023-11-14~2026-12-11 750거래일뿐입니다. 다른 기간에는 다른 결과가 나옵니다. 같은 계산을 2009-03~2023-08 코스피에 돌리면 '개인이 크게 판 날' 뒤 초과수익은 +0.22%p(90% 범위 -0.11~+0.57)로 시장 평균과 구분되지 않았고, 개인·외국인·기관이 크게 산 날의 학점은 그때도 모두 C였습니다.",
+  "성적표는 각 주체의 실제 손익이 아닙니다. 크게 순매수한 날 이후 코스피 지수가 움직인 폭으로 '산 시점'만 채점한 것이라, 실제로 산 종목·체결 가격과는 다릅니다.",
+  "'크게 산 날'과 온도계 백분위는 금액이 아니라 그날 거래대금 대비 순매수 비율로 정했습니다. 3년 사이 거래대금이 크게 늘어, 금액으로 줄을 세우면 최근 날짜만 뽑히기 때문입니다.",
+  "20거래일 뒤 수익률은 날마다 19일씩 겹쳐서, 실제로 독립적인 표본은 보이는 것보다 훨씬 적습니다. 학점 옆 90% 범위가 0을 포함하면 시장 평균과 구분되지 않는다는 뜻이고, 그때는 C로 둡니다.",
+  "이 기간 지수의 20거래일 평균 수익률은 +2.46% 였습니다. 상승장에서는 '떨어질 때 사는' 쪽이 불리하게 보이기 쉽습니다.",
+  "상관관계이지 인과관계가 아닙니다. 개인이 사서 떨어진 게 아니라, 떨어지는 국면에서 개인이 사는 쪽에 서는 것에 가깝습니다.",
+  "순매수 총합은 개인·외국인·기관·기타법인을 모두 더해야 0이 됩니다. 개인의 상대가 꼭 외국인일 필요는 없으므로 개인↔외국인 상관(-0.79)은 산수가 아니라 이 기간에 관찰된 사실입니다(개인↔기관 -0.61)."
+ ],
+ "byMarket": {
+  "KOSDAQ": {
+   "market": "KOSDAQ",
+   "basis": "intensity",
+   "yearly": [
+    {
+     "year": "2024",
+     "days": 244,
+     "corrIF": -0.893,
+     "baseline20": -1.28,
+     "indivHeavyR20": -1.36,
+     "excess": -0.08,
+     "excessCI": [
+      -0.79,
+      0.85
+     ],
+     "significant": false,
+     "grade": "C"
+    },
+    {
+     "year": "2025",
+     "days": 242,
+     "corrIF": -0.858,
+     "baseline20": 2.77,
+     "indivHeavyR20": 3.26,
+     "excess": 0.48,
+     "excessCI": [
+      -0.49,
+      1.03
+     ],
+     "significant": false,
+     "grade": "C"
+    },
+    {
+     "year": "2026",
+     "days": 232,
+     "corrIF": -0.654,
+     "baseline20": -2.45,
+     "indivHeavyR20": -1.17,
+     "excess": 1.28,
+     "excessCI": [
+      -0.85,
+      3.46
+     ],
+     "significant": false,
+     "grade": "C"
+    }
+   ],
+   "sample": {
+    "days": 750,
+    "from": "2023-11-14",
+    "to": "2026-12-11"
+   },
+   "baseline": {
+    "r1": 0.01,
+    "r5": 0.03,
+    "r20": -0.09
+   },
+   "actors": {
+    "individual": {
+     "timing": {
+      "corr1": -0.064,
+      "corr5": -0.085,
+      "corr20": 0.001
+     },
+     "heavyBuy": {
+      "r1": -0.07,
+      "r5": -0.59,
+      "r20": 0.12,
+      "n": 150,
+      "n20": 145
+     },
+     "excess20": 0.21,
+     "excessCI": [
+      -0.76,
+      1.31
+     ],
+     "significant": false,
+     "grade": "C",
+     "todayValue": 3792.0,
+     "todayIntensity": 4.83,
+     "todayPercentile": 95.4
+    },
+    "foreign": {
+     "timing": {
+      "corr1": 0.081,
+      "corr5": 0.074,
+      "corr20": -0.002
+     },
+     "heavyBuy": {
+      "r1": 0.26,
+      "r5": 0.46,
+      "r20": -0.15,
+      "n": 150,
+      "n20": 145
+     },
+     "excess20": -0.06,
+     "excessCI": [
+      -1.7,
+      1.49
+     ],
+     "significant": false,
+     "grade": "C",
+     "todayValue": -2319.0,
+     "todayIntensity": -2.95,
+     "todayPercentile": 7.1
+    },
+    "institution": {
+     "timing": {
+      "corr1": 0.016,
+      "corr5": 0.051,
+      "corr20": 0.014
+     },
+     "heavyBuy": {
+      "r1": -0.08,
+      "r5": 0.18,
+      "r20": -0.75,
+      "n": 150,
+      "n20": 140
+     },
+     "excess20": -0.66,
+     "excessCI": [
+      -2.25,
+      1.14
+     ],
+     "significant": false,
+     "grade": "C",
+     "todayValue": -1309.0,
+     "todayIntensity": -1.67,
+     "todayPercentile": 13.7
+    }
+   },
+   "correlation": {
+    "individual_foreign": -0.742,
+    "individual_institution": -0.754,
+    "foreign_institution": 0.13
+   }
+  }
+ }
+}
