@@ -1,0 +1,276 @@
+{
+ "window": {
+  "days": 60,
+  "from": "20260922",
+  "to": "20261218"
+ },
+ "universe": 96,
+ "antBasket": [
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "market": "KOSPI",
+   "value": 54472.0,
+   "change": -35.93,
+   "sinceBuy": -16.0,
+   "marketSinceBuy": -8.5,
+   "price": 177800.0
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "market": "KOSPI",
+   "value": 23463.8,
+   "change": -28.61,
+   "sinceBuy": -10.05,
+   "marketSinceBuy": -9.45,
+   "price": 151700.0
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "market": "KOSPI",
+   "value": 11674.3,
+   "change": -34.18,
+   "sinceBuy": -5.43,
+   "marketSinceBuy": -5.98,
+   "price": 980000.0
+  },
+  {
+   "code": "034020",
+   "name": "두산에너빌리티",
+   "market": "KOSPI",
+   "value": 9231.7,
+   "change": -40.88,
+   "sinceBuy": -19.25,
+   "marketSinceBuy": -14.75,
+   "price": 51200.0
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "market": "KOSPI",
+   "value": 3104.7,
+   "change": -25.02,
+   "sinceBuy": -13.36,
+   "marketSinceBuy": -11.59,
+   "price": 150700.0
+  },
+  {
+   "code": "298040",
+   "name": "효성중공업",
+   "market": "KOSPI",
+   "value": 2909.3,
+   "change": -24.63,
+   "sinceBuy": -1.15,
+   "marketSinceBuy": -15.29,
+   "price": 2200000.0
+  },
+  {
+   "code": "222800",
+   "name": "심텍",
+   "market": "KOSDAQ",
+   "value": 2389.3,
+   "change": -26.6,
+   "sinceBuy": -4.07,
+   "marketSinceBuy": 3.92,
+   "price": 109300.0
+  },
+  {
+   "code": "005380",
+   "name": "현대차",
+   "market": "KOSPI",
+   "value": 2188.1,
+   "change": -24.17,
+   "sinceBuy": -12.11,
+   "marketSinceBuy": -16.54,
+   "price": 274500.0
+  },
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "market": "KOSPI",
+   "value": 1994.7,
+   "change": -40.58,
+   "sinceBuy": -27.69,
+   "marketSinceBuy": -17.65,
+   "price": 631000.0
+  },
+  {
+   "code": "402340",
+   "name": "SK스퀘어",
+   "market": "KOSPI",
+   "value": 1965.3,
+   "change": -37.13,
+   "sinceBuy": -17.87,
+   "marketSinceBuy": -11.76,
+   "price": 713000.0
+  }
+ ],
+ "foreignBasket": [
+  {
+   "code": "196170",
+   "name": "알테오젠",
+   "market": "KOSDAQ",
+   "value": 3337.9,
+   "change": -26.29,
+   "sinceBuy": -5.95,
+   "marketSinceBuy": 2.22,
+   "price": 183900.0
+  },
+  {
+   "code": "028050",
+   "name": "삼성E&A",
+   "market": "KOSPI",
+   "value": 3004.2,
+   "change": 41.33,
+   "sinceBuy": 20.9,
+   "marketSinceBuy": -8.24,
+   "price": 72500.0
+  },
+  {
+   "code": "011200",
+   "name": "HMM",
+   "market": "KOSPI",
+   "value": 2992.3,
+   "change": 7.08,
+   "sinceBuy": -0.27,
+   "marketSinceBuy": -8.86,
+   "price": 22700.0
+  },
+  {
+   "code": "003490",
+   "name": "대한항공",
+   "market": "KOSPI",
+   "value": 2825.2,
+   "change": -6.32,
+   "sinceBuy": -4.7,
+   "marketSinceBuy": -10.72,
+   "price": 29650.0
+  },
+  {
+   "code": "316140",
+   "name": "우리금융지주",
+   "market": "KOSPI",
+   "value": 2471.1,
+   "change": -18.83,
+   "sinceBuy": -12.97,
+   "marketSinceBuy": -23.82,
+   "price": 29100.0
+  },
+  {
+   "code": "096770",
+   "name": "SK이노베이션",
+   "market": "KOSPI",
+   "value": 2340.5,
+   "change": -34.47,
+   "sinceBuy": -29.39,
+   "marketSinceBuy": -15.33,
+   "price": 92600.0
+  },
+  {
+   "code": "068270",
+   "name": "셀트리온",
+   "market": "KOSPI",
+   "value": 2243.6,
+   "change": 18.34,
+   "sinceBuy": 0.22,
+   "marketSinceBuy": -4.33,
+   "price": 211000.0
+  },
+  {
+   "code": "214450",
+   "name": "파마리서치",
+   "market": "KOSDAQ",
+   "value": 1698.7,
+   "change": -28.9,
+   "sinceBuy": -12.77,
+   "marketSinceBuy": -4.55,
+   "price": 230000.0
+  },
+  {
+   "code": "180640",
+   "name": "한진칼",
+   "market": "KOSPI",
+   "value": 1328.5,
+   "change": 22.21,
+   "sinceBuy": -13.68,
+   "marketSinceBuy": -3.95,
+   "price": 172800.0
+  },
+  {
+   "code": "329180",
+   "name": "HD현대중공업",
+   "market": "KOSPI",
+   "value": 959.9,
+   "change": -38.55,
+   "sinceBuy": -12.52,
+   "marketSinceBuy": -10.28,
+   "price": 279000.0
+  }
+ ],
+ "antAvgChange": -31.77,
+ "foreignAvgChange": -6.44,
+ "antAvgSinceBuy": -12.7,
+ "foreignAvgSinceBuy": -7.11,
+ "antAvgMarketSinceBuy": -10.76,
+ "foreignAvgMarketSinceBuy": -8.79,
+ "market": {
+  "KOSPI": -26.61,
+  "KOSDAQ": -10.48
+ },
+ "tears": [
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "market": "KOSPI",
+   "value": 1994.7,
+   "change": -40.58,
+   "sinceBuy": -27.69,
+   "marketSinceBuy": -17.65,
+   "price": 631000.0
+  },
+  {
+   "code": "034020",
+   "name": "두산에너빌리티",
+   "market": "KOSPI",
+   "value": 9231.7,
+   "change": -40.88,
+   "sinceBuy": -19.25,
+   "marketSinceBuy": -14.75,
+   "price": 51200.0
+  },
+  {
+   "code": "402340",
+   "name": "SK스퀘어",
+   "market": "KOSPI",
+   "value": 1965.3,
+   "change": -37.13,
+   "sinceBuy": -17.87,
+   "marketSinceBuy": -11.76,
+   "price": 713000.0
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "market": "KOSPI",
+   "value": 54472.0,
+   "change": -35.93,
+   "sinceBuy": -16.0,
+   "marketSinceBuy": -8.5,
+   "price": 177800.0
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "market": "KOSPI",
+   "value": 3104.7,
+   "change": -25.02,
+   "sinceBuy": -13.36,
+   "marketSinceBuy": -11.59,
+   "price": 150700.0
+  }
+ ],
+ "wins": [],
+ "note": "순매수 금액은 일별 순매수 수량 × 그날 종가의 합산 근사치입니다. '산 뒤 등락'은 그 주체가 순매수한 날들의 종가를 수량으로 가중한 평균 가격 대비 마지막 종가의 등락으로, 판 날은 반영하지 않은 추정치입니다. '지수였다면'은 같은 날짜·같은 비중으로 그 종목의 시장 지수를 샀을 때의 같은 계산입니다. 대상은 지금의 시총 상위 종목(ETF 제외)이라, 그사이 크게 빠져 순위 밖으로 밀린 종목은 빠져 있습니다."
+}
