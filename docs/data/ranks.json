@@ -1,0 +1,3476 @@
+{
+ "scope": "KRX 체결분(NXT 제외) · 주식만(ETF 제외)",
+ "markets": {
+  "KOSPI": {
+   "foreign": {
+    "day": {
+     "from": "2026-12-30",
+     "to": "2026-12-30",
+     "buy": [
+      {
+       "code": "064400",
+       "name": "LG씨엔에스",
+       "amt": 222,
+       "qty": 207851,
+       "volPct": 9.9,
+       "chg": 4.28,
+       "streak": null
+      },
+      {
+       "code": "003670",
+       "name": "포스코퓨처엠",
+       "amt": 204,
+       "qty": 111089,
+       "volPct": 28.1,
+       "chg": 3.06,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "028260",
+       "name": "삼성물산",
+       "amt": 171,
+       "qty": 57668,
+       "volPct": 17.6,
+       "chg": -3.71,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "amt": 152,
+       "qty": 33313,
+       "volPct": 28.2,
+       "chg": 0.33,
+       "streak": null
+      },
+      {
+       "code": "207940",
+       "name": "삼성바이오로직스",
+       "amt": 151,
+       "qty": 10031,
+       "volPct": 8.6,
+       "chg": 8.25,
+       "streak": {
+        "days": 4,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "003490",
+       "name": "대한항공",
+       "amt": 105,
+       "qty": 358469,
+       "volPct": 15.8,
+       "chg": -0.34,
+       "streak": null
+      },
+      {
+       "code": "007660",
+       "name": "이수페타시스",
+       "amt": 103,
+       "qty": 141389,
+       "volPct": 33.6,
+       "chg": -0.94,
+       "streak": null
+      },
+      {
+       "code": "034730",
+       "name": "SK",
+       "amt": 99,
+       "qty": 19113,
+       "volPct": 17.2,
+       "chg": -1.52,
+       "streak": {
+        "days": 10,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "352820",
+       "name": "하이브",
+       "amt": 91,
+       "qty": 48763,
+       "volPct": 15.3,
+       "chg": 8.01,
+       "streak": null
+      },
+      {
+       "code": "128940",
+       "name": "한미약품",
+       "amt": 78,
+       "qty": 17489,
+       "volPct": 33.7,
+       "chg": 2.5,
+       "streak": null
+      },
+      {
+       "code": "267260",
+       "name": "HD현대일렉트릭",
+       "amt": 71,
+       "qty": 12380,
+       "volPct": 14.2,
+       "chg": -0.69,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "010140",
+       "name": "삼성중공업",
+       "amt": 68,
+       "qty": 427252,
+       "volPct": 26.8,
+       "chg": 0.25,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "000660",
+       "name": "SK하이닉스",
+       "amt": 58,
+       "qty": 4773,
+       "volPct": 0.3,
+       "chg": -2.42,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "272210",
+       "name": "한화시스템",
+       "amt": 57,
+       "qty": 70656,
+       "volPct": 7.1,
+       "chg": 2.27,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "035720",
+       "name": "카카오",
+       "amt": 54,
+       "qty": 169765,
+       "volPct": 11.2,
+       "chg": 0.96,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "000810",
+       "name": "삼성화재",
+       "amt": 51,
+       "qty": 8527,
+       "volPct": 15.5,
+       "chg": 0.0,
+       "streak": {
+        "days": 2,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "018260",
+       "name": "삼성에스디에스",
+       "amt": 49,
+       "qty": 15587,
+       "volPct": 2.4,
+       "chg": 1.18,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "006400",
+       "name": "삼성SDI",
+       "amt": 48,
+       "qty": 10141,
+       "volPct": 2.5,
+       "chg": 0.32,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "000100",
+       "name": "유한양행",
+       "amt": 47,
+       "qty": 61104,
+       "volPct": 28.7,
+       "chg": 2.5,
+       "streak": null
+      },
+      {
+       "code": "096770",
+       "name": "SK이노베이션",
+       "amt": 42,
+       "qty": 42508,
+       "volPct": 13.3,
+       "chg": 2.47,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      }
+     ],
+     "sell": [
+      {
+       "code": "005930",
+       "name": "삼성전자",
+       "amt": -2787,
+       "qty": -1585456,
+       "volPct": 14.5,
+       "chg": -2.54,
+       "streak": {
+        "days": 6,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "009150",
+       "name": "삼성전기",
+       "amt": -645,
+       "qty": -73424,
+       "volPct": 13.8,
+       "chg": -3.69,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "005935",
+       "name": "삼성전자우",
+       "amt": -399,
+       "qty": -276278,
+       "volPct": 8.1,
+       "chg": -2.86,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "005380",
+       "name": "현대차",
+       "amt": -238,
+       "qty": -74862,
+       "volPct": 15.0,
+       "chg": 0.16,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "0126Z0",
+       "name": "삼성에피스홀딩스",
+       "amt": -142,
+       "qty": -29226,
+       "volPct": 12.8,
+       "chg": 7.93,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "278470",
+       "name": "에이피알",
+       "amt": -103,
+       "qty": -34004,
+       "volPct": 16.5,
+       "chg": 3.95,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "010060",
+       "name": "OCI홀딩스",
+       "amt": -95,
+       "qty": -40063,
+       "volPct": 17.3,
+       "chg": 0.0,
+       "streak": null
+      },
+      {
+       "code": "006800",
+       "name": "미래에셋증권",
+       "amt": -88,
+       "qty": -322660,
+       "volPct": 29.0,
+       "chg": 1.11,
+       "streak": {
+        "days": 6,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "012330",
+       "name": "현대모비스",
+       "amt": -87,
+       "qty": -18746,
+       "volPct": 9.7,
+       "chg": 0.22,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "373220",
+       "name": "LG에너지솔루션",
+       "amt": -80,
+       "qty": -22026,
+       "volPct": 7.4,
+       "chg": 2.96,
+       "streak": {
+        "days": 5,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "071050",
+       "name": "한국금융지주",
+       "amt": -73,
+       "qty": -47617,
+       "volPct": 34.9,
+       "chg": 0.92,
+       "streak": null
+      },
+      {
+       "code": "009830",
+       "name": "한화솔루션",
+       "amt": -62,
+       "qty": -227607,
+       "volPct": 5.2,
+       "chg": 0.0,
+       "streak": null
+      },
+      {
+       "code": "066570",
+       "name": "LG전자",
+       "amt": -62,
+       "qty": -36503,
+       "volPct": 7.1,
+       "chg": -0.71,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "004170",
+       "name": "신세계",
+       "amt": -60,
+       "qty": -20605,
+       "volPct": 43.9,
+       "chg": 2.09,
+       "streak": null
+      },
+      {
+       "code": "039490",
+       "name": "키움증권",
+       "amt": -56,
+       "qty": -24630,
+       "volPct": 12.1,
+       "chg": -6.08,
+       "streak": null
+      },
+      {
+       "code": "298040",
+       "name": "효성중공업",
+       "amt": -53,
+       "qty": -2408,
+       "volPct": 9.8,
+       "chg": -3.39,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "055550",
+       "name": "신한지주",
+       "amt": -52,
+       "qty": -60042,
+       "volPct": 10.7,
+       "chg": -1.71,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "032830",
+       "name": "삼성생명",
+       "amt": -50,
+       "qty": -18546,
+       "volPct": 8.2,
+       "chg": -2.0,
+       "streak": {
+        "days": 17,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "010120",
+       "name": "LS ELECTRIC",
+       "amt": -50,
+       "qty": -31846,
+       "volPct": 9.3,
+       "chg": -2.85,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "009420",
+       "name": "한올바이오파마",
+       "amt": -48,
+       "qty": -76643,
+       "volPct": 25.8,
+       "chg": 0.48,
+       "streak": null
+      }
+     ]
+    },
+    "week": {
+     "from": "2026-12-23",
+     "to": "2026-12-30",
+     "buy": [
+      {
+       "code": "006400",
+       "name": "삼성SDI",
+       "amt": 2071,
+       "qty": 462301,
+       "volPct": 18.7,
+       "chg": 0.32,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "000660",
+       "name": "SK하이닉스",
+       "amt": 828,
+       "qty": 81246,
+       "volPct": 0.8,
+       "chg": -2.42,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "064400",
+       "name": "LG씨엔에스",
+       "amt": 701,
+       "qty": 688410,
+       "volPct": 6.7,
+       "chg": 4.28,
+       "streak": null
+      },
+      {
+       "code": "068270",
+       "name": "셀트리온",
+       "amt": 571,
+       "qty": 263486,
+       "volPct": 10.2,
+       "chg": 3.34,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "003670",
+       "name": "포스코퓨처엠",
+       "amt": 566,
+       "qty": 319601,
+       "volPct": 21.3,
+       "chg": 3.06,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "amt": 408,
+       "qty": 90726,
+       "volPct": 13.3,
+       "chg": 0.33,
+       "streak": null
+      },
+      {
+       "code": "003490",
+       "name": "대한항공",
+       "amt": 348,
+       "qty": 1176513,
+       "volPct": 13.1,
+       "chg": -0.34,
+       "streak": null
+      },
+      {
+       "code": "298040",
+       "name": "효성중공업",
+       "amt": 326,
+       "qty": 14352,
+       "volPct": 11.0,
+       "chg": -3.39,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "353200",
+       "name": "대덕전자",
+       "amt": 279,
+       "qty": 350160,
+       "volPct": 11.5,
+       "chg": -3.47,
+       "streak": null
+      },
+      {
+       "code": "010140",
+       "name": "삼성중공업",
+       "amt": 275,
+       "qty": 1772841,
+       "volPct": 15.2,
+       "chg": 0.25,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "086280",
+       "name": "현대글로비스",
+       "amt": 274,
+       "qty": 118155,
+       "volPct": 15.0,
+       "chg": 0.88,
+       "streak": {
+        "days": 2,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "007660",
+       "name": "이수페타시스",
+       "amt": 257,
+       "qty": 349684,
+       "volPct": 19.7,
+       "chg": -0.94,
+       "streak": null
+      },
+      {
+       "code": "035720",
+       "name": "카카오",
+       "amt": 253,
+       "qty": 809844,
+       "volPct": 14.3,
+       "chg": 0.96,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "272210",
+       "name": "한화시스템",
+       "amt": 236,
+       "qty": 306944,
+       "volPct": 8.7,
+       "chg": 2.27,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "042660",
+       "name": "한화오션",
+       "amt": 205,
+       "qty": 391992,
+       "volPct": 13.6,
+       "chg": 0.76,
+       "streak": {
+        "days": 8,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "402340",
+       "name": "SK스퀘어",
+       "amt": 198,
+       "qty": 26649,
+       "volPct": 1.8,
+       "chg": -3.11,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "017670",
+       "name": "SK텔레콤",
+       "amt": 191,
+       "qty": 252968,
+       "volPct": 9.3,
+       "chg": 0.13,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "128940",
+       "name": "한미약품",
+       "amt": 167,
+       "qty": 36901,
+       "volPct": 14.8,
+       "chg": 2.5,
+       "streak": null
+      },
+      {
+       "code": "034020",
+       "name": "두산에너빌리티",
+       "amt": 158,
+       "qty": 292937,
+       "volPct": 2.2,
+       "chg": 0.36,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "352820",
+       "name": "하이브",
+       "amt": 154,
+       "qty": 84146,
+       "volPct": 11.3,
+       "chg": 8.01,
+       "streak": null
+      }
+     ],
+     "sell": [
+      {
+       "code": "005935",
+       "name": "삼성전자우",
+       "amt": -4929,
+       "qty": -3217246,
+       "volPct": 13.5,
+       "chg": -2.86,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "005930",
+       "name": "삼성전자",
+       "amt": -4646,
+       "qty": -2620619,
+       "volPct": 3.6,
+       "chg": -2.54,
+       "streak": {
+        "days": 6,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "005380",
+       "name": "현대차",
+       "amt": -719,
+       "qty": -227254,
+       "volPct": 5.2,
+       "chg": 0.16,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "009150",
+       "name": "삼성전기",
+       "amt": -693,
+       "qty": -78175,
+       "volPct": 3.6,
+       "chg": -3.69,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "039490",
+       "name": "키움증권",
+       "amt": -639,
+       "qty": -257945,
+       "volPct": 29.3,
+       "chg": -6.08,
+       "streak": null
+      },
+      {
+       "code": "028260",
+       "name": "삼성물산",
+       "amt": -547,
+       "qty": -165051,
+       "volPct": 11.9,
+       "chg": -3.71,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "066570",
+       "name": "LG전자",
+       "amt": -521,
+       "qty": -304329,
+       "volPct": 9.4,
+       "chg": -0.71,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "000270",
+       "name": "기아",
+       "amt": -473,
+       "qty": -422855,
+       "volPct": 12.8,
+       "chg": -0.46,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "0126Z0",
+       "name": "삼성에피스홀딩스",
+       "amt": -427,
+       "qty": -95433,
+       "volPct": 12.7,
+       "chg": 7.93,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "012330",
+       "name": "현대모비스",
+       "amt": -396,
+       "qty": -85467,
+       "volPct": 5.8,
+       "chg": 0.22,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "011070",
+       "name": "LG이노텍",
+       "amt": -326,
+       "qty": -91498,
+       "volPct": 12.0,
+       "chg": -0.42,
+       "streak": null
+      },
+      {
+       "code": "010130",
+       "name": "고려아연",
+       "amt": -304,
+       "qty": -29715,
+       "volPct": 17.3,
+       "chg": 1.68,
+       "streak": {
+        "days": 6,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "032830",
+       "name": "삼성생명",
+       "amt": -285,
+       "qty": -102708,
+       "volPct": 10.3,
+       "chg": -2.0,
+       "streak": {
+        "days": 17,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "006800",
+       "name": "미래에셋증권",
+       "amt": -274,
+       "qty": -1026315,
+       "volPct": 17.9,
+       "chg": 1.11,
+       "streak": {
+        "days": 6,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "071050",
+       "name": "한국금융지주",
+       "amt": -269,
+       "qty": -179494,
+       "volPct": 25.8,
+       "chg": 0.92,
+       "streak": null
+      },
+      {
+       "code": "229640",
+       "name": "LS에코에너지",
+       "amt": -258,
+       "qty": -551001,
+       "volPct": 7.8,
+       "chg": 2.62,
+       "streak": null
+      },
+      {
+       "code": "004170",
+       "name": "신세계",
+       "amt": -215,
+       "qty": -73856,
+       "volPct": 25.0,
+       "chg": 2.09,
+       "streak": null
+      },
+      {
+       "code": "000150",
+       "name": "두산",
+       "amt": -214,
+       "qty": -32129,
+       "volPct": 8.3,
+       "chg": -1.02,
+       "streak": null
+      },
+      {
+       "code": "307950",
+       "name": "현대오토에버",
+       "amt": -210,
+       "qty": -44081,
+       "volPct": 6.5,
+       "chg": -0.41,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "329180",
+       "name": "HD현대중공업",
+       "amt": -168,
+       "qty": -59801,
+       "volPct": 8.5,
+       "chg": -0.35,
+       "streak": {
+        "days": 6,
+        "side": "sell"
+       }
+      }
+     ]
+    }
+   },
+   "institution": {
+    "day": {
+     "from": "2026-12-30",
+     "to": "2026-12-30",
+     "buy": [
+      {
+       "code": "207940",
+       "name": "삼성바이오로직스",
+       "amt": 547,
+       "qty": 34743,
+       "volPct": 29.9,
+       "chg": 8.25,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "068270",
+       "name": "셀트리온",
+       "amt": 491,
+       "qty": 212559,
+       "volPct": 28.9,
+       "chg": 3.34,
+       "streak": {
+        "days": 4,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "0126Z0",
+       "name": "삼성에피스홀딩스",
+       "amt": 264,
+       "qty": 54397,
+       "volPct": 23.8,
+       "chg": 7.93,
+       "streak": {
+        "days": 4,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "373220",
+       "name": "LG에너지솔루션",
+       "amt": 263,
+       "qty": 71936,
+       "volPct": 24.1,
+       "chg": 2.96,
+       "streak": {
+        "days": 5,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "005380",
+       "name": "현대차",
+       "amt": 251,
+       "qty": 78699,
+       "volPct": 15.8,
+       "chg": 0.16,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "005490",
+       "name": "POSCO홀딩스",
+       "amt": 218,
+       "qty": 74528,
+       "volPct": 30.2,
+       "chg": 3.19,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "011200",
+       "name": "HMM",
+       "amt": 157,
+       "qty": 635878,
+       "volPct": 37.1,
+       "chg": 3.59,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "051910",
+       "name": "LG화학",
+       "amt": 152,
+       "qty": 52236,
+       "volPct": 18.0,
+       "chg": 2.86,
+       "streak": {
+        "days": 9,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "047050",
+       "name": "포스코인터내셔널",
+       "amt": 144,
+       "qty": 248122,
+       "volPct": 28.0,
+       "chg": 5.83,
+       "streak": null
+      },
+      {
+       "code": "278470",
+       "name": "에이피알",
+       "amt": 137,
+       "qty": 44950,
+       "volPct": 21.7,
+       "chg": 3.95,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "009830",
+       "name": "한화솔루션",
+       "amt": 128,
+       "qty": 471268,
+       "volPct": 10.9,
+       "chg": 0.0,
+       "streak": null
+      },
+      {
+       "code": "012330",
+       "name": "현대모비스",
+       "amt": 118,
+       "qty": 25396,
+       "volPct": 13.1,
+       "chg": 0.22,
+       "streak": {
+        "days": 8,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "352820",
+       "name": "하이브",
+       "amt": 114,
+       "qty": 60734,
+       "volPct": 19.1,
+       "chg": 8.01,
+       "streak": null
+      },
+      {
+       "code": "032830",
+       "name": "삼성생명",
+       "amt": 104,
+       "qty": 38767,
+       "volPct": 17.1,
+       "chg": -2.0,
+       "streak": {
+        "days": 6,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "006800",
+       "name": "미래에셋증권",
+       "amt": 100,
+       "qty": 365460,
+       "volPct": 32.9,
+       "chg": 1.11,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "010060",
+       "name": "OCI홀딩스",
+       "amt": 74,
+       "qty": 31574,
+       "volPct": 13.6,
+       "chg": 0.0,
+       "streak": null
+      },
+      {
+       "code": "090460",
+       "name": "비에이치",
+       "amt": 67,
+       "qty": 315799,
+       "volPct": 17.1,
+       "chg": 6.72,
+       "streak": null
+      },
+      {
+       "code": "004170",
+       "name": "신세계",
+       "amt": 66,
+       "qty": 22439,
+       "volPct": 47.8,
+       "chg": 2.09,
+       "streak": null
+      },
+      {
+       "code": "322000",
+       "name": "HD현대에너지솔루션",
+       "amt": 65,
+       "qty": 57567,
+       "volPct": 7.1,
+       "chg": 3.39,
+       "streak": null
+      },
+      {
+       "code": "181710",
+       "name": "NHN",
+       "amt": 63,
+       "qty": 73529,
+       "volPct": 22.2,
+       "chg": 6.96,
+       "streak": null
+      }
+     ],
+     "sell": [
+      {
+       "code": "000660",
+       "name": "SK하이닉스",
+       "amt": -4346,
+       "qty": -389780,
+       "volPct": 25.3,
+       "chg": -2.42,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "005930",
+       "name": "삼성전자",
+       "amt": -4316,
+       "qty": -2453812,
+       "volPct": 22.4,
+       "chg": -2.54,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "009150",
+       "name": "삼성전기",
+       "amt": -1436,
+       "qty": -163044,
+       "volPct": 30.6,
+       "chg": -3.69,
+       "streak": {
+        "days": 5,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "005935",
+       "name": "삼성전자우",
+       "amt": -558,
+       "qty": -387975,
+       "volPct": 11.4,
+       "chg": -2.86,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "402340",
+       "name": "SK스퀘어",
+       "amt": -494,
+       "qty": -73262,
+       "volPct": 25.4,
+       "chg": -3.11,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "028260",
+       "name": "삼성물산",
+       "amt": -250,
+       "qty": -84667,
+       "volPct": 25.9,
+       "chg": -3.71,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "028050",
+       "name": "삼성E&A",
+       "amt": -220,
+       "qty": -317546,
+       "volPct": 15.6,
+       "chg": -4.75,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "003490",
+       "name": "대한항공",
+       "amt": -207,
+       "qty": -712489,
+       "volPct": 31.5,
+       "chg": -0.34,
+       "streak": null
+      },
+      {
+       "code": "018260",
+       "name": "삼성에스디에스",
+       "amt": -162,
+       "qty": -54807,
+       "volPct": 8.6,
+       "chg": 1.18,
+       "streak": {
+        "days": 4,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "035420",
+       "name": "NAVER",
+       "amt": -129,
+       "qty": -82164,
+       "volPct": 10.7,
+       "chg": -1.52,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "353200",
+       "name": "대덕전자",
+       "amt": -123,
+       "qty": -160609,
+       "volPct": 20.5,
+       "chg": -3.47,
+       "streak": null
+      },
+      {
+       "code": "010120",
+       "name": "LS ELECTRIC",
+       "amt": -121,
+       "qty": -77210,
+       "volPct": 22.5,
+       "chg": -2.85,
+       "streak": {
+        "days": 4,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "007660",
+       "name": "이수페타시스",
+       "amt": -120,
+       "qty": -165262,
+       "volPct": 39.3,
+       "chg": -0.94,
+       "streak": null
+      },
+      {
+       "code": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "amt": -120,
+       "qty": -26322,
+       "volPct": 22.3,
+       "chg": 0.33,
+       "streak": null
+      },
+      {
+       "code": "105560",
+       "name": "KB금융",
+       "amt": -102,
+       "qty": -71486,
+       "volPct": 12.1,
+       "chg": -1.66,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "298040",
+       "name": "효성중공업",
+       "amt": -95,
+       "qty": -4302,
+       "volPct": 17.4,
+       "chg": -3.39,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "034730",
+       "name": "SK",
+       "amt": -85,
+       "qty": -16388,
+       "volPct": 14.8,
+       "chg": -1.52,
+       "streak": {
+        "days": 17,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "267260",
+       "name": "HD현대일렉트릭",
+       "amt": -67,
+       "qty": -11767,
+       "volPct": 13.5,
+       "chg": -0.69,
+       "streak": {
+        "days": 4,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "078930",
+       "name": "GS",
+       "amt": -65,
+       "qty": -92188,
+       "volPct": 33.6,
+       "chg": -2.48,
+       "streak": null
+      },
+      {
+       "code": "000150",
+       "name": "두산",
+       "amt": -62,
+       "qty": -9398,
+       "volPct": 9.1,
+       "chg": -1.02,
+       "streak": null
+      }
+     ]
+    },
+    "week": {
+     "from": "2026-12-23",
+     "to": "2026-12-30",
+     "buy": [
+      {
+       "code": "005930",
+       "name": "삼성전자",
+       "amt": 9797,
+       "qty": 5296869,
+       "volPct": 7.2,
+       "chg": -2.54,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "000660",
+       "name": "SK하이닉스",
+       "amt": 7047,
+       "qty": 588444,
+       "volPct": 5.9,
+       "chg": -2.42,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "005380",
+       "name": "현대차",
+       "amt": 1147,
+       "qty": 360119,
+       "volPct": 8.2,
+       "chg": 0.16,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "068270",
+       "name": "셀트리온",
+       "amt": 1129,
+       "qty": 498367,
+       "volPct": 19.4,
+       "chg": 3.34,
+       "streak": {
+        "days": 4,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "012330",
+       "name": "현대모비스",
+       "amt": 980,
+       "qty": 213164,
+       "volPct": 14.4,
+       "chg": 0.22,
+       "streak": {
+        "days": 8,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "207940",
+       "name": "삼성바이오로직스",
+       "amt": 922,
+       "qty": 60442,
+       "volPct": 20.4,
+       "chg": 8.25,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "000270",
+       "name": "기아",
+       "amt": 790,
+       "qty": 707700,
+       "volPct": 21.4,
+       "chg": -0.46,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "034020",
+       "name": "두산에너빌리티",
+       "amt": 768,
+       "qty": 1380540,
+       "volPct": 10.4,
+       "chg": 0.36,
+       "streak": {
+        "days": 5,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "066570",
+       "name": "LG전자",
+       "amt": 765,
+       "qty": 434733,
+       "volPct": 13.4,
+       "chg": -0.71,
+       "streak": {
+        "days": 5,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "032830",
+       "name": "삼성생명",
+       "amt": 693,
+       "qty": 250113,
+       "volPct": 25.0,
+       "chg": -2.0,
+       "streak": {
+        "days": 6,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "0126Z0",
+       "name": "삼성에피스홀딩스",
+       "amt": 628,
+       "qty": 138371,
+       "volPct": 18.4,
+       "chg": 7.93,
+       "streak": {
+        "days": 4,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "amt": 624,
+       "qty": 139138,
+       "volPct": 20.5,
+       "chg": 0.33,
+       "streak": null
+      },
+      {
+       "code": "009830",
+       "name": "한화솔루션",
+       "amt": 537,
+       "qty": 2026738,
+       "volPct": 9.1,
+       "chg": 0.0,
+       "streak": null
+      },
+      {
+       "code": "000720",
+       "name": "현대건설",
+       "amt": 505,
+       "qty": 555420,
+       "volPct": 23.8,
+       "chg": -2.79,
+       "streak": null
+      },
+      {
+       "code": "010060",
+       "name": "OCI홀딩스",
+       "amt": 483,
+       "qty": 225350,
+       "volPct": 18.0,
+       "chg": 0.0,
+       "streak": null
+      },
+      {
+       "code": "064400",
+       "name": "LG씨엔에스",
+       "amt": 480,
+       "qty": 454493,
+       "volPct": 4.4,
+       "chg": 4.28,
+       "streak": null
+      },
+      {
+       "code": "028260",
+       "name": "삼성물산",
+       "amt": 476,
+       "qty": 140071,
+       "volPct": 10.1,
+       "chg": -3.71,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "006800",
+       "name": "미래에셋증권",
+       "amt": 441,
+       "qty": 1652636,
+       "volPct": 28.9,
+       "chg": 1.11,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "051910",
+       "name": "LG화학",
+       "amt": 401,
+       "qty": 143019,
+       "volPct": 18.4,
+       "chg": 2.86,
+       "streak": {
+        "days": 9,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "278470",
+       "name": "에이피알",
+       "amt": 381,
+       "qty": 128957,
+       "volPct": 14.4,
+       "chg": 3.95,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      }
+     ],
+     "sell": [
+      {
+       "code": "009150",
+       "name": "삼성전기",
+       "amt": -1840,
+       "qty": -208089,
+       "volPct": 9.5,
+       "chg": -3.69,
+       "streak": {
+        "days": 5,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "006400",
+       "name": "삼성SDI",
+       "amt": -887,
+       "qty": -213971,
+       "volPct": 8.6,
+       "chg": 0.32,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "028050",
+       "name": "삼성E&A",
+       "amt": -772,
+       "qty": -1098716,
+       "volPct": 17.3,
+       "chg": -4.75,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "003490",
+       "name": "대한항공",
+       "amt": -561,
+       "qty": -1907501,
+       "volPct": 21.2,
+       "chg": -0.34,
+       "streak": null
+      },
+      {
+       "code": "005935",
+       "name": "삼성전자우",
+       "amt": -283,
+       "qty": -237949,
+       "volPct": 1.0,
+       "chg": -2.86,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "003670",
+       "name": "포스코퓨처엠",
+       "amt": -275,
+       "qty": -162410,
+       "volPct": 10.8,
+       "chg": 3.06,
+       "streak": {
+        "days": 4,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "353200",
+       "name": "대덕전자",
+       "amt": -246,
+       "qty": -318953,
+       "volPct": 10.5,
+       "chg": -3.47,
+       "streak": null
+      },
+      {
+       "code": "007660",
+       "name": "이수페타시스",
+       "amt": -212,
+       "qty": -291760,
+       "volPct": 16.4,
+       "chg": -0.94,
+       "streak": null
+      },
+      {
+       "code": "033780",
+       "name": "KT&G",
+       "amt": -185,
+       "qty": -115725,
+       "volPct": 15.5,
+       "chg": 0.31,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "128940",
+       "name": "한미약품",
+       "amt": -177,
+       "qty": -40239,
+       "volPct": 16.1,
+       "chg": 2.5,
+       "streak": null
+      },
+      {
+       "code": "161890",
+       "name": "한국콜마",
+       "amt": -158,
+       "qty": -125177,
+       "volPct": 21.1,
+       "chg": 0.24,
+       "streak": null
+      },
+      {
+       "code": "042700",
+       "name": "한미반도체",
+       "amt": -101,
+       "qty": -64810,
+       "volPct": 3.9,
+       "chg": -1.16,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "483650",
+       "name": "달바글로벌",
+       "amt": -98,
+       "qty": -81161,
+       "volPct": 16.4,
+       "chg": -0.4,
+       "streak": null
+      },
+      {
+       "code": "021240",
+       "name": "코웨이",
+       "amt": -86,
+       "qty": -91485,
+       "volPct": 21.0,
+       "chg": -0.32,
+       "streak": null
+      },
+      {
+       "code": "010140",
+       "name": "삼성중공업",
+       "amt": -77,
+       "qty": -519342,
+       "volPct": 4.4,
+       "chg": 0.25,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "192820",
+       "name": "코스맥스",
+       "amt": -76,
+       "qty": -22875,
+       "volPct": 6.9,
+       "chg": -0.45,
+       "streak": null
+      },
+      {
+       "code": "316140",
+       "name": "우리금융지주",
+       "amt": -75,
+       "qty": -251346,
+       "volPct": 4.8,
+       "chg": -1.64,
+       "streak": {
+        "days": 2,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "030000",
+       "name": "제일기획",
+       "amt": -74,
+       "qty": -422994,
+       "volPct": 17.8,
+       "chg": -0.56,
+       "streak": null
+      },
+      {
+       "code": "093370",
+       "name": "후성",
+       "amt": -70,
+       "qty": -818889,
+       "volPct": 11.3,
+       "chg": 0.33,
+       "streak": null
+      },
+      {
+       "code": "035720",
+       "name": "카카오",
+       "amt": -69,
+       "qty": -226560,
+       "volPct": 4.0,
+       "chg": 0.96,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      }
+     ]
+    }
+   }
+  },
+  "KOSDAQ": {
+   "foreign": {
+    "day": {
+     "from": "2026-12-30",
+     "to": "2026-12-30",
+     "buy": [
+      {
+       "code": "086520",
+       "name": "에코프로",
+       "amt": 160,
+       "qty": 206721,
+       "volPct": 14.5,
+       "chg": 6.93,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "323280",
+       "name": "태성",
+       "amt": 88,
+       "qty": 172851,
+       "volPct": 37.3,
+       "chg": 6.8,
+       "streak": null
+      },
+      {
+       "code": "042510",
+       "name": "라온시큐어",
+       "amt": 80,
+       "qty": 272837,
+       "volPct": 8.6,
+       "chg": 8.86,
+       "streak": null
+      },
+      {
+       "code": "054920",
+       "name": "한컴위드",
+       "amt": 69,
+       "qty": 903798,
+       "volPct": 3.6,
+       "chg": 24.16,
+       "streak": null
+      },
+      {
+       "code": "277810",
+       "name": "레인보우로보틱스",
+       "amt": 63,
+       "qty": 11255,
+       "volPct": 7.7,
+       "chg": 3.71,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "263860",
+       "name": "지니언스",
+       "amt": 60,
+       "qty": 68708,
+       "volPct": 1.0,
+       "chg": 21.68,
+       "streak": null
+      },
+      {
+       "code": "052400",
+       "name": "코나아이",
+       "amt": 57,
+       "qty": 168104,
+       "volPct": 18.0,
+       "chg": 11.98,
+       "streak": null
+      },
+      {
+       "code": "203650",
+       "name": "드림시큐리티",
+       "amt": 55,
+       "qty": 1313836,
+       "volPct": 4.5,
+       "chg": 8.19,
+       "streak": null
+      },
+      {
+       "code": "0158J0",
+       "name": "제논",
+       "amt": 53,
+       "qty": 111158,
+       "volPct": 5.1,
+       "chg": 29.79,
+       "streak": null
+      },
+      {
+       "code": "108490",
+       "name": "로보티즈",
+       "amt": 50,
+       "qty": 17325,
+       "volPct": 7.2,
+       "chg": 0.35,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "100790",
+       "name": "미래에셋벤처투자",
+       "amt": 46,
+       "qty": 187578,
+       "volPct": 3.0,
+       "chg": 10.02,
+       "streak": null
+      },
+      {
+       "code": "114190",
+       "name": "강원에너지",
+       "amt": 43,
+       "qty": 465143,
+       "volPct": 10.9,
+       "chg": 29.99,
+       "streak": null
+      },
+      {
+       "code": "456160",
+       "name": "지투지바이오",
+       "amt": 39,
+       "qty": 79020,
+       "volPct": 16.1,
+       "chg": 0.21,
+       "streak": null
+      },
+      {
+       "code": "048410",
+       "name": "현대바이오",
+       "amt": 34,
+       "qty": 478587,
+       "volPct": 30.0,
+       "chg": 7.1,
+       "streak": null
+      },
+      {
+       "code": "035900",
+       "name": "JYP Ent.",
+       "amt": 31,
+       "qty": 61132,
+       "volPct": 7.6,
+       "chg": 8.64,
+       "streak": null
+      },
+      {
+       "code": "178320",
+       "name": "서진시스템",
+       "amt": 30,
+       "qty": 83567,
+       "volPct": 1.4,
+       "chg": 8.11,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "005290",
+       "name": "동진쎄미켐",
+       "amt": 30,
+       "qty": 91379,
+       "volPct": 36.7,
+       "chg": -0.9,
+       "streak": null
+      },
+      {
+       "code": "0158S0",
+       "name": "엘리스",
+       "amt": 28,
+       "qty": 52618,
+       "volPct": 17.0,
+       "chg": 2.87,
+       "streak": null
+      },
+      {
+       "code": "053300",
+       "name": "한국정보인증",
+       "amt": 27,
+       "qty": 244516,
+       "volPct": 2.1,
+       "chg": 6.67,
+       "streak": null
+      },
+      {
+       "code": "009520",
+       "name": "포스코엠텍",
+       "amt": 26,
+       "qty": 200700,
+       "volPct": 37.8,
+       "chg": 5.91,
+       "streak": null
+      }
+     ],
+     "sell": [
+      {
+       "code": "196170",
+       "name": "알테오젠",
+       "amt": -127,
+       "qty": -66922,
+       "volPct": 15.3,
+       "chg": 1.38,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "310210",
+       "name": "보로노이",
+       "amt": -108,
+       "qty": -46765,
+       "volPct": 29.2,
+       "chg": -2.99,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "000250",
+       "name": "삼천당제약",
+       "amt": -102,
+       "qty": -40113,
+       "volPct": 9.6,
+       "chg": 11.16,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "053800",
+       "name": "안랩",
+       "amt": -89,
+       "qty": -22815,
+       "volPct": 1.8,
+       "chg": 0.92,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "095610",
+       "name": "테스",
+       "amt": -77,
+       "qty": -75299,
+       "volPct": 20.8,
+       "chg": -0.19,
+       "streak": {
+        "days": 2,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "445680",
+       "name": "큐리옥스바이오시스템즈",
+       "amt": -73,
+       "qty": -95409,
+       "volPct": 23.4,
+       "chg": 9.99,
+       "streak": null
+      },
+      {
+       "code": "486990",
+       "name": "노타",
+       "amt": -63,
+       "qty": -270967,
+       "volPct": 13.2,
+       "chg": -2.11,
+       "streak": null
+      },
+      {
+       "code": "226950",
+       "name": "올릭스",
+       "amt": -60,
+       "qty": -52351,
+       "volPct": 18.0,
+       "chg": -0.09,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "347700",
+       "name": "스피어",
+       "amt": -57,
+       "qty": -183041,
+       "volPct": 7.8,
+       "chg": 1.12,
+       "streak": null
+      },
+      {
+       "code": "141080",
+       "name": "리가켐바이오",
+       "amt": -55,
+       "qty": -77178,
+       "volPct": 24.7,
+       "chg": 3.31,
+       "streak": {
+        "days": 4,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "087010",
+       "name": "펩트론",
+       "amt": -55,
+       "qty": -45717,
+       "volPct": 14.5,
+       "chg": 2.02,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "356680",
+       "name": "엑스게이트",
+       "amt": -54,
+       "qty": -204022,
+       "volPct": 3.5,
+       "chg": -1.66,
+       "streak": null
+      },
+      {
+       "code": "170920",
+       "name": "엘티씨",
+       "amt": -50,
+       "qty": -121711,
+       "volPct": 18.1,
+       "chg": -10.56,
+       "streak": null
+      },
+      {
+       "code": "140410",
+       "name": "메지온",
+       "amt": -43,
+       "qty": -53908,
+       "volPct": 19.4,
+       "chg": -2.08,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "241710",
+       "name": "코스메카코리아",
+       "amt": -42,
+       "qty": -37609,
+       "volPct": 46.7,
+       "chg": 6.04,
+       "streak": null
+      },
+      {
+       "code": "031980",
+       "name": "피에스케이홀딩스",
+       "amt": -42,
+       "qty": -27776,
+       "volPct": 17.0,
+       "chg": 0.0,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "290550",
+       "name": "디케이티",
+       "amt": -41,
+       "qty": -132119,
+       "volPct": 22.4,
+       "chg": -3.11,
+       "streak": null
+      },
+      {
+       "code": "222800",
+       "name": "심텍",
+       "amt": -39,
+       "qty": -40726,
+       "volPct": 9.7,
+       "chg": -1.89,
+       "streak": {
+        "days": 5,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "099320",
+       "name": "쎄트렉아이",
+       "amt": -39,
+       "qty": -35903,
+       "volPct": 28.6,
+       "chg": 4.46,
+       "streak": null
+      },
+      {
+       "code": "358570",
+       "name": "지아이이노베이션",
+       "amt": -37,
+       "qty": -313239,
+       "volPct": 29.2,
+       "chg": 4.21,
+       "streak": null
+      }
+     ]
+    },
+    "week": {
+     "from": "2026-12-23",
+     "to": "2026-12-30",
+     "buy": [
+      {
+       "code": "178320",
+       "name": "서진시스템",
+       "amt": 316,
+       "qty": 973819,
+       "volPct": 6.4,
+       "chg": 8.11,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "108490",
+       "name": "로보티즈",
+       "amt": 269,
+       "qty": 95596,
+       "volPct": 8.7,
+       "chg": 0.35,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "086520",
+       "name": "에코프로",
+       "amt": 268,
+       "qty": 356582,
+       "volPct": 10.4,
+       "chg": 6.93,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "196170",
+       "name": "알테오젠",
+       "amt": 251,
+       "qty": 142354,
+       "volPct": 7.4,
+       "chg": 1.38,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "277810",
+       "name": "레인보우로보틱스",
+       "amt": 242,
+       "qty": 44661,
+       "volPct": 8.1,
+       "chg": 3.71,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "263860",
+       "name": "지니언스",
+       "amt": 239,
+       "qty": 338983,
+       "volPct": 2.5,
+       "chg": 21.68,
+       "streak": null
+      },
+      {
+       "code": "0158J0",
+       "name": "제논",
+       "amt": 190,
+       "qty": 482947,
+       "volPct": 0.5,
+       "chg": 29.79,
+       "streak": null
+      },
+      {
+       "code": "058610",
+       "name": "에스피지",
+       "amt": 173,
+       "qty": 160643,
+       "volPct": 11.8,
+       "chg": 0.18,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "042510",
+       "name": "라온시큐어",
+       "amt": 146,
+       "qty": 515687,
+       "volPct": 4.3,
+       "chg": 8.86,
+       "streak": null
+      },
+      {
+       "code": "052400",
+       "name": "코나아이",
+       "amt": 127,
+       "qty": 394913,
+       "volPct": 16.6,
+       "chg": 11.98,
+       "streak": null
+      },
+      {
+       "code": "247540",
+       "name": "에코프로비엠",
+       "amt": 122,
+       "qty": 123563,
+       "volPct": 5.8,
+       "chg": 9.39,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "214450",
+       "name": "파마리서치",
+       "amt": 113,
+       "qty": 49520,
+       "volPct": 18.8,
+       "chg": 2.38,
+       "streak": {
+        "days": 15,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "437730",
+       "name": "삼현",
+       "amt": 113,
+       "qty": 145232,
+       "volPct": 6.1,
+       "chg": -0.5,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "456160",
+       "name": "지투지바이오",
+       "amt": 106,
+       "qty": 212061,
+       "volPct": 11.8,
+       "chg": 0.21,
+       "streak": null
+      },
+      {
+       "code": "323280",
+       "name": "태성",
+       "amt": 103,
+       "qty": 206598,
+       "volPct": 15.2,
+       "chg": 6.8,
+       "streak": null
+      },
+      {
+       "code": "319660",
+       "name": "피에스케이",
+       "amt": 103,
+       "qty": 123014,
+       "volPct": 16.3,
+       "chg": -1.92,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "328130",
+       "name": "루닛",
+       "amt": 100,
+       "qty": 629223,
+       "volPct": 4.5,
+       "chg": 6.93,
+       "streak": null
+      },
+      {
+       "code": "252990",
+       "name": "샘씨엔에스",
+       "amt": 97,
+       "qty": 824927,
+       "volPct": 8.5,
+       "chg": 1.06,
+       "streak": null
+      },
+      {
+       "code": "092870",
+       "name": "엑시콘",
+       "amt": 96,
+       "qty": 142058,
+       "volPct": 8.8,
+       "chg": 1.57,
+       "streak": null
+      },
+      {
+       "code": "032820",
+       "name": "우리기술",
+       "amt": 82,
+       "qty": 971349,
+       "volPct": 9.0,
+       "chg": 4.0,
+       "streak": null
+      }
+     ],
+     "sell": [
+      {
+       "code": "053800",
+       "name": "안랩",
+       "amt": -530,
+       "qty": -133204,
+       "volPct": 2.6,
+       "chg": 0.92,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "095610",
+       "name": "테스",
+       "amt": -344,
+       "qty": -325583,
+       "volPct": 22.9,
+       "chg": -0.19,
+       "streak": {
+        "days": 2,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "356680",
+       "name": "엑스게이트",
+       "amt": -254,
+       "qty": -816012,
+       "volPct": 3.4,
+       "chg": -1.66,
+       "streak": null
+      },
+      {
+       "code": "031980",
+       "name": "피에스케이홀딩스",
+       "amt": -171,
+       "qty": -109731,
+       "volPct": 15.1,
+       "chg": 0.0,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "445680",
+       "name": "큐리옥스바이오시스템즈",
+       "amt": -149,
+       "qty": -224139,
+       "volPct": 13.9,
+       "chg": 9.99,
+       "streak": null
+      },
+      {
+       "code": "489460",
+       "name": "바이오비쥬",
+       "amt": -133,
+       "qty": -737021,
+       "volPct": 62.2,
+       "chg": -0.89,
+       "streak": null
+      },
+      {
+       "code": "310210",
+       "name": "보로노이",
+       "amt": -126,
+       "qty": -51185,
+       "volPct": 5.3,
+       "chg": -2.99,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "170920",
+       "name": "엘티씨",
+       "amt": -119,
+       "qty": -287806,
+       "volPct": 11.0,
+       "chg": -10.56,
+       "streak": null
+      },
+      {
+       "code": "456010",
+       "name": "아이씨티케이",
+       "amt": -116,
+       "qty": -336776,
+       "volPct": 2.9,
+       "chg": 1.43,
+       "streak": null
+      },
+      {
+       "code": "087010",
+       "name": "펩트론",
+       "amt": -105,
+       "qty": -97491,
+       "volPct": 7.6,
+       "chg": 2.02,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "127120",
+       "name": "제이에스링크",
+       "amt": -104,
+       "qty": -418737,
+       "volPct": 9.1,
+       "chg": -0.39,
+       "streak": null
+      },
+      {
+       "code": "141080",
+       "name": "리가켐바이오",
+       "amt": -89,
+       "qty": -128428,
+       "volPct": 12.0,
+       "chg": 3.31,
+       "streak": {
+        "days": 4,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "189300",
+       "name": "인텔리안테크",
+       "amt": -78,
+       "qty": -105554,
+       "volPct": 16.9,
+       "chg": -1.15,
+       "streak": null
+      },
+      {
+       "code": "468530",
+       "name": "프로티나",
+       "amt": -75,
+       "qty": -68299,
+       "volPct": 3.3,
+       "chg": 2.69,
+       "streak": null
+      },
+      {
+       "code": "050890",
+       "name": "쏠리드",
+       "amt": -69,
+       "qty": -629045,
+       "volPct": 5.9,
+       "chg": 1.08,
+       "streak": null
+      },
+      {
+       "code": "000250",
+       "name": "삼천당제약",
+       "amt": -65,
+       "qty": -23300,
+       "volPct": 2.2,
+       "chg": 11.16,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "038500",
+       "name": "삼표시멘트",
+       "amt": -60,
+       "qty": -868280,
+       "volPct": 2.5,
+       "chg": 0.0,
+       "streak": null
+      },
+      {
+       "code": "033790",
+       "name": "피노",
+       "amt": -60,
+       "qty": -993329,
+       "volPct": 13.3,
+       "chg": 1.33,
+       "streak": null
+      },
+      {
+       "code": "073490",
+       "name": "LIG아큐버",
+       "amt": -57,
+       "qty": -106753,
+       "volPct": 8.6,
+       "chg": 1.15,
+       "streak": null
+      },
+      {
+       "code": "089030",
+       "name": "테크윙",
+       "amt": -56,
+       "qty": -176120,
+       "volPct": 9.0,
+       "chg": 0.63,
+       "streak": null
+      }
+     ]
+    }
+   },
+   "institution": {
+    "day": {
+     "from": "2026-12-30",
+     "to": "2026-12-30",
+     "buy": [
+      {
+       "code": "247540",
+       "name": "에코프로비엠",
+       "amt": 275,
+       "qty": 243222,
+       "volPct": 25.7,
+       "chg": 9.39,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "086520",
+       "name": "에코프로",
+       "amt": 194,
+       "qty": 248782,
+       "volPct": 17.4,
+       "chg": 6.93,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "078600",
+       "name": "대주전자재료",
+       "amt": 131,
+       "qty": 108676,
+       "volPct": 24.5,
+       "chg": 4.7,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "000250",
+       "name": "삼천당제약",
+       "amt": 120,
+       "qty": 47150,
+       "volPct": 11.3,
+       "chg": 11.16,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "121600",
+       "name": "나노신소재",
+       "amt": 117,
+       "qty": 121917,
+       "volPct": 39.5,
+       "chg": 5.71,
+       "streak": null
+      },
+      {
+       "code": "087010",
+       "name": "펩트론",
+       "amt": 112,
+       "qty": 94601,
+       "volPct": 30.0,
+       "chg": 2.02,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "347700",
+       "name": "스피어",
+       "amt": 103,
+       "qty": 331197,
+       "volPct": 14.1,
+       "chg": 1.12,
+       "streak": null
+      },
+      {
+       "code": "178320",
+       "name": "서진시스템",
+       "amt": 86,
+       "qty": 233397,
+       "volPct": 3.9,
+       "chg": 8.11,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "445680",
+       "name": "큐리옥스바이오시스템즈",
+       "amt": 85,
+       "qty": 109528,
+       "volPct": 26.9,
+       "chg": 9.99,
+       "streak": null
+      },
+      {
+       "code": "035900",
+       "name": "JYP Ent.",
+       "amt": 81,
+       "qty": 154776,
+       "volPct": 19.3,
+       "chg": 8.64,
+       "streak": null
+      },
+      {
+       "code": "095610",
+       "name": "테스",
+       "amt": 75,
+       "qty": 72676,
+       "volPct": 20.1,
+       "chg": -0.19,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "226950",
+       "name": "올릭스",
+       "amt": 71,
+       "qty": 60943,
+       "volPct": 21.0,
+       "chg": -0.09,
+       "streak": {
+        "days": 8,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "141080",
+       "name": "리가켐바이오",
+       "amt": 68,
+       "qty": 95673,
+       "volPct": 30.6,
+       "chg": 3.31,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "099320",
+       "name": "쎄트렉아이",
+       "amt": 67,
+       "qty": 61283,
+       "volPct": 48.8,
+       "chg": 4.46,
+       "streak": null
+      },
+      {
+       "code": "196170",
+       "name": "알테오젠",
+       "amt": 62,
+       "qty": 32438,
+       "volPct": 7.4,
+       "chg": 1.38,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "295310",
+       "name": "에이치브이엠",
+       "amt": 53,
+       "qty": 58488,
+       "volPct": 28.3,
+       "chg": 2.6,
+       "streak": null
+      },
+      {
+       "code": "241710",
+       "name": "코스메카코리아",
+       "amt": 46,
+       "qty": 40745,
+       "volPct": 50.6,
+       "chg": 6.04,
+       "streak": null
+      },
+      {
+       "code": "237690",
+       "name": "에스티팜",
+       "amt": 42,
+       "qty": 45754,
+       "volPct": 21.9,
+       "chg": 7.32,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "468530",
+       "name": "프로티나",
+       "amt": 39,
+       "qty": 35420,
+       "volPct": 12.6,
+       "chg": 2.69,
+       "streak": null
+      },
+      {
+       "code": "119850",
+       "name": "지엔씨에너지",
+       "amt": 39,
+       "qty": 116376,
+       "volPct": 23.2,
+       "chg": 4.99,
+       "streak": null
+      }
+     ],
+     "sell": [
+      {
+       "code": "108490",
+       "name": "로보티즈",
+       "amt": -158,
+       "qty": -55963,
+       "volPct": 23.3,
+       "chg": 0.35,
+       "streak": {
+        "days": 5,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "263860",
+       "name": "지니언스",
+       "amt": -91,
+       "qty": -110631,
+       "volPct": 1.7,
+       "chg": 21.68,
+       "streak": null
+      },
+      {
+       "code": "448900",
+       "name": "한국피아이엠",
+       "amt": -64,
+       "qty": -193514,
+       "volPct": 22.6,
+       "chg": 7.67,
+       "streak": null
+      },
+      {
+       "code": "456160",
+       "name": "지투지바이오",
+       "amt": -56,
+       "qty": -116393,
+       "volPct": 23.7,
+       "chg": 0.21,
+       "streak": null
+      },
+      {
+       "code": "039030",
+       "name": "이오테크닉스",
+       "amt": -49,
+       "qty": -16835,
+       "volPct": 19.8,
+       "chg": 0.68,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "319660",
+       "name": "피에스케이",
+       "amt": -37,
+       "qty": -45228,
+       "volPct": 34.1,
+       "chg": -1.92,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "240810",
+       "name": "원익IPS",
+       "amt": -35,
+       "qty": -51554,
+       "volPct": 16.3,
+       "chg": -0.57,
+       "streak": {
+        "days": 4,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "005290",
+       "name": "동진쎄미켐",
+       "amt": -23,
+       "qty": -71522,
+       "volPct": 28.7,
+       "chg": -0.9,
+       "streak": null
+      },
+      {
+       "code": "131290",
+       "name": "티에스이",
+       "amt": -23,
+       "qty": -13599,
+       "volPct": 37.9,
+       "chg": -1.54,
+       "streak": null
+      },
+      {
+       "code": "204620",
+       "name": "글로벌텍스프리",
+       "amt": -21,
+       "qty": -358879,
+       "volPct": 71.4,
+       "chg": 0.67,
+       "streak": null
+      },
+      {
+       "code": "490470",
+       "name": "세미파이브",
+       "amt": -21,
+       "qty": -136328,
+       "volPct": 16.9,
+       "chg": -1.28,
+       "streak": null
+      },
+      {
+       "code": "347850",
+       "name": "디앤디파마텍",
+       "amt": -19,
+       "qty": -51524,
+       "volPct": 6.1,
+       "chg": 2.94,
+       "streak": null
+      },
+      {
+       "code": "471800",
+       "name": "에이엘로봇",
+       "amt": -19,
+       "qty": -61398,
+       "volPct": 3.9,
+       "chg": 2.15,
+       "streak": null
+      },
+      {
+       "code": "074600",
+       "name": "원익QnC",
+       "amt": -14,
+       "qty": -59324,
+       "volPct": 44.3,
+       "chg": -0.83,
+       "streak": null
+      },
+      {
+       "code": "136540",
+       "name": "윈스테크넷",
+       "amt": -14,
+       "qty": -65506,
+       "volPct": 5.4,
+       "chg": 1.6,
+       "streak": null
+      },
+      {
+       "code": "098120",
+       "name": "마이크로컨텍솔",
+       "amt": -13,
+       "qty": -39222,
+       "volPct": 36.4,
+       "chg": 1.71,
+       "streak": null
+      },
+      {
+       "code": "060720",
+       "name": "KH바텍",
+       "amt": -13,
+       "qty": -65422,
+       "volPct": 2.0,
+       "chg": 1.93,
+       "streak": null
+      },
+      {
+       "code": "294570",
+       "name": "쿠콘",
+       "amt": -13,
+       "qty": -37525,
+       "volPct": 12.9,
+       "chg": 3.07,
+       "streak": null
+      },
+      {
+       "code": "006730",
+       "name": "서부T&D",
+       "amt": -13,
+       "qty": -141558,
+       "volPct": 36.8,
+       "chg": -1.31,
+       "streak": null
+      },
+      {
+       "code": "0091L0",
+       "name": "엔키화이트햇",
+       "amt": -12,
+       "qty": -12694,
+       "volPct": 0.3,
+       "chg": 5.3,
+       "streak": null
+      }
+     ]
+    },
+    "week": {
+     "from": "2026-12-23",
+     "to": "2026-12-30",
+     "buy": [
+      {
+       "code": "247540",
+       "name": "에코프로비엠",
+       "amt": 394,
+       "qty": 357008,
+       "volPct": 16.8,
+       "chg": 9.39,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "053800",
+       "name": "안랩",
+       "amt": 334,
+       "qty": 96665,
+       "volPct": 1.9,
+       "chg": 0.92,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "347700",
+       "name": "스피어",
+       "amt": 302,
+       "qty": 1015307,
+       "volPct": 8.3,
+       "chg": 1.12,
+       "streak": null
+      },
+      {
+       "code": "086520",
+       "name": "에코프로",
+       "amt": 289,
+       "qty": 377600,
+       "volPct": 11.1,
+       "chg": 6.93,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "000250",
+       "name": "삼천당제약",
+       "amt": 285,
+       "qty": 123535,
+       "volPct": 11.4,
+       "chg": 11.16,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "196170",
+       "name": "알테오젠",
+       "amt": 280,
+       "qty": 150564,
+       "volPct": 7.9,
+       "chg": 1.38,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "121600",
+       "name": "나노신소재",
+       "amt": 263,
+       "qty": 285212,
+       "volPct": 27.1,
+       "chg": 5.71,
+       "streak": null
+      },
+      {
+       "code": "078600",
+       "name": "대주전자재료",
+       "amt": 260,
+       "qty": 225282,
+       "volPct": 18.5,
+       "chg": 4.7,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "095610",
+       "name": "테스",
+       "amt": 239,
+       "qty": 221487,
+       "volPct": 15.6,
+       "chg": -0.19,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "310210",
+       "name": "보로노이",
+       "amt": 230,
+       "qty": 109047,
+       "volPct": 11.4,
+       "chg": -2.99,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "252990",
+       "name": "샘씨엔에스",
+       "amt": 224,
+       "qty": 1959908,
+       "volPct": 20.1,
+       "chg": 1.06,
+       "streak": null
+      },
+      {
+       "code": "468530",
+       "name": "프로티나",
+       "amt": 214,
+       "qty": 205341,
+       "volPct": 9.8,
+       "chg": 2.69,
+       "streak": null
+      },
+      {
+       "code": "445680",
+       "name": "큐리옥스바이오시스템즈",
+       "amt": 187,
+       "qty": 265809,
+       "volPct": 16.5,
+       "chg": 9.99,
+       "streak": null
+      },
+      {
+       "code": "218410",
+       "name": "RFHIC",
+       "amt": 165,
+       "qty": 178804,
+       "volPct": 8.3,
+       "chg": 0.55,
+       "streak": {
+        "days": 6,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "087010",
+       "name": "펩트론",
+       "amt": 161,
+       "qty": 141805,
+       "volPct": 11.0,
+       "chg": 2.02,
+       "streak": {
+        "days": 1,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "031980",
+       "name": "피에스케이홀딩스",
+       "amt": 160,
+       "qty": 102954,
+       "volPct": 14.2,
+       "chg": 0.0,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "295310",
+       "name": "에이치브이엠",
+       "amt": 147,
+       "qty": 167626,
+       "volPct": 13.5,
+       "chg": 2.6,
+       "streak": null
+      },
+      {
+       "code": "141080",
+       "name": "리가켐바이오",
+       "amt": 133,
+       "qty": 191099,
+       "volPct": 17.8,
+       "chg": 3.31,
+       "streak": {
+        "days": 2,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "035900",
+       "name": "JYP Ent.",
+       "amt": 123,
+       "qty": 241330,
+       "volPct": 17.5,
+       "chg": 8.64,
+       "streak": null
+      },
+      {
+       "code": "354320",
+       "name": "알멕",
+       "amt": 121,
+       "qty": 200033,
+       "volPct": 11.8,
+       "chg": 0.73,
+       "streak": null
+      }
+     ],
+     "sell": [
+      {
+       "code": "0091L0",
+       "name": "엔키화이트햇",
+       "amt": -328,
+       "qty": -296990,
+       "volPct": 0.9,
+       "chg": 5.3,
+       "streak": null
+      },
+      {
+       "code": "0159M0",
+       "name": "엠디에스코리아",
+       "amt": -257,
+       "qty": -1091135,
+       "volPct": 2.0,
+       "chg": 2.37,
+       "streak": null
+      },
+      {
+       "code": "0158J0",
+       "name": "제논",
+       "amt": -219,
+       "qty": -962732,
+       "volPct": 1.0,
+       "chg": 29.79,
+       "streak": null
+      },
+      {
+       "code": "319660",
+       "name": "피에스케이",
+       "amt": -166,
+       "qty": -197813,
+       "volPct": 26.2,
+       "chg": -1.92,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "456160",
+       "name": "지투지바이오",
+       "amt": -159,
+       "qty": -326448,
+       "volPct": 18.1,
+       "chg": 0.21,
+       "streak": null
+      },
+      {
+       "code": "214450",
+       "name": "파마리서치",
+       "amt": -115,
+       "qty": -50909,
+       "volPct": 19.3,
+       "chg": 2.38,
+       "streak": {
+        "days": 4,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "328130",
+       "name": "루닛",
+       "amt": -108,
+       "qty": -735306,
+       "volPct": 5.2,
+       "chg": 6.93,
+       "streak": null
+      },
+      {
+       "code": "131290",
+       "name": "티에스이",
+       "amt": -108,
+       "qty": -67956,
+       "volPct": 28.8,
+       "chg": -1.54,
+       "streak": null
+      },
+      {
+       "code": "052400",
+       "name": "코나아이",
+       "amt": -105,
+       "qty": -337468,
+       "volPct": 14.2,
+       "chg": 11.98,
+       "streak": null
+      },
+      {
+       "code": "222800",
+       "name": "심텍",
+       "amt": -99,
+       "qty": -100505,
+       "volPct": 5.1,
+       "chg": -1.89,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "084370",
+       "name": "유진테크",
+       "amt": -79,
+       "qty": -114093,
+       "volPct": 22.3,
+       "chg": -0.73,
+       "streak": null
+      },
+      {
+       "code": "491000",
+       "name": "리브스메드",
+       "amt": -76,
+       "qty": -263480,
+       "volPct": 4.5,
+       "chg": 3.92,
+       "streak": null
+      },
+      {
+       "code": "347850",
+       "name": "디앤디파마텍",
+       "amt": -70,
+       "qty": -197907,
+       "volPct": 4.9,
+       "chg": 2.94,
+       "streak": null
+      },
+      {
+       "code": "471800",
+       "name": "에이엘로봇",
+       "amt": -70,
+       "qty": -243420,
+       "volPct": 3.9,
+       "chg": 2.15,
+       "streak": null
+      },
+      {
+       "code": "095340",
+       "name": "ISC",
+       "amt": -70,
+       "qty": -62989,
+       "volPct": 10.2,
+       "chg": -0.37,
+       "streak": {
+        "days": 3,
+        "side": "buy"
+       }
+      },
+      {
+       "code": "005290",
+       "name": "동진쎄미켐",
+       "amt": -62,
+       "qty": -186864,
+       "volPct": 18.3,
+       "chg": -0.9,
+       "streak": null
+      },
+      {
+       "code": "098460",
+       "name": "고영",
+       "amt": -60,
+       "qty": -246607,
+       "volPct": 8.8,
+       "chg": 2.4,
+       "streak": null
+      },
+      {
+       "code": "064760",
+       "name": "티씨케이",
+       "amt": -58,
+       "qty": -33434,
+       "volPct": 19.6,
+       "chg": 1.1,
+       "streak": {
+        "days": 1,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "277810",
+       "name": "레인보우로보틱스",
+       "amt": -55,
+       "qty": -11127,
+       "volPct": 2.0,
+       "chg": 3.71,
+       "streak": {
+        "days": 3,
+        "side": "sell"
+       }
+      },
+      {
+       "code": "240810",
+       "name": "원익IPS",
+       "amt": -52,
+       "qty": -76212,
+       "volPct": 4.5,
+       "chg": -0.57,
+       "streak": {
+        "days": 4,
+        "side": "buy"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "asOf": "2026-12-30",
+ "final": true
+}
